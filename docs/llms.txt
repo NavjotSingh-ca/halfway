@@ -1,6 +1,6 @@
 # Halfway
 
-> What commands leave behind when they are killed halfway, and whether running them again repairs it. 91 commands, killed 5,133 times.
+> What commands leave behind when they are killed halfway, and whether running them again repairs it. 92 commands, killed 5,223 times.
 
 Data: https://navjotsingh-ca.github.io/halfway/commands.json
 MCP server: npx -y github:NavjotSingh-ca/halfway mcp
@@ -106,4 +106,5 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - curl | tar -xz
 - dpkg -i
 - docker pull
+- docker build
 - npx playwright install chromium

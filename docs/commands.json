@@ -6,17 +6,17 @@
   "repository": "https://github.com/NavjotSingh-ca/halfway",
   "license": "CC0-1.0 (data), MIT (code)",
   "measured_on": "2026-12-22",
-  "commands": 91,
-  "kills": 5133,
+  "commands": 92,
+  "kills": 5223,
   "broken": 30,
   "stuck": 20,
   "leftovers": 7,
-  "safe": 34,
-  "tested_twice": 82,
-  "same_verdict_twice": 77,
+  "safe": 35,
+  "tested_twice": 84,
+  "same_verdict_twice": 79,
   "cleanup_worked": [
-   3036,
-   3037
+   3054,
+   3055
   ]
  },
  "commands": [
@@ -1775,8 +1775,8 @@
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
-    "kills": 30,
-    "fine": 30,
+    "kills": 60,
+    "fine": 60,
     "silent": 0,
     "fails": 0,
     "leftovers": 0
@@ -1788,14 +1788,21 @@
      "fails": 0,
      "refuses": 0,
      "leftovers": 0
+    },
+    "second": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
     }
    },
    "not_repeatable": false,
    "why": "npm looks at which folders exist, not at whether they are complete. A package that was only half written counts as installed.",
    "cleanup": "rm -rf node_modules && npm install",
    "cleanup_worked": [
-    6,
-    6
+    12,
+    12
    ],
    "warning": "",
    "better": "",
@@ -1926,6 +1933,126 @@
     ],
     [
      0.019,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.922,
+     0
+    ],
+    [
+     0.883,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.817,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.778,
+     0
+    ],
+    [
+     0.857,
+     0
+    ],
+    [
+     0.397,
+     0
+    ],
+    [
+     0.79,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.724,
+     0
+    ],
+    [
+     0.632,
+     0
+    ],
+    [
+     0.832,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.765,
+     0
+    ],
+    [
+     0.867,
+     0
+    ],
+    [
+     0.874,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.922,
+     0
+    ],
+    [
+     0.883,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.817,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.778,
+     0
+    ],
+    [
+     0.857,
      0
     ]
    ]
@@ -5624,12 +5751,12 @@
    "tool": "cargo",
    "title": "cargo build",
    "group": "Projects and builds",
-   "version": "1.97.0",
+   "version": "1.97.0 and 1.100.1",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
-    "kills": 30,
-    "fine": 30,
+    "kills": 60,
+    "fine": 60,
     "silent": 0,
     "fails": 0,
     "leftovers": 0
@@ -5641,14 +5768,21 @@
      "fails": 0,
      "refuses": 0,
      "leftovers": 0
+    },
+    "second": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
     }
    },
    "not_repeatable": false,
    "why": "",
    "cleanup": "cargo clean && cargo build",
    "cleanup_worked": [
-    6,
-    6
+    12,
+    12
    ],
    "warning": "",
    "better": "",
@@ -5779,6 +5913,126 @@
     ],
     [
      0.795,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.329,
+     0
+    ],
+    [
+     0.921,
+     0
+    ],
+    [
+     0.863,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.535,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.204,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.738,
+     0
+    ],
+    [
+     0.396,
+     0
+    ],
+    [
+     0.408,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.077,
+     0
+    ],
+    [
+     0.631,
+     0
+    ],
+    [
+     0.612,
+     0
+    ],
+    [
+     0.252,
+     0
+    ],
+    [
+     0.281,
+     0
+    ],
+    [
+     0.865,
+     0
+    ],
+    [
+     0.815,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.329,
+     0
+    ],
+    [
+     0.921,
+     0
+    ],
+    [
+     0.863,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.535,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.204,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.738,
      0
     ]
    ]
@@ -24962,6 +25216,170 @@
     ],
     [
      0.018,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "docker-build",
+   "tool": "docker",
+   "title": "docker build",
+   "group": "Projects and builds",
+   "version": "28.0.4",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "second": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "Only finished steps are kept.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^docker (buildx )?build\\b",
+   "order": 91,
+   "test": {
+    "command": "docker build -q -t halfway-x .",
+    "check": "docker run --rm halfway-x sh -c \"wc -l < /b\" | grep -qx 200000",
+    "cleanup": "docker build -q -t halfway-x ."
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.779,
      0
     ]
    ]
