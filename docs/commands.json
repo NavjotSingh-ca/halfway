@@ -7,16 +7,16 @@
   "license": "CC0-1.0 (data), MIT (code)",
   "measured_on": "2026-12-22",
   "commands": 91,
-  "kills": 5133,
-  "broken": 30,
+  "kills": 5194,
+  "broken": 29,
   "stuck": 20,
   "leftovers": 7,
-  "safe": 34,
-  "tested_twice": 82,
-  "same_verdict_twice": 77,
+  "safe": 35,
+  "tested_twice": 84,
+  "same_verdict_twice": 79,
   "cleanup_worked": [
-   3036,
-   3037
+   3026,
+   3027
   ]
  },
  "commands": [
@@ -925,7 +925,7 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
+   "why": "pnpm repairs everything, but half-written copies with _pacquet-stage_ in the name stay behind. They only take space.",
    "cleanup": "rm -rf node_modules && pnpm install",
    "cleanup_worked": [
     35,
@@ -1775,8 +1775,8 @@
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
-    "kills": 30,
-    "fine": 30,
+    "kills": 60,
+    "fine": 60,
     "silent": 0,
     "fails": 0,
     "leftovers": 0
@@ -1788,14 +1788,21 @@
      "fails": 0,
      "refuses": 0,
      "leftovers": 0
+    },
+    "second": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
     }
    },
    "not_repeatable": false,
    "why": "npm looks at which folders exist, not at whether they are complete. A package that was only half written counts as installed.",
    "cleanup": "rm -rf node_modules && npm install",
    "cleanup_worked": [
-    6,
-    6
+    12,
+    12
    ],
    "warning": "",
    "better": "",
@@ -1927,6 +1934,126 @@
     [
      0.019,
      0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.922,
+     0
+    ],
+    [
+     0.883,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.817,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.778,
+     0
+    ],
+    [
+     0.857,
+     0
+    ],
+    [
+     0.397,
+     0
+    ],
+    [
+     0.79,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.724,
+     0
+    ],
+    [
+     0.632,
+     0
+    ],
+    [
+     0.832,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.765,
+     0
+    ],
+    [
+     0.867,
+     0
+    ],
+    [
+     0.874,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.922,
+     0
+    ],
+    [
+     0.883,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.817,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.778,
+     0
+    ],
+    [
+     0.857,
+     0
     ]
    ]
   },
@@ -1963,7 +2090,7 @@
    },
    "not_repeatable": false,
    "why": "",
-   "cleanup": "npm uninstall -g <package>; npm install -g <package>",
+   "cleanup": "run it again",
    "cleanup_worked": [
     12,
     12
@@ -2253,7 +2380,7 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
+   "why": "The folder is not empty any more, so it stops. With --no-interactive it does not report that as an error.",
    "cleanup": "rm -rf <app> && npm create vite@latest <app>",
    "cleanup_worked": [
     14,
@@ -2835,7 +2962,7 @@
     }
    },
    "not_repeatable": false,
-   "why": "pip moves the old version aside before it writes the new one.",
+   "why": "pip moves the old version aside and repairs the new one. Old folders that start with ~ stay behind.",
    "cleanup": "remove the package folder, its .dist-info folder and folders that start with ~ from site-packages, then run it again",
    "cleanup_worked": [
     38,
@@ -3424,7 +3551,7 @@
     36
    ],
    "warning": "",
-   "better": "uv sync --reinstall",
+   "better": "",
    "it_said": "",
    "match": "^uv (sync|run)\\b",
    "order": 13,
@@ -3709,7 +3836,7 @@
    },
    "not_repeatable": false,
    "why": "A package counts as installed as soon as its .dist-info folder is there, even when its files are missing.",
-   "cleanup": "rm -rf .venv && uv sync",
+   "cleanup": "rm -rf .venv && uv add <package>",
    "cleanup_worked": [
     22,
     22
@@ -3999,8 +4126,8 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
-   "cleanup": "remove the virtual environment (poetry env remove --all, or rm -rf .venv), then poetry install",
+   "why": "A package can be there without its own list of files, and poetry does not notice.",
+   "cleanup": "remove the virtual environment (rm -rf .venv, or poetry env remove --all), then poetry install",
    "cleanup_worked": [
     17,
     17
@@ -4290,7 +4417,7 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
+   "why": "The folder is there, but pip is only half installed. The second try does not repair pip.",
    "cleanup": "rm -rf <folder> && python3 -m venv <folder>",
    "cleanup_worked": [
     34,
@@ -5169,166 +5296,6 @@
    ]
   },
   {
-   "id": "composer-install",
-   "tool": "composer",
-   "title": "composer install",
-   "group": "Packages",
-   "version": "2.7.1",
-   "verdict": "broken",
-   "verdict_text": "the second try can say it worked while the result is wrong",
-   "tested": {
-    "kills": 29,
-    "fine": 8,
-    "silent": 21,
-    "fails": 0,
-    "leftovers": 0
-   },
-   "by_run": {
-    "second": {
-     "fine": 8,
-     "silent": 21,
-     "fails": 0,
-     "refuses": 0,
-     "leftovers": 0
-    }
-   },
-   "not_repeatable": true,
-   "why": "",
-   "cleanup": "rm -rf vendor && composer install",
-   "cleanup_worked": [
-    28,
-    28
-   ],
-   "warning": "",
-   "better": "",
-   "it_said": "",
-   "match": "^composer (install|update|require)\\b",
-   "order": 19,
-   "test": {
-    "command": "composer install -q --no-interaction",
-    "check": "php -r \"require 'vendor/autoload.php'; new Symfony\\Component\\Console\\Application; new Monolog\\Logger('a'); new GuzzleHttp\\Client;\" && diff -rq vendor $S/comp/vendor",
-    "cleanup": "rm -rf vendor && composer install -q --no-interaction"
-   },
-   "moments": [
-    [
-     0.307,
-     0
-    ],
-    [
-     0.563,
-     3
-    ],
-    [
-     0.855,
-     3
-    ],
-    [
-     0.543,
-     3
-    ],
-    [
-     0.675,
-     3
-    ],
-    [
-     0.163,
-     0
-    ],
-    [
-     0.493,
-     3
-    ],
-    [
-     0.778,
-     3
-    ],
-    [
-     0.787,
-     3
-    ],
-    [
-     0.399,
-     0
-    ],
-    [
-     0.604,
-     3
-    ],
-    [
-     0.018,
-     0
-    ],
-    [
-     0.424,
-     3
-    ],
-    [
-     0.633,
-     3
-    ],
-    [
-     0.716,
-     3
-    ],
-    [
-     0.252,
-     0
-    ],
-    [
-     0.536,
-     3
-    ],
-    [
-     0.867,
-     3
-    ],
-    [
-     0.828,
-     3
-    ],
-    [
-     0.307,
-     0
-    ],
-    [
-     0.563,
-     3
-    ],
-    [
-     0.855,
-     3
-    ],
-    [
-     0.543,
-     3
-    ],
-    [
-     0.675,
-     3
-    ],
-    [
-     0.163,
-     0
-    ],
-    [
-     0.493,
-     3
-    ],
-    [
-     0.778,
-     3
-    ],
-    [
-     0.787,
-     3
-    ],
-    [
-     0.399,
-     0
-    ]
-   ]
-  },
-  {
    "id": "go-build",
    "tool": "go",
    "title": "go build",
@@ -5624,12 +5591,12 @@
    "tool": "cargo",
    "title": "cargo build",
    "group": "Projects and builds",
-   "version": "1.97.0",
+   "version": "1.97.0 and 1.100.1",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
-    "kills": 30,
-    "fine": 30,
+    "kills": 60,
+    "fine": 60,
     "silent": 0,
     "fails": 0,
     "leftovers": 0
@@ -5641,14 +5608,21 @@
      "fails": 0,
      "refuses": 0,
      "leftovers": 0
+    },
+    "second": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
     }
    },
    "not_repeatable": false,
    "why": "",
    "cleanup": "cargo clean && cargo build",
    "cleanup_worked": [
-    6,
-    6
+    12,
+    12
    ],
    "warning": "",
    "better": "",
@@ -5779,6 +5753,126 @@
     ],
     [
      0.795,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.329,
+     0
+    ],
+    [
+     0.921,
+     0
+    ],
+    [
+     0.863,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.535,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.204,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.738,
+     0
+    ],
+    [
+     0.396,
+     0
+    ],
+    [
+     0.408,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.077,
+     0
+    ],
+    [
+     0.631,
+     0
+    ],
+    [
+     0.612,
+     0
+    ],
+    [
+     0.252,
+     0
+    ],
+    [
+     0.281,
+     0
+    ],
+    [
+     0.865,
+     0
+    ],
+    [
+     0.815,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.329,
+     0
+    ],
+    [
+     0.921,
+     0
+    ],
+    [
+     0.863,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.535,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.204,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.738,
      0
     ]
    ]
@@ -6106,7 +6200,7 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
+   "why": "The last step can leave a program or .o file that looks new but is not finished.",
    "cleanup": "make clean && make",
    "cleanup_worked": [
     15,
@@ -6397,7 +6491,7 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
+   "why": "A file can look new while it is not finished.",
    "cleanup": "cmake --build <folder> --clean-first",
    "cleanup_worked": [
     13,
@@ -7554,7 +7648,7 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
+   "why": "The second try can skip classes that were never compiled, and packs a jar without them.",
    "cleanup": "mvn clean package",
    "cleanup_worked": [
     9,
@@ -10041,13 +10135,13 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
-   "cleanup": "git fetch",
+   "why": "A lock file can stay behind.",
+   "cleanup": "find .git -name \"*.lock\" -delete && git fetch",
    "cleanup_worked": [
     13,
     13
    ],
-   "warning": "",
+   "warning": "Only when no other git command is still running in this folder.",
    "better": "",
    "it_said": "error: cannot lock ref 'refs/heads/got': Unable to create 'git-fetch/.git/refs/heads/got.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
    "match": "^git (fetch|remote update)\\b",
@@ -24663,7 +24757,7 @@
     }
    },
    "not_repeatable": false,
-   "why": "",
+   "why": "dpkg has to finish the packages it started first. It can also still be busy for a moment after apt was killed: then wait and try again.",
    "cleanup": "dpkg --configure -a && apt-get install -f, then install again",
    "cleanup_worked": [
     8,
@@ -24962,6 +25056,170 @@
     ],
     [
      0.018,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "docker-build",
+   "tool": "docker",
+   "title": "docker build",
+   "group": "Projects and builds",
+   "version": "28.0.4",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "second": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "Only finished steps are kept.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^docker (buildx )?build\\b",
+   "order": 91,
+   "test": {
+    "command": "docker build -q -t halfway-x .",
+    "check": "docker run --rm halfway-x sh -c \"wc -l < /b\" | grep -qx 200000",
+    "cleanup": "docker build -q -t halfway-x ."
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.779,
      0
     ]
    ]

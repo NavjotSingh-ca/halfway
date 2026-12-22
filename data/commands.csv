@@ -5,22 +5,21 @@ npm-ci,npm ci,12.2.3,safe,60,60,0,0,0,,
 pnpm-install,pnpm install,12.30.1,leftovers,60,37,0,0,23,rm -rf node_modules && pnpm install,
 yarn-install,yarn install (Yarn 1),1.22.22,safe,60,60,0,0,0,,
 bun-install,bun install,1.5.0,safe,60,60,0,0,0,,
-npm-install-package,npm install <package> in a finished project,12.2.3,safe,30,30,0,0,0,,
+npm-install-package,npm install <package> in a finished project,12.2.3,safe,60,60,0,0,0,,
 npm-install-global,npm install -g,12.2.3,safe,60,60,0,0,0,,
 npm-create-vite,npm create vite,12.2.3,broken,60,58,2,0,0,rm -rf <app> && npm create vite@latest <app>,Only if you have not changed anything in that folder yet.
 pip-install,pip install,pip 26.2.1 from /usr/local/lib/python3.13/site-packages/pip and pip 26.3 from /opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pip,safe,60,60,0,0,0,,
 pip-upgrade,pip install --upgrade,pip 26.2.1 from /usr/local/lib/python3.13/site-packages/pip and pip 26.3 from /opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pip,leftovers,60,34,0,0,26,"remove the package folder, its .dist-info folder and folders that start with ~ from site-packages, then run it again",
 uv-pip-install,uv pip install,uv 0.14.0,broken,60,33,24,3,0,uv pip install --reinstall <same packages>,
 uv-sync,uv sync,uv 0.14.0,broken,60,36,24,0,0,rm -rf .venv && uv sync,
-uv-add,uv add <package>,uv 0.14.0,broken,60,50,10,0,0,rm -rf .venv && uv sync,
-poetry-install,poetry install,Poetry,broken,60,55,5,0,0,"remove the virtual environment (poetry env remove --all, or rm -rf .venv), then poetry install",
+uv-add,uv add <package>,uv 0.14.0,broken,60,50,10,0,0,rm -rf .venv && uv add <package>,
+poetry-install,poetry install,Poetry,broken,60,55,5,0,0,"remove the virtual environment (rm -rf .venv, or poetry env remove --all), then poetry install",
 python-venv,python -m venv,3.13.18,broken,60,38,22,0,0,rm -rf <folder> && python3 -m venv <folder>,
 pipx-install,pipx install,1.4.3 and 1.16.7,broken,60,13,47,0,0,pipx install --force <package>,
 gem-install,gem install,3.6.9,safe,30,30,0,0,0,,
 bundle-install,bundle install,Bundler version 2.6.9,safe,30,30,0,0,0,,
-composer-install,composer install,2.7.1,broken,29,8,21,0,0,rm -rf vendor && composer install,
 go-build,go build,go version go1.24.7 linux/amd64 and go version go1.26.11 linux/amd64,safe,60,60,0,0,0,,
-cargo-build,cargo build,1.97.0,safe,30,30,0,0,0,,
+cargo-build,cargo build,1.97.0 and 1.100.1,safe,60,60,0,0,0,,
 make-redirect,"make, with a recipe that writes using >",Make 4.3,broken,60,33,27,0,0,"delete the file it was writing (or make clean), then make",
 make-c,"make, for a C program",Make 4.3,broken,60,57,2,1,0,make clean && make,
 cmake-build,cmake --build,cmake version 3.28.3 and cmake version 3.31.6,stuck,60,59,0,1,0,cmake --build <folder> --clean-first,
@@ -36,7 +35,7 @@ git-rebase,git rebase,2.43.0 and 2.56.1,stuck,60,0,0,60,0,"find .git -name ""*.l
 git-stash,git stash,2.43.0 and 2.56.1,broken,60,17,11,32,0,"find .git -name ""*.lock"" -delete && git stash, then compare git stash list",Do not drop a stash before you have looked inside. Only when no other git command is still running in this folder.
 git-stash-pop,git stash pop,2.43.0 and 2.56.1,stuck,58,6,0,52,0,"find .git -name ""*.lock"" -delete && git reset --hard && git stash pop",Check with git stash list that the stash is still there before the reset. Only when no other git command is still running in this folder.
 git-reset-hard,git reset --hard,2.43.0 and 2.56.1,stuck,60,24,0,36,0,"find .git -name ""*.lock"" -delete && git reset --hard <commit>",This throws away changes you have not committed. Only when no other git command is still running in this folder.
-git-fetch,git fetch,2.43.0 and 2.56.1,stuck,60,59,0,1,0,git fetch,
+git-fetch,git fetch,2.43.0 and 2.56.1,stuck,60,59,0,1,0,"find .git -name ""*.lock"" -delete && git fetch",Only when no other git command is still running in this folder.
 git-pull,git pull,2.43.0 and 2.56.1,stuck,60,43,0,17,0,"find .git -name ""*.lock"" -delete && git reset --hard && git clean -fd && git pull",This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.
 git-gc,git gc,2.43.0 and 2.56.1,leftovers,60,45,0,0,15,"find .git -name ""*.lock"" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* && git gc",Only when no other git command is still running in this folder.
 git-worktree-add,git worktree add,2.43.0 and 2.56.1,stuck,59,23,0,36,0,git worktree remove -f -f <folder>; rm -rf <folder>; git worktree prune && git worktree add <folder> <branch>,
@@ -89,4 +88,5 @@ mkdir-or-extract,test -d folder || tar -xzf,tar,broken,60,6,54,0,0,rm -rf <folde
 dpkg-install,dpkg -i,Debian 'dpkg' package management program version 1.22.6,safe,60,60,0,0,0,,
 apt-get-install,apt-get install -y,apt 2.8.4,stuck,30,27,0,3,0,"dpkg --configure -a && apt-get install -f, then install again",
 docker-pull,docker pull,28.0.4,safe,30,30,0,0,0,,
+docker-build,docker build,28.0.4,safe,30,30,0,0,0,,
 playwright-install,npx playwright install chromium,Version 1.66.1,safe,30,30,0,0,0,,
