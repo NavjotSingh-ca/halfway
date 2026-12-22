@@ -14,8 +14,8 @@ Not always. We killed <!--commands-->93<!--/--> commands <!--kills-->5,254<!--/-
 | `redis-cli --pipe, adding to a list` | 58 of 60 kills |
 | `wget` | 57 of 60 kills |
 | `wget -nc (skip if it exists)` | 57 of 60 kills |
-| `test -f file || curl -o file` | 56 of 60 kills |
-| `test -d folder || tar -xzf` | 54 of 60 kills |
+| `test -f file \|\| curl -o file` | 56 of 60 kills |
+| `test -d folder \|\| tar -xzf` | 54 of 60 kills |
 | `mv folder to another disk` | 53 of 59 kills |
 | `cp -r folder new-name` | 53 of 60 kills |
 | `psql -f file.sql` | 52 of 60 kills |

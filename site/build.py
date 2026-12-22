@@ -80,7 +80,7 @@ open('docs/llms.txt','w').write(txt.strip()+'\n')
 if os.path.exists('README.md'):
     s=open('README.md').read()
     worst=sorted([c for c in out if c['verdict']=='broken'],key=lambda c:-c['tested']['silent']/c['tested']['kills'])
-    tab='\n| Command | Second try says it worked, but the result is wrong |\n| --- | --- |\n'+'\n'.join(f'| `{c["title"]}` | {c["tested"]["silent"]} of {c["tested"]["kills"]} kills |' for c in worst)+'\n'
+    tab='\n| Command | Second try says it worked, but the result is wrong |\n| --- | --- |\n'+'\n'.join(f'| `{c["title"].replace("|",chr(92)+"|")}` | {c["tested"]["silent"]} of {c["tested"]["kills"]} kills |' for c in worst)+'\n'
     for k,v in dict(commands=len(out),kills=say(kills),broken=count['broken'],stuck=count['stuck'],leftovers=count['leftovers'],safe=count['safe'],both=len(both),same=same,cleanups=f"{say(meta['cleanup_worked'][0])} of {say(meta['cleanup_worked'][1])}",table=tab).items(): s=re.sub(rf'(<!--{k}-->).*?(<!--/-->)',lambda m:m[1]+str(v)+m[2],s,flags=re.S)
     open('README.md','w').write(s)
 print(meta)
