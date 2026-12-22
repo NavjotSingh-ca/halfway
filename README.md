@@ -2,7 +2,7 @@
 
 **A command got killed. You run it again and it says it worked. Did it?**
 
-Not always. We killed <!--commands-->81<!--/--> commands <!--kills-->2,407<!--/--> times, ran each one again and checked the result. <!--broken-->27<!--/--> of them can say it worked while files are missing, damaged or there twice.
+Not always. We killed <!--commands-->82<!--/--> commands <!--kills-->2,437<!--/--> times, ran each one again and checked the result. <!--broken-->27<!--/--> of them can say it worked while files are missing, damaged or there twice.
 
 [See all commands](https://navjotsingh-ca.github.io/halfway/)
 
@@ -38,7 +38,7 @@ Not always. We killed <!--commands-->81<!--/--> commands <!--kills-->2,407<!--/-
 | `git submodule update --init` | 2 of 30 kills |
 <!--/-->
 
-<!--stuck-->16<!--/--> more commands fail until you clean up, <!--leftovers-->6<!--/--> get it right but leave extra files or end with an error, and <!--safe-->32<!--/--> were right every time.
+<!--stuck-->17<!--/--> more commands fail until you clean up, <!--leftovers-->6<!--/--> get it right but leave extra files or end with an error, and <!--safe-->32<!--/--> were right every time.
 
 ## Use it
 
@@ -67,7 +67,7 @@ It only looks things up. It never runs or deletes anything, and works offline.
 1. Run the command to the end three times, to know how long it takes and when it writes files.
 2. Kill it at about 30 different moments: 20 times hard (SIGKILL), 10 times gently first (SIGTERM).
 3. After each kill, run the same command again and check the result: every file, or every row.
-4. If it is wrong, run the cleanup and check again. The cleanups worked <!--cleanups-->1,426 of 1,426<!--/--> times.
+4. If it is wrong, run the cleanup and check again. The cleanups worked <!--cleanups-->1,437 of 1,437<!--/--> times.
 
 Everything runs twice, once on our computer and once on GitHub's. Of <!--both-->0<!--/--> commands tested on both, <!--same-->0<!--/--> got the same verdict.
 

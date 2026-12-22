@@ -1,6 +1,6 @@
 # Halfway
 
-> What commands leave behind when they are killed halfway, and whether running them again repairs it. 81 commands, killed 2,407 times.
+> What commands leave behind when they are killed halfway, and whether running them again repairs it. 82 commands, killed 2,437 times.
 
 Data: https://navjotsingh-ca.github.io/halfway/commands.json
 MCP server: npx -y github:NavjotSingh-ca/halfway mcp
@@ -39,6 +39,7 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 
 - git clone: rm -rf <folder> && git clone <url>
 - git checkout <branch>: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git checkout <branch> (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
+- git add and git commit: find .git -name "*.lock" -delete , then add and commit again (careful: Only when no other git command is still running in this folder.)
 - git merge: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git merge <branch> (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
 - git rebase: find .git -name "*.lock" -delete; git rebase --abort || rm -rf .git/rebase-merge; git checkout -f <branch> && git reset --hard <your last commit> && git clean -fd, then rebase again (careful: This throws away changes you have not committed. Find your last commit with git reflog first. Only when no other git command is still running in this folder.)
 - git stash pop: find .git -name "*.lock" -delete && git reset --hard && git stash pop (careful: Check with git stash list that the stash is still there before the reset. Only when no other git command is still running in this folder.)

@@ -18,6 +18,7 @@ sys.path.insert(0,HERE)
 S=os.environ.get('SHARED','/tmp/halfway-shared'); W=os.environ.get('WORK','/tmp/halfway-work')
 RUN=os.environ.get('RUN','first'); KILLS=int(os.environ.get('KILLS',20)); TERMS=int(os.environ.get('TERMS',10)); DIRECT=int(os.environ.get('DIRECT',6))
 ENV={**os.environ,'S':S,'K':HERE,'CI':'1','LC_ALL':'C.UTF-8','GIT_TERMINAL_PROMPT':'0','GIT_AUTHOR_NAME':'a','GIT_AUTHOR_EMAIL':'a@a','GIT_COMMITTER_NAME':'a','GIT_COMMITTER_EMAIL':'a@a',
+     'GIT_CONFIG_COUNT':'2','GIT_CONFIG_KEY_0':'gc.auto','GIT_CONFIG_VALUE_0':'0','GIT_CONFIG_KEY_1':'maintenance.auto','GIT_CONFIG_VALUE_1':'false',   # no cleaning up in the background while a result is checked
      'PATH':S+'/bin:'+os.environ['PATH']}
 
 def start(cmd,d): return subprocess.Popen(['bash','-c',cmd],cwd=d,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,start_new_session=True,env=ENV)
