@@ -6,17 +6,17 @@
   "repository": "https://github.com/NavjotSingh-ca/halfway",
   "license": "CC0-1.0 (data), MIT (code)",
   "measured_on": "2026-12-22",
-  "commands": 91,
-  "kills": 5194,
-  "broken": 29,
+  "commands": 93,
+  "kills": 5254,
+  "broken": 30,
   "stuck": 20,
   "leftovers": 7,
-  "safe": 35,
+  "safe": 36,
   "tested_twice": 84,
   "same_verdict_twice": 79,
   "cleanup_worked": [
-   3026,
-   3027
+   3044,
+   3045
   ]
  },
  "commands": [
@@ -5291,6 +5291,334 @@
     ],
     [
      0.399,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "composer-install",
+   "tool": "composer",
+   "title": "composer install",
+   "group": "Packages",
+   "version": "2.7.1",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 24,
+    "silent": 5,
+    "fails": 1,
+    "leftovers": 0
+   },
+   "by_run": {
+    "second": {
+     "fine": 24,
+     "silent": 5,
+     "fails": 1,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "rm -rf vendor && composer install",
+   "cleanup_worked": [
+    12,
+    12
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "gress] [--no-install] [--audit] [--audit-format AUDIT-FORMAT] [-v|vv|vvv|--verbose] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--] [<packages>...]",
+   "match": "^composer (install|update|require)\\b",
+   "order": 19,
+   "test": {
+    "command": "composer install -q --no-interaction",
+    "check": "php -r \"require 'vendor/autoload.php'; new Symfony\\Component\\Console\\Application; new Monolog\\Logger('a'); new GuzzleHttp\\Client;\" && diff -rq -x \"autoload*\" -x \"installed.*\" vendor $S/comp/vendor",
+    "cleanup": "rm -rf vendor && composer install -q --no-interaction"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.874,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.673,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.469,
+     3
+    ],
+    [
+     0.776,
+     0
+    ],
+    [
+     0.797,
+     0
+    ],
+    [
+     0.397,
+     3
+    ],
+    [
+     0.594,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.392,
+     2
+    ],
+    [
+     0.631,
+     0
+    ],
+    [
+     0.719,
+     0
+    ],
+    [
+     0.252,
+     0
+    ],
+    [
+     0.516,
+     0
+    ],
+    [
+     0.866,
+     0
+    ],
+    [
+     0.845,
+     0
+    ],
+    [
+     0.487,
+     3
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.921,
+     3
+    ],
+    [
+     0.874,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.673,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.469,
+     3
+    ],
+    [
+     0.776,
+     0
+    ],
+    [
+     0.797,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "go-mod-download",
+   "tool": "go",
+   "title": "go mod download",
+   "group": "Packages",
+   "version": "go version go1.26.11 linux/amd64",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "second": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "go clean -modcache && go mod download",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "This empties the download cache of all Go projects.",
+   "better": "",
+   "it_said": "",
+   "match": "^go (mod (download|tidy)|get)\\b",
+   "order": 20,
+   "test": {
+    "command": "GOPROXY=file://$S/gomod/cache/download GONOSUMDB=* GOFLAGS=\"-modcacherw -mod=mod\" GOMODCACHE=$PWD/m go mod download",
+    "check": "diff -rq -x cache -x \"*.lock\" m $S/goref",
+    "cleanup": "rm -rf m && GOPROXY=file://$S/gomod/cache/download GONOSUMDB=* GOFLAGS=\"-modcacherw -mod=mod\" GOMODCACHE=$PWD/m go mod download"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.779,
      0
     ]
    ]

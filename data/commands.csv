@@ -18,6 +18,8 @@ python-venv,python -m venv,3.13.18,broken,60,38,22,0,0,rm -rf <folder> && python
 pipx-install,pipx install,1.4.3 and 1.16.7,broken,60,13,47,0,0,pipx install --force <package>,
 gem-install,gem install,3.6.9,safe,30,30,0,0,0,,
 bundle-install,bundle install,Bundler version 2.6.9,safe,30,30,0,0,0,,
+composer-install,composer install,2.7.1,broken,30,24,5,1,0,rm -rf vendor && composer install,
+go-mod-download,go mod download,go version go1.26.11 linux/amd64,safe,30,30,0,0,0,,
 go-build,go build,go version go1.24.7 linux/amd64 and go version go1.26.11 linux/amd64,safe,60,60,0,0,0,,
 cargo-build,cargo build,1.97.0 and 1.100.1,safe,60,60,0,0,0,,
 make-redirect,"make, with a recipe that writes using >",Make 4.3,broken,60,33,27,0,0,"delete the file it was writing (or make clean), then make",

@@ -2,7 +2,7 @@
 
 **A command got killed. You run it again and it says it worked. Did it?**
 
-Not always. We killed <!--commands-->91<!--/--> commands <!--kills-->5,194<!--/--> times, ran each one again and checked the result. <!--broken-->29<!--/--> of them can say it worked while files are missing, damaged or there twice.
+Not always. We killed <!--commands-->93<!--/--> commands <!--kills-->5,254<!--/--> times, ran each one again and checked the result. <!--broken-->30<!--/--> of them can say it worked while files are missing, damaged or there twice.
 
 [See all commands](https://navjotsingh-ca.github.io/halfway/)
 
@@ -33,6 +33,7 @@ Not always. We killed <!--commands-->91<!--/--> commands <!--kills-->5,194<!--/-
 | `npm install` | 11 of 60 kills |
 | `git stash` | 11 of 60 kills |
 | `uv add <package>` | 10 of 60 kills |
+| `composer install` | 5 of 30 kills |
 | `mvn package` | 3 of 30 kills |
 | `poetry install` | 5 of 60 kills |
 | `git submodule update --init` | 5 of 60 kills |
@@ -40,7 +41,7 @@ Not always. We killed <!--commands-->91<!--/--> commands <!--kills-->5,194<!--/-
 | `make, for a C program` | 2 of 60 kills |
 <!--/-->
 
-<!--stuck-->20<!--/--> more commands fail until you clean up, <!--leftovers-->7<!--/--> get it right but leave extra files or end with an error, and <!--safe-->35<!--/--> were right every time.
+<!--stuck-->20<!--/--> more commands fail until you clean up, <!--leftovers-->7<!--/--> get it right but leave extra files or end with an error, and <!--safe-->36<!--/--> were right every time.
 
 ## Use it
 
@@ -69,7 +70,7 @@ It only looks things up. It never runs or deletes anything, and works offline.
 1. Run the command to the end three times, to know how long it takes and when it writes files.
 2. Kill it at about 30 different moments: 20 times hard (SIGKILL), 10 times gently first (SIGTERM).
 3. After each kill, run the same command again and check the result: every file, or every row.
-4. If it is wrong, run the cleanup and check again. The cleanups worked <!--cleanups-->3,026 of 3,027<!--/--> times.
+4. If it is wrong, run the cleanup and check again. The cleanups worked <!--cleanups-->3,044 of 3,045<!--/--> times.
 
 Everything runs twice, once on our computer and once on GitHub's. Of <!--both-->84<!--/--> commands tested on both, <!--same-->79<!--/--> got the same verdict.
 

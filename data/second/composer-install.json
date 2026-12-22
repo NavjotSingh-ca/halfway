@@ -1,0 +1,304 @@
+{
+ "id": "composer-install",
+ "version": "Composer version 2.7.1 2024-02-09 15:26:28",
+ "seconds": 0.62,
+ "writes": [
+  0.24,
+  0.57
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.191,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.339,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.542,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.336,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.417,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.101,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.291,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in vendor/composer: 5b72cb35\nOnly in vendor/composer: tmp-d6706b46a6147137ca8ecb09614d98db.zip",
+   "cleanup": true
+  },
+  {
+   "at": 0.481,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.494,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.246,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "in vendor/composer: 980c63ff\nOnly in vendor/composer: a45f84d9\nOnly in vendor/composer: a72fa5a3\nOnly in vendor/composer: ba62a4c1\nOnly in vendor/composer: be3976ad\nOnly in vendor/composer: c3e72516\nOnly in vendor/composer: c7deb78a\nOnly in vendor/composer: ce6f53d3\nOnly in vendor/composer: f660eda4",
+   "cleanup": true
+  },
+  {
+   "at": 0.368,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.243,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "INSTALL] [--dry-run] [--download-only] [--dev] [--no-suggest] [--no-dev] [--no-autoloader] [--no-progress] [--no-install] [--audit] [--audit-format AUDIT-FORMAT] [-v|vv|vvv|--verbose] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--] [<packages>...]",
+   "wrong": "e or directory in Command line code on line 1\nPHP Stack trace:\nPHP   1. {main}() Command line code:0\nPHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/usr/share/php') in Command line code:1\nStack trace:\n#0 {main}\n  thrown in Command line code on line 1",
+   "cleanup": true
+  },
+  {
+   "at": 0.391,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.446,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.156,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.32,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.537,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.524,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.302,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in vendor/composer: 67544cd8\nOnly in vendor/composer: tmp-d6706b46a6147137ca8ecb09614d98db.zip",
+   "cleanup": true
+  },
+  {
+   "at": 0.191,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.339,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.571,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "d66bdad2808fdd78f396b3501b2d25a6.zip\nOnly in vendor/composer: tmp-d6706b46a6147137ca8ecb09614d98db.zip\nOnly in vendor/composer: tmp-e20871f96416ae47ecab4aa8dc90b065.zip\nOnly in vendor/composer: tmp-eb64e6d7c058eaba637816d037387c5f.zip\nOnly in vendor/composer: tmp-fcae73d7cb161d76aec35a753ffe6e06.zip",
+   "cleanup": true
+  },
+  {
+   "at": 0.542,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.336,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.417,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.101,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.291,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "\nOnly in vendor/composer: b01f4b4c\nOnly in vendor/composer: d474baa4\nOnly in vendor/composer: e450bece\nOnly in vendor/composer: tmp-d6706b46a6147137ca8ecb09614d98db.zip\nOnly in vendor/composer: tmp-eb777604c4620646906bed42a68ed549.zip\nOnly in vendor/composer: tmp-fcae73d7cb161d76aec35a753ffe6e06.zip",
+   "cleanup": true
+  },
+  {
+   "at": 0.481,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.494,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.191,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.339,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.542,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.336,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.417,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.101,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}
