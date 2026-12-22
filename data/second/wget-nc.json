@@ -1,0 +1,373 @@
+{
+ "id": "wget-nc",
+ "version": "GNU Wget 1.21.4 built on linux-gnu.",
+ "seconds": 0.51,
+ "writes": [
+  0.5,
+  0.51
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.16,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 1920000, in line 7645",
+   "cleanup": true
+  },
+  {
+   "at": 0.5,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5880000, in line 23170",
+   "cleanup": true
+  },
+  {
+   "at": 0.478,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5640000, in line 22249",
+   "cleanup": true
+  },
+  {
+   "at": 0.281,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 3360000, in line 13343",
+   "cleanup": true
+  },
+  {
+   "at": 0.084,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 960000, in line 3822",
+   "cleanup": true
+  },
+  {
+   "at": 0.498,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5880000, in line 23170",
+   "cleanup": true
+  },
+  {
+   "at": 0.403,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 4800000, in line 18997",
+   "cleanup": true
+  },
+  {
+   "at": 0.206,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 2400000, in line 9548",
+   "cleanup": true
+  },
+  {
+   "at": 0.501,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5880000, in line 23170",
+   "cleanup": true
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 120000, in line 495",
+   "cleanup": true
+  },
+  {
+   "at": 0.497,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5880000, in line 23170",
+   "cleanup": true
+  },
+  {
+   "at": 0.328,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 3840000, in line 15238",
+   "cleanup": true
+  },
+  {
+   "at": 0.131,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 1560000, in line 6217",
+   "cleanup": true
+  },
+  {
+   "at": 0.499,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5880000, in line 23170",
+   "cleanup": true
+  },
+  {
+   "at": 0.449,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5280000, in line 20860",
+   "cleanup": true
+  },
+  {
+   "at": 0.252,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 3000000, in line 11876",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 720000, in line 2881",
+   "cleanup": true
+  },
+  {
+   "at": 0.498,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5880000, in line 23170",
+   "cleanup": true
+  },
+  {
+   "at": 0.374,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 4440000, in line 17571",
+   "cleanup": true
+  },
+  {
+   "at": 0.177,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 2160000, in line 8599",
+   "cleanup": true
+  },
+  {
+   "at": 0.16,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 1920000, in line 7645",
+   "cleanup": true
+  },
+  {
+   "at": 0.5,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5880000, in line 23170",
+   "cleanup": true
+  },
+  {
+   "at": 0.478,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5640000, in line 22249",
+   "cleanup": true
+  },
+  {
+   "at": 0.281,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 3360000, in line 13343",
+   "cleanup": true
+  },
+  {
+   "at": 0.084,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 960000, in line 3822",
+   "cleanup": true
+  },
+  {
+   "at": 0.498,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 5880000, in line 23170",
+   "cleanup": true
+  },
+  {
+   "at": 0.403,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 4800000, in line 18997",
+   "cleanup": true
+  },
+  {
+   "at": 0.206,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 2400000, in line 9548",
+   "cleanup": true
+  },
+  {
+   "at": 0.501,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.009,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on file.bin after byte 120000, in line 495",
+   "cleanup": true
+  },
+  {
+   "at": 0.16,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.5,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.478,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.281,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.084,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.498,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

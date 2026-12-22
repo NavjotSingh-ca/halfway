@@ -1,0 +1,343 @@
+{
+ "id": "tar-extract-k",
+ "version": "tar (GNU tar) 1.35",
+ "seconds": 0.06,
+ "writes": [
+  0,
+  0.05
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d9/18.txt and tree/d9/18.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d34/32.txt and tree/d34/32.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d3/3.txt and tree/d3/3.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.028,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d37/1.txt and tree/d37/1.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.01,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d13/9.txt and tree/d13/9.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.041,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d24/2.txt and tree/d24/2.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d20/16.txt and tree/d20/16.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.041,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.033,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d19/1.txt and tree/d19/1.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d34/6.txt and tree/d34/6.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.013,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d32/5.txt and tree/d32/5.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.045,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d33/9.txt and tree/d33/9.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.025,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d39/13.txt and tree/d39/13.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.006,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.02,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d9/18.txt and tree/d9/18.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d34/1.txt and tree/d34/1.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d3/26.txt and tree/d3/26.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.028,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d37/1.txt and tree/d37/1.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.01,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d14/28.txt and tree/d14/28.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.009,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.05,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.041,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d38/13.txt and tree/d38/13.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.021,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d20/4.txt and tree/d20/4.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.028,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.01,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": "pipx-install",
+ "version": "1.16.7",
+ "seconds": 0.36,
+ "writes": [
+  0.13,
+  0.34
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.113,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.198,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.338,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.325,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.199,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.246,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.168,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.285,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.295,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.146,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.216,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.138,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.232,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.265,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.093,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.186,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.318,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.314,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.113,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.198,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.338,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.325,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.199,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.246,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.168,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.285,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.295,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.113,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.198,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.338,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.325,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.199,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.246,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Halfway
 
-> What commands leave behind when they are killed halfway, and whether running them again repairs it. 82 commands, killed 2,437 times.
+> What commands leave behind when they are killed halfway, and whether running them again repairs it. 91 commands, killed 5,073 times.
 
 Data: https://navjotsingh-ca.github.io/halfway/commands.json
 MCP server: npx -y github:NavjotSingh-ca/halfway mcp
@@ -12,11 +12,14 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - npm create vite: rm -rf <app> && npm create vite@latest <app> (careful: Only if you have not changed anything in that folder yet.)
 - uv pip install: uv pip install --reinstall <same packages>
 - uv sync: rm -rf .venv && uv sync
+- uv add <package>: rm -rf .venv && uv sync
 - poetry install: remove the virtual environment (poetry env remove --all, or rm -rf .venv), then poetry install
 - python -m venv: rm -rf <folder> && python3 -m venv <folder>
 - pipx install: pipx install --force <package>
+- composer install: rm -rf vendor && composer install
 - make, with a recipe that writes using >: delete the file it was writing (or make clean), then make
 - make, for a C program: make clean && make
+- mvn package: mvn clean package
 - git stash: find .git -name "*.lock" -delete && git stash, then compare git stash list (careful: Do not drop a stash before you have looked inside. Only when no other git command is still running in this folder.)
 - git submodule update --init: git submodule deinit -f --all; rm -rf .git/modules/<name> && git submodule update --init (careful: This removes changes inside the submodule.)
 - psql -f file.sql: drop and create the database, then load the file again (careful: Dropping a database deletes everything in it.)
@@ -37,6 +40,7 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 
 ## Fails until you clean up
 
+- cmake --build: cmake --build <folder> --clean-first
 - git clone: rm -rf <folder> && git clone <url>
 - git checkout <branch>: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git checkout <branch> (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
 - git add and git commit: find .git -name "*.lock" -delete , then add and commit again (careful: Only when no other git command is still running in this folder.)
@@ -44,6 +48,7 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - git rebase: find .git -name "*.lock" -delete; git rebase --abort || rm -rf .git/rebase-merge; git checkout -f <branch> && git reset --hard <your last commit> && git clean -fd, then rebase again (careful: This throws away changes you have not committed. Find your last commit with git reflog first. Only when no other git command is still running in this folder.)
 - git stash pop: find .git -name "*.lock" -delete && git reset --hard && git stash pop (careful: Check with git stash list that the stash is still there before the reset. Only when no other git command is still running in this folder.)
 - git reset --hard: find .git -name "*.lock" -delete && git reset --hard <commit> (careful: This throws away changes you have not committed. Only when no other git command is still running in this folder.)
+- git fetch: git fetch
 - git pull: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git pull (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
 - git worktree add: git worktree remove -f -f <folder>; rm -rf <folder>; git worktree prune && git worktree add <folder> <branch>
 - Django migrate, on SQLite: if it says a table already exists: restore your backup, or remove that table by hand, then migrate (careful: Make a copy of the database first.)
@@ -54,10 +59,12 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - zstd -d file.zst: zstd -d -f <file>
 - xz -d file.xz: xz -d -f <file>
 - bunzip2 file.bz2: bunzip2 -f <file>
+- apt-get install -y: dpkg --configure -a && apt-get install -f, then install again
 
 ## Right, but not clean
 
 - pnpm install: rm -rf node_modules && pnpm install
+- pip install --upgrade: remove the package folder, its .dist-info folder and folders that start with ~ from site-packages, then run it again
 - git gc: find .git -name "*.lock" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* && git gc (careful: Only when no other git command is still running in this folder.)
 - pg_restore: drop and create the database, then pg_restore again (careful: Dropping a database deletes everything in it.)
 - rsync -a: rsync -a --delete <from>/ <to>/ (careful: --delete also removes other files in the target folder that are not in the source.)
@@ -67,18 +74,18 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 ## Safe to run again
 
 - npm ci
+- yarn install (Yarn 1)
 - bun install
 - npm install <package> in a finished project
 - npm install -g
 - pip install
-- uv add <package>
+- gem install
+- bundle install
 - go build
 - cargo build
-- cmake --build
 - ninja
 - tsc --incremental
 - vite build
-- git fetch
 - psql -1 -f file.sql (one transaction)
 - pg_dump > file
 - CREATE INDEX CONCURRENTLY IF NOT EXISTS
@@ -98,3 +105,5 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - wget -c (continue)
 - curl | tar -xz
 - dpkg -i
+- docker pull
+- npx playwright install chromium

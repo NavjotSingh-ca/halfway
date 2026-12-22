@@ -1,0 +1,340 @@
+{
+ "id": "git-reset-hard",
+ "version": "git version 2.56.1",
+ "seconds": 0.11,
+ "writes": [
+  0,
+  0.07
+ ],
+ "again": {
+  "code": 0,
+  "right": false,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.022,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.039,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.046,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.002,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.045,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.018,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.022,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.062,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.039,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.012,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.046,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.029,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.002,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.022,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.039,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

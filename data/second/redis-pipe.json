@@ -1,0 +1,376 @@
+{
+ "id": "redis-pipe",
+ "version": "redis-cli 7.0.15",
+ "seconds": 0.16,
+ "writes": [
+  0,
+  0.16
+ ],
+ "again": {
+  "code": 0,
+  "right": false,
+  "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000"
+ },
+ "kills": [
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.128,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.104,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.104,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.042,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.042,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.143,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.08,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.08,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.018,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.018,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.027,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.027,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.003,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.003,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

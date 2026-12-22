@@ -1,0 +1,325 @@
+{
+ "id": "uv-pip-install",
+ "version": "uv 0.14.0 (x86_64-unknown-linux-gnu)",
+ "seconds": 0.11,
+ "writes": [
+  0.05,
+  0.08
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.059,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.08,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "\nmissing pandas/io/json/_table_schema.py\nmissing pandas/io/sas/__init__.py\nmissing pandas/io/sas/sas7bdat.py\nmissing pandas/io/sas/sas_constants.py\nmissing pandas/io/sas/sas_xport.py\nmissing pandas/io/sas/sasreader.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.io._util'\")\n25 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "acific/Tahiti\nmissing tzdata/zoneinfo/Pacific/Tarawa\nmissing tzdata/zoneinfo/Pacific/Tongatapu\nmissing tzdata/zoneinfo/Pacific/Truk\nmissing tzdata/zoneinfo/Pacific/Wake\nmissing tzdata/zoneinfo/Pacific/Wallis\nmissing tzdata/zoneinfo/Pacific/Yap\nmissing tzdata/zoneinfo/Pacific/__init__.py\n411 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.067,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "issing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n1424 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.054,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.075,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "missing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n690 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.046,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ssing tzdata/zoneinfo/US/Eastern\nmissing tzdata/zoneinfo/US/Hawaii\nmissing tzdata/zoneinfo/US/Indiana-Starke\nmissing tzdata/zoneinfo/US/Michigan\nmissing tzdata/zoneinfo/US/Mountain\nmissing tzdata/zoneinfo/US/Pacific\nmissing tzdata/zoneinfo/US/Samoa\nmissing tzdata/zoneinfo/US/__init__.py\n533 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.002,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.049,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.073,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "issing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n1141 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.07,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "issing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n1446 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.057,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.078,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "missing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n346 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.065,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "error: Failed to read metadata for: pandas==2.3.2\n  cause: failed to open file `uv-pip-install/v/lib/python3.13/site-packages/pandas-2.3.2.dist-info/METADATA`: No such file or directory (os error 2)",
+   "wrong": "/US/Samoa\nmissing tzdata/zoneinfo/US/__init__.py\nno RECORD or METADATA in pandas-2.3.2.dist-info\nimport flask ModuleNotFoundError(\"No module named 'werkzeug'\")\nimport requests ModuleNotFoundError(\"No module named 'requests'\")\nimport pandas ModuleNotFoundError(\"No module named 'pandas'\")\n571 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.059,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.08,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "s/readers.py\nmissing pandas/io/pickle.py\nmissing pandas/io/sas/__init__.py\nmissing pandas/io/sas/sas7bdat.py\nmissing pandas/io/sas/sas_constants.py\nmissing pandas/io/sas/sas_xport.py\nmissing pandas/io/sas/sasreader.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.io._util'\")\n49 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.062,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "acific/Tahiti\nmissing tzdata/zoneinfo/Pacific/Tarawa\nmissing tzdata/zoneinfo/Pacific/Tongatapu\nmissing tzdata/zoneinfo/Pacific/Truk\nmissing tzdata/zoneinfo/Pacific/Wake\nmissing tzdata/zoneinfo/Pacific/Wallis\nmissing tzdata/zoneinfo/Pacific/Yap\nmissing tzdata/zoneinfo/Pacific/__init__.py\n398 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.067,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "error: Failed to read metadata for: pandas==2.3.2\n  cause: failed to open file `uv-pip-install/v/lib/python3.13/site-packages/pandas-2.3.2.dist-info/METADATA`: No such file or directory (os error 2)",
+   "wrong": "oneinfo/Mexico/General\nmissing tzdata/zoneinfo/Mexico/__init__.py\nno RECORD or METADATA in werkzeug-3.1.9.dist-info\nno RECORD or METADATA in pandas-2.3.2.dist-info\nimport flask ModuleNotFoundError(\"No module named 'werkzeug'\")\nimport pandas ModuleNotFoundError(\"No module named 'pandas'\")\n40 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.054,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.075,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.046,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.062,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "acific/Tahiti\nmissing tzdata/zoneinfo/Pacific/Tarawa\nmissing tzdata/zoneinfo/Pacific/Tongatapu\nmissing tzdata/zoneinfo/Pacific/Truk\nmissing tzdata/zoneinfo/Pacific/Wake\nmissing tzdata/zoneinfo/Pacific/Wallis\nmissing tzdata/zoneinfo/Pacific/Yap\nmissing tzdata/zoneinfo/Pacific/__init__.py\n485 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.059,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.067,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.054,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

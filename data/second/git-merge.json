@@ -1,0 +1,340 @@
+{
+ "id": "git-merge",
+ "version": "git version 2.56.1",
+ "seconds": 0.06,
+ "writes": [
+  0,
+  0.05
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.015,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.037,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.041,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.042,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-merge/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nfatal: Unable to write index.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.005,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.02,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.015,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\to26\nAborting\nMerge with strategy ort failed.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "23.txt\n\to230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\nPlease move or remove them before you merge.\nAborting\nMerge with strategy ort failed.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.008,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.037,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\to26\nAborting\nMerge with strategy ort failed.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "\to19.txt\n\to190.txt\n\to191.txt\n\to192.txt\n\to193.txt\n\to194.txt\n\to195.txt\n\to196.txt\n\to197.txt\n\to198.txt\n\to199.txt\n\to2.txt\n\to20.txt\n\to200.txt\n\to201.txt\n\to202.txt\n\to203.txt\n\to204.txt\n\to205.txt\n\to206.txt\n\to207.txt\n\to208.txt\n\to209.txt\n\to21.txt\n\to210.txt\n\to211.txt\n\to212.txt\n\to213.txt\n\to214.txt\n\to215.txt\n\to216.txt\n\to217.txt\nPlease move or remove them before you merge.\nAborting\nMerge with strategy ort failed.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.001,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.015,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "id": "pip-upgrade",
+ "version": "pip 26.3 from /opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pip (python 3.13)",
+ "seconds": 5.32,
+ "writes": [
+  0.01,
+  5.24
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 1.651,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 1.629,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 4.941,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 4.863,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 2.908,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 2.865,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 0.874,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.866,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 4.165,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 4.1,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 2.131,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 2.101,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 0.097,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.103,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.388,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 3.336,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 1.354,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 1.338,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 4.645,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 4.571,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 1.651,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 1.629,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 4.941,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 4.863,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 2.908,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 2.865,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 0.874,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.866,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 4.165,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 4.1,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "das-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\nWARNING: Ignoring incompletely removed distribution ~andas-2.3.1.dist-info (pip-upgrade/v/lib/python3.13/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted",
+   "wrong": "0 problems left behind: ~andas ~andas-2.3.1.dist-info",
+   "cleanup": true
+  },
+  {
+   "at": 1.651,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.629,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 4.941,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 4.863,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.908,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.865,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

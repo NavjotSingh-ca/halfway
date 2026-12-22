@@ -1,0 +1,307 @@
+{
+ "id": "npm-install",
+ "version": "12.2.3",
+ "seconds": 1.87,
+ "writes": [
+  0.52,
+  1.87
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.58,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.937,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.736,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 240ms",
+   "wrong": "missing date-fns/_lib/format/longFormatters.d.ts\nmissing date-fns/_lib/normalizeDates.d.ts\nmissing date-fns/_lib/normalizeInterval.d.ts\nmissing date-fns/_lib/protectedTokens.d.ts\nmissing date-fns/_lib/test.d.ts\n460 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 1.774,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 244ms",
+   "wrong": "missing date-fns/_lib/test.d.ts\nmissing date-fns/fp/roundToNearestHoursWithOptions.d.ts\nmissing date-fns/fp/roundToNearestMinutes.d.ts\nmissing date-fns/fp/roundToNearestMinutesWithOptions.d.ts\nmissing date-fns/fp/secondsToHours.d.ts\n181 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 1.022,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 1 package in 1s",
+   "wrong": "missing zod/index.d.ts\nmissing zod/locales/index.d.ts\nmissing zod/mini/index.d.ts\nmissing zod/src/index.ts\nmissing zod/src/locales/index.ts\n230 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 1.256,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.307,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.739,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.463,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.576,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 243ms",
+   "wrong": "missing date-fns/CHANGELOG.md\nmissing date-fns/LICENSE.md\nmissing date-fns/README.md\nmissing date-fns/SECURITY.md\nmissing date-fns/_lib/addLeadingZeros.d.ts\n1393 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.749,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.059,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 1 package in 1s",
+   "wrong": "missing zod/src/v3/ZodError.ts\nmissing zod/src/v3/benchmarks/object.ts\nmissing zod/src/v3/benchmarks/primitives.ts\nmissing zod/src/v3/benchmarks/realworld.ts\nmissing zod/src/v3/benchmarks/string.ts\n135 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.034,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.542,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.19,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.379,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.476,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.861,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.632,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 244ms",
+   "wrong": "missing date-fns/CHANGELOG.md\nmissing date-fns/LICENSE.md\nmissing date-fns/README.md\nmissing date-fns/SECURITY.md\nmissing date-fns/_lib/addLeadingZeros.d.ts\n1252 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 1.698,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 245ms",
+   "wrong": "missing date-fns/_lib/format/formatters.d.ts\nmissing date-fns/_lib/format/lightFormatters.d.ts\nmissing date-fns/_lib/format/longFormatters.d.ts\nmissing date-fns/_lib/getRoundingMethod.d.ts\nmissing date-fns/_lib/getTimezoneOffsetInMilliseconds.d.ts\n758 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.58,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.937,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.736,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.774,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.022,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.256,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.307,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.739,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.463,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.576,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.58,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.937,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.736,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.774,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.022,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.256,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

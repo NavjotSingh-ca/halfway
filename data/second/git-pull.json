@@ -1,0 +1,328 @@
+{
+ "id": "git-pull",
+ "version": "git version 2.56.1",
+ "seconds": 0.42,
+ "writes": [
+  0.29,
+  0.38
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.129,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.318,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.376,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.227,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.34,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.304,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.325,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.362,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.166,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.326,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.29,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.264,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.349,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.106,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.312,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.362,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.371,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.203,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.129,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.318,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "074.txt\n\tf1075.txt\n\tf1076.txt\n\tf1077.txt\n\tf1078.txt\n\tf1079.txt\n\tf108.txt\n\tf1080.txt\n\tf1081.txt\n\tf1082.txt\n\tf1083.txt\n\tf1084.txt\n\tf1085.txt\n\tf1086.txt\n\tf1087.txt\n\tf1088.txt\n\tf1089.txt\n\tf109.txt\n\tf1090.txt\n\tf1091.txt\n\tf1092.txt\n\tf1093.txt\n\tf1094.txt\n\tf1095.txt\n\tf1096.txt\n\tf1097.txt\n\tf1098.txt\n\tf1099.txt\n\tf11.txt\n\tf110.txt\n\tf1100.txt\nPlease commit your changes or stash them before you merge.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.376,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.227,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.34,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "2.txt\n\tf220.txt\n\tf221.txt\n\tf222.txt\n\tf223.txt\n\tf224.txt\n\tf225.txt\n\tf226.txt\n\tf227.txt\n\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\nPlease commit your changes or stash them before you merge.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.304,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.325,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "5.txt\n\tf1166.txt\n\tf1167.txt\n\tf1168.txt\n\tf1169.txt\n\tf117.txt\n\tf1170.txt\n\tf1171.txt\n\tf1172.txt\n\tf1173.txt\n\tf1174.txt\n\tf1175.txt\n\tf1176.txt\n\tf1177.txt\n\tf1178.txt\n\tf1179.txt\n\tf118.txt\n\tf1180.txt\n\tf1181.txt\n\tf1182.txt\n\tf1183.txt\n\tf1184.txt\n\tf1185.txt\n\tf1186.txt\n\tf1187.txt\n\tf1188.txt\n\tf1189.txt\n\tf119.txt\n\tf1190.txt\n\tf1191.txt\n\tf1192.txt\nPlease commit your changes or stash them before you merge.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.362,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.166,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.129,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.318,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.376,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.227,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.34,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}
