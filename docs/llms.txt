@@ -1,6 +1,6 @@
 # Halfway
 
-> What commands leave behind when they are killed halfway, and whether running them again repairs it. 91 commands, killed 5,194 times.
+> What commands leave behind when they are killed halfway, and whether running them again repairs it. 92 commands, killed 5,224 times.
 
 Data: https://navjotsingh-ca.github.io/halfway/commands.json
 MCP server: npx -y github:NavjotSingh-ca/halfway mcp
@@ -80,6 +80,7 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - pip install
 - gem install
 - bundle install
+- go mod download
 - go build
 - cargo build
 - ninja

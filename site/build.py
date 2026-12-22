@@ -24,7 +24,7 @@ for t in T:
     tried=[x[c] for _,d in runs for x in d['kills'] for c in ('cleanup','cleanup_directly') if c in x]
     w=W[t['id']]; last=runs[-1][1]
     says=next((x['says'] for x in k if x['result']=='silent' and x.get('says')),next((x['says'] for x in k if x['result']=='fails' and x.get('says')),''))
-    out.append(dict(id=t['id'],tool=t['tool'],title=t['title'],group=t['group'],version=' and '.join(dict.fromkeys(re.sub(r'^(git version|Python|Composer version|dpkg|Docker version|ffmpeg version|cargo|GNU)\s+','',re.sub(r"\s*\(.*|, build.*| \d{4}-.*|,.*",'',d['version'])) or d['version'] for _,d in runs)),verdict=v,verdict_text=V[v],tested=tested,
+    out.append(dict(id=t['id'],tool=t['tool'],title=t['title'],group=t['group'],version=' and '.join(dict.fromkeys((re.search(r'\d+(\.\d+)+',d['version']) or [d['version']])[0] for _,d in runs)),verdict=v,verdict_text=V[v],tested=tested,
         by_run={r:{**{q:sum(x.get('result')==q for x in d['kills']) for q in ('fine','silent','fails','refuses','leftovers')}} for r,d in runs},
         not_repeatable=any(d['again']['code']==0 and not d['again']['right'] for _,d in runs),
         why=w['why'],cleanup=w['cleanup'],cleanup_worked=[sum(tried),len(tried)] if tried else None,warning=w['warning'],better=w['better'],it_said=says[-300:],match=w['match'],order=list(W).index(t['id']),

@@ -24,7 +24,7 @@ w('python-venv',r'^\S*python\S* -m venv\b','rm -rf <folder> && python3 -m venv <
 w('pipx-install',r'^pipx install\b','pipx install --force <package>','pipx only looks at whether the folder for the package exists. It says "already seems to be installed", but the command is not there.','pipx install --force <package>')
 w('gem-install',r'^gem install\b','gem uninstall <gem>; gem install <gem>')
 w('bundle-install',r'^bundle( install|$)','remove the installed gems (rm -rf vendor/bundle if they are there), then bundle install')
-w('composer-install',r'^composer (install|update|require)\b','rm -rf vendor && composer install')
+w('composer-install',r'^composer (install|update|require)\b','rm -rf vendor && composer install','The second try repairs the packages. Half-downloaded files can stay behind in vendor/composer.')
 w('go-mod-download',r'^go (mod (download|tidy)|get)\b','go clean -modcache && go mod download',warn='This empties the download cache of all Go projects.')
 w('go-build',r'^go (build|install|run|test)\b','run it again')
 w('cargo-build',r'^cargo (build|run|test|check|install)\b','cargo clean && cargo build')

@@ -6,17 +6,17 @@
   "repository": "https://github.com/NavjotSingh-ca/halfway",
   "license": "CC0-1.0 (data), MIT (code)",
   "measured_on": "2026-12-22",
-  "commands": 91,
-  "kills": 5194,
+  "commands": 92,
+  "kills": 5224,
   "broken": 29,
   "stuck": 20,
   "leftovers": 7,
-  "safe": 35,
+  "safe": 36,
   "tested_twice": 84,
   "same_verdict_twice": 79,
   "cleanup_worked": [
-   3026,
-   3027
+   3032,
+   3033
   ]
  },
  "commands": [
@@ -2644,7 +2644,7 @@
    "tool": "pip",
    "title": "pip install",
    "group": "Packages",
-   "version": "pip 26.2.1 from /usr/local/lib/python3.13/site-packages/pip and pip 26.3 from /opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pip",
+   "version": "26.2.1 and 26.3",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -2935,7 +2935,7 @@
    "tool": "pip",
    "title": "pip install --upgrade",
    "group": "Packages",
-   "version": "pip 26.2.1 from /usr/local/lib/python3.13/site-packages/pip and pip 26.3 from /opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pip",
+   "version": "26.2.1 and 26.3",
    "verdict": "leftovers",
    "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
    "tested": {
@@ -3226,7 +3226,7 @@
    "tool": "uv",
    "title": "uv pip install",
    "group": "Packages",
-   "version": "uv 0.14.0",
+   "version": "0.14.0",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -3517,7 +3517,7 @@
    "tool": "uv",
    "title": "uv sync",
    "group": "Packages",
-   "version": "uv 0.14.0",
+   "version": "0.14.0",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -3808,7 +3808,7 @@
    "tool": "uv",
    "title": "uv add <package>",
    "group": "Packages",
-   "version": "uv 0.14.0",
+   "version": "0.14.0",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -4099,7 +4099,7 @@
    "tool": "poetry",
    "title": "poetry install",
    "group": "Packages",
-   "version": "Poetry",
+   "version": "2.4.3 and 2.5.3",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -5136,7 +5136,7 @@
    "tool": "bundle",
    "title": "bundle install",
    "group": "Packages",
-   "version": "Bundler version 2.6.9",
+   "version": "2.6.9",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -5296,11 +5296,175 @@
    ]
   },
   {
+   "id": "go-mod-download",
+   "tool": "go",
+   "title": "go mod download",
+   "group": "Packages",
+   "version": "1.26.11",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "second": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "go clean -modcache && go mod download",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "This empties the download cache of all Go projects.",
+   "better": "",
+   "it_said": "",
+   "match": "^go (mod (download|tidy)|get)\\b",
+   "order": 20,
+   "test": {
+    "command": "GOPROXY=file://$S/gomod/cache/download GONOSUMDB=* GOFLAGS=\"-modcacherw -mod=mod\" GOMODCACHE=$PWD/m go mod download",
+    "check": "diff -rq -x cache -x \"*.lock\" m $S/goref",
+    "cleanup": "rm -rf m && GOPROXY=file://$S/gomod/cache/download GONOSUMDB=* GOFLAGS=\"-modcacherw -mod=mod\" GOMODCACHE=$PWD/m go mod download"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.925,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.544,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.779,
+     0
+    ]
+   ]
+  },
+  {
    "id": "go-build",
    "tool": "go",
    "title": "go build",
    "group": "Projects and builds",
-   "version": "go version go1.24.7 linux/amd64 and go version go1.26.11 linux/amd64",
+   "version": "1.24.7 and 1.26.11",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -5882,7 +6046,7 @@
    "tool": "make",
    "title": "make, with a recipe that writes using >",
    "group": "Projects and builds",
-   "version": "Make 4.3",
+   "version": "4.3",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -6173,7 +6337,7 @@
    "tool": "make",
    "title": "make, for a C program",
    "group": "Projects and builds",
-   "version": "Make 4.3",
+   "version": "4.3",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -6464,7 +6628,7 @@
    "tool": "cmake",
    "title": "cmake --build",
    "group": "Projects and builds",
-   "version": "cmake version 3.28.3 and cmake version 3.31.6",
+   "version": "3.28.3 and 3.31.6",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -7046,7 +7210,7 @@
    "tool": "tsc",
    "title": "tsc --incremental",
    "group": "Projects and builds",
-   "version": "Version 7.1.2",
+   "version": "7.1.2",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -7337,7 +7501,7 @@
    "tool": "vite",
    "title": "vite build",
    "group": "Projects and builds",
-   "version": "vite/8.4.5 linux-x64 node-v22.23.5 and vite/8.4.5 linux-x64 node-v24.22.3",
+   "version": "8.4.5",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -7628,7 +7792,7 @@
    "tool": "mvn",
    "title": "mvn package",
    "group": "Projects and builds",
-   "version": "Apache Maven 3.10.2",
+   "version": "3.10.2",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -11559,7 +11723,7 @@
    "tool": "psql",
    "title": "psql -f file.sql",
    "group": "Databases",
-   "version": "psql",
+   "version": "16.15 and 16.16",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -11850,7 +12014,7 @@
    "tool": "psql",
    "title": "psql -1 -f file.sql (one transaction)",
    "group": "Databases",
-   "version": "psql",
+   "version": "16.15 and 16.16",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -12137,7 +12301,7 @@
    "tool": "pg_dump",
    "title": "pg_dump > file",
    "group": "Databases",
-   "version": "pg_dump",
+   "version": "16.15 and 16.16",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -12428,7 +12592,7 @@
    "tool": "pg_restore",
    "title": "pg_restore",
    "group": "Databases",
-   "version": "pg_restore",
+   "version": "16.15 and 16.16",
    "verdict": "leftovers",
    "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
    "tested": {
@@ -12719,7 +12883,7 @@
    "tool": "psql",
    "title": "CREATE INDEX CONCURRENTLY IF NOT EXISTS",
    "group": "Databases",
-   "version": "psql",
+   "version": "16.15 and 16.16",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -13010,7 +13174,7 @@
    "tool": "mysql",
    "title": "mysql < file.sql",
    "group": "Databases",
-   "version": "mysql  Ver 8.0.46-0ubuntu0.24.04.6 for Linux on x86_64",
+   "version": "8.0.46",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -13301,7 +13465,7 @@
    "tool": "mysqldump",
    "title": "mysqldump > file",
    "group": "Databases",
-   "version": "mysqldump  Ver 8.0.46-0ubuntu0.24.04.6 for Linux on x86_64",
+   "version": "8.0.46",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -13592,7 +13756,7 @@
    "tool": "mysql",
    "title": "mysql < a file made by mysqldump",
    "group": "Databases",
-   "version": "mysql  Ver 8.0.46-0ubuntu0.24.04.6 for Linux on x86_64",
+   "version": "8.0.46",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -14740,7 +14904,7 @@
    "tool": "redis-cli",
    "title": "redis-cli --pipe, adding to a list",
    "group": "Databases",
-   "version": "redis-cli 7.0.15",
+   "version": "7.0.15",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -15031,7 +15195,7 @@
    "tool": "django",
    "title": "Django migrate, on SQLite",
    "group": "Databases",
-   "version": "Django 5.2.20",
+   "version": "5.2.20",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -15322,7 +15486,7 @@
    "tool": "django",
    "title": "Django migrate, on MySQL",
    "group": "Databases",
-   "version": "Django 5.2.20",
+   "version": "5.2.20",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -15613,7 +15777,7 @@
    "tool": "cp",
    "title": "cp -r folder new-name",
    "group": "Files and downloads",
-   "version": "cp",
+   "version": "9.4",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -15904,7 +16068,7 @@
    "tool": "cp",
    "title": "cp -rT folder new-name",
    "group": "Files and downloads",
-   "version": "cp",
+   "version": "9.4",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -16195,7 +16359,7 @@
    "tool": "cp",
    "title": "cp -rn folder . (keep files that exist)",
    "group": "Files and downloads",
-   "version": "cp",
+   "version": "9.4",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -16486,7 +16650,7 @@
    "tool": "cp",
    "title": "cp big-file new-name",
    "group": "Files and downloads",
-   "version": "cp",
+   "version": "9.4",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -16777,7 +16941,7 @@
    "tool": "mv",
    "title": "mv folder to another disk",
    "group": "Files and downloads",
-   "version": "mv",
+   "version": "9.4",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -17064,7 +17228,7 @@
    "tool": "rsync",
    "title": "rsync -a",
    "group": "Files and downloads",
-   "version": "rsync  version 3.2.8  protocol version 31",
+   "version": "3.2.8",
    "verdict": "leftovers",
    "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
    "tested": {
@@ -17355,7 +17519,7 @@
    "tool": "rsync",
    "title": "rsync --size-only --inplace",
    "group": "Files and downloads",
-   "version": "rsync  version 3.2.8  protocol version 31",
+   "version": "3.2.8",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -17646,7 +17810,7 @@
    "tool": "tar",
    "title": "tar -xzf",
    "group": "Files and downloads",
-   "version": "tar",
+   "version": "1.35",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -17937,7 +18101,7 @@
    "tool": "tar",
    "title": "tar -xzf --skip-old-files",
    "group": "Files and downloads",
-   "version": "tar",
+   "version": "1.35",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -18228,7 +18392,7 @@
    "tool": "tar",
    "title": "tar -czf",
    "group": "Files and downloads",
-   "version": "tar",
+   "version": "1.35",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -18519,7 +18683,7 @@
    "tool": "zip",
    "title": "zip -r",
    "group": "Files and downloads",
-   "version": "This is Zip 3.0",
+   "version": "3.0",
    "verdict": "leftovers",
    "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
    "tested": {
@@ -18810,7 +18974,7 @@
    "tool": "unzip",
    "title": "unzip",
    "group": "Files and downloads",
-   "version": "UnZip 6.00 of 20 April 2009",
+   "version": "6.00",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -19097,7 +19261,7 @@
    "tool": "unzip",
    "title": "unzip -o",
    "group": "Files and downloads",
-   "version": "UnZip 6.00 of 20 April 2009",
+   "version": "6.00",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -19388,7 +19552,7 @@
    "tool": "unzip",
    "title": "unzip -n (keep files that exist)",
    "group": "Files and downloads",
-   "version": "UnZip 6.00 of 20 April 2009",
+   "version": "6.00",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -19679,7 +19843,7 @@
    "tool": "gzip",
    "title": "gzip file",
    "group": "Files and downloads",
-   "version": "gzip 1.12",
+   "version": "1.12",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -19958,7 +20122,7 @@
    "tool": "gunzip",
    "title": "gunzip file.gz",
    "group": "Files and downloads",
-   "version": "gunzip",
+   "version": "1.12",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -20245,7 +20409,7 @@
    "tool": "zstd",
    "title": "zstd -d file.zst",
    "group": "Files and downloads",
-   "version": "*** Zstandard CLI",
+   "version": "1.5.5 and 1.6.0",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -20532,7 +20696,7 @@
    "tool": "xz",
    "title": "xz -d file.xz",
    "group": "Files and downloads",
-   "version": "xz",
+   "version": "5.4.5",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -20815,7 +20979,7 @@
    "tool": "bunzip2",
    "title": "bunzip2 file.bz2",
    "group": "Files and downloads",
-   "version": "bzip2",
+   "version": "1.0.8",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -21102,7 +21266,7 @@
    "tool": "sed",
    "title": "sed -i",
    "group": "Files and downloads",
-   "version": "sed",
+   "version": "4.9",
    "verdict": "leftovers",
    "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
    "tested": {
@@ -21329,7 +21493,7 @@
    "tool": "bash",
    "title": "a loop that appends with >>",
    "group": "Files and downloads",
-   "version": "bash",
+   "version": "5.2.21",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -21536,7 +21700,7 @@
    "tool": "split",
    "title": "split -l",
    "group": "Files and downloads",
-   "version": "split",
+   "version": "9.4",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -21827,7 +21991,7 @@
    "tool": "ffmpeg",
    "title": "ffmpeg",
    "group": "Files and downloads",
-   "version": "6.1.1-3ubuntu5",
+   "version": "6.1.1",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -22118,7 +22282,7 @@
    "tool": "curl",
    "title": "curl -o",
    "group": "Files and downloads",
-   "version": "curl 8.5.0",
+   "version": "8.5.0",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -22409,7 +22573,7 @@
    "tool": "curl",
    "title": "curl -C - -o (continue)",
    "group": "Files and downloads",
-   "version": "curl 8.5.0",
+   "version": "8.5.0",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -22700,7 +22864,7 @@
    "tool": "wget",
    "title": "wget",
    "group": "Files and downloads",
-   "version": "Wget 1.21.4 built on linux-gnu.",
+   "version": "1.21.4",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -22991,7 +23155,7 @@
    "tool": "wget",
    "title": "wget -c (continue)",
    "group": "Files and downloads",
-   "version": "Wget 1.21.4 built on linux-gnu.",
+   "version": "1.21.4",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -23282,7 +23446,7 @@
    "tool": "wget",
    "title": "wget -nc (skip if it exists)",
    "group": "Files and downloads",
-   "version": "Wget 1.21.4 built on linux-gnu.",
+   "version": "1.21.4",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -23573,7 +23737,7 @@
    "tool": "curl",
    "title": "curl | tar -xz",
    "group": "Files and downloads",
-   "version": "curl 8.5.0",
+   "version": "8.5.0",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -23864,7 +24028,7 @@
    "tool": "curl",
    "title": "test -f file || curl -o file",
    "group": "Files and downloads",
-   "version": "curl 8.5.0",
+   "version": "8.5.0",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -24155,7 +24319,7 @@
    "tool": "tar",
    "title": "test -d folder || tar -xzf",
    "group": "Files and downloads",
-   "version": "tar",
+   "version": "1.35",
    "verdict": "broken",
    "verdict_text": "the second try can say it worked while the result is wrong",
    "tested": {
@@ -24446,7 +24610,7 @@
    "tool": "dpkg",
    "title": "dpkg -i",
    "group": "Packages",
-   "version": "Debian 'dpkg' package management program version 1.22.6",
+   "version": "1.22.6",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
@@ -24737,7 +24901,7 @@
    "tool": "apt-get",
    "title": "apt-get install -y",
    "group": "Packages",
-   "version": "apt 2.8.4",
+   "version": "2.8.4",
    "verdict": "stuck",
    "verdict_text": "the second try can fail until you clean up",
    "tested": {
@@ -25229,7 +25393,7 @@
    "tool": "playwright",
    "title": "npx playwright install chromium",
    "group": "Packages",
-   "version": "Version 1.66.1",
+   "version": "1.66.1",
    "verdict": "safe",
    "verdict_text": "safe to run again",
    "tested": {
