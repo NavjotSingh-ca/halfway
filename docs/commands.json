@@ -6,17 +6,17 @@
   "repository": "https://github.com/NavjotSingh-ca/halfway",
   "license": "CC0-1.0 (data), MIT (code)",
   "measured_on": "2026-12-22",
-  "commands": 92,
-  "kills": 5224,
+  "commands": 93,
+  "kills": 5254,
   "broken": 29,
-  "stuck": 20,
+  "stuck": 21,
   "leftovers": 7,
   "safe": 36,
   "tested_twice": 84,
   "same_verdict_twice": 79,
   "cleanup_worked": [
-   3032,
-   3033
+   3043,
+   3044
   ]
  },
  "commands": [
@@ -5291,6 +5291,170 @@
     ],
     [
      0.399,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "composer-install",
+   "tool": "composer",
+   "title": "composer install",
+   "group": "Packages",
+   "version": "2.7.1",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 25,
+    "silent": 0,
+    "fails": 2,
+    "leftovers": 3
+   },
+   "by_run": {
+    "second": {
+     "fine": 25,
+     "silent": 0,
+     "fails": 2,
+     "refuses": 0,
+     "leftovers": 3
+    }
+   },
+   "not_repeatable": false,
+   "why": "The second try repairs the packages. Half-downloaded files can stay behind in vendor/composer.",
+   "cleanup": "rm -rf vendor && composer install",
+   "cleanup_worked": [
+    11,
+    11
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "gress] [--no-install] [--audit] [--audit-format AUDIT-FORMAT] [-v|vv|vvv|--verbose] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--] [<packages>...]",
+   "match": "^composer (install|update|require)\\b",
+   "order": 19,
+   "test": {
+    "command": "composer install -q --no-interaction",
+    "check": "php -r \"require 'vendor/autoload.php'; new Symfony\\Component\\Console\\Application; new Monolog\\Logger('a'); new GuzzleHttp\\Client;\" && bash $K/same.sh vendor $S/comp/vendor -x \"autoload*\" -x \"installed.*\"",
+    "cleanup": "rm -rf vendor && composer install -q --no-interaction"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.422,
+     1
+    ],
+    [
+     0.923,
+     0
+    ],
+    [
+     0.659,
+     0
+    ],
+    [
+     0.543,
+     2
+    ],
+    [
+     0.512,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.367,
+     1
+    ],
+    [
+     0.602,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.457,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.633,
+     0
+    ],
+    [
+     0.548,
+     0
+    ],
+    [
+     0.252,
+     0
+    ],
+    [
+     0.401,
+     2
+    ],
+    [
+     0.638,
+     0
+    ],
+    [
+     0.488,
+     0
+    ],
+    [
+     0.491,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.422,
+     1
+    ],
+    [
+     0.659,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.512,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.367,
+     0
+    ],
+    [
+     0.602,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.457,
      0
     ]
    ]

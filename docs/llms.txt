@@ -1,6 +1,6 @@
 # Halfway
 
-> What commands leave behind when they are killed halfway, and whether running them again repairs it. 92 commands, killed 5,224 times.
+> What commands leave behind when they are killed halfway, and whether running them again repairs it. 93 commands, killed 5,254 times.
 
 Data: https://navjotsingh-ca.github.io/halfway/commands.json
 MCP server: npx -y github:NavjotSingh-ca/halfway mcp
@@ -39,6 +39,7 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 
 ## Fails until you clean up
 
+- composer install: rm -rf vendor && composer install
 - cmake --build: cmake --build <folder> --clean-first
 - git clone: rm -rf <folder> && git clone <url>
 - git checkout <branch>: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git checkout <branch> (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
