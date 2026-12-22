@@ -1,0 +1,286 @@
+{
+ "id": "curl-o",
+ "version": "curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3.1.zlib-ng brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10",
+ "seconds": 0.52,
+ "writes": [
+  0.51,
+  0.52
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.16,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.509,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.479,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.282,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.511,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.085,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.507,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.404,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.207,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.51,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.506,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.328,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.512,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.131,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.508,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.45,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.253,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.51,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.16,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.509,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.479,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.282,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.085,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.507,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.404,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.207,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.51,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.009,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.16,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.509,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.479,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.282,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.511,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.085,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "uv-pip-install",
+ "version": "uv 0.14.0 (x86_64-unknown-linux-gnu)",
+ "seconds": 0.22,
+ "writes": [
+  0.08,
+  0.19
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.116,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ssing pandas/tests/tools/__init__.py\nmissing pandas/tests/tools/test_to_datetime.py\nmissing pandas/tests/tools/test_to_numeric.py\nmissing pandas/tests/tools/test_to_time.py\nmissing pandas/tests/tools/test_to_timedelta.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n758 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.119,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ssing pandas/tests/tools/__init__.py\nmissing pandas/tests/tools/test_to_datetime.py\nmissing pandas/tests/tools/test_to_numeric.py\nmissing pandas/tests/tools/test_to_time.py\nmissing pandas/tests/tools/test_to_timedelta.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n805 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.141,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "oks.py\nmissing requests/models.py\nmissing requests/packages.py\nmissing requests/sessions.py\nmissing requests/status_codes.py\nmissing requests/structures.py\nmissing requests/utils.py\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n541 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.101,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "r(\"cannot import name 'version' from partially initialized module 'numpy' (most likely due to a circular import) (uv-pip-i\nimport pandas ImportError(\"Unable to import required dependencies:\\nnumpy: cannot import name 'version' from partially initialized module 'numpy' (most likely due t\n772 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.088,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.126,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "r(\"cannot import name 'version' from partially initialized module 'numpy' (most likely due to a circular import) (uv-pip-i\nimport pandas ImportError(\"Unable to import required dependencies:\\nnumpy: cannot import name 'version' from partially initialized module 'numpy' (most likely due t\n495 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.004,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.085,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.11,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "US/Hawaii\nmissing pytz/zoneinfo/US/Indiana-Starke\nmissing pytz/zoneinfo/US/Michigan\nmissing pytz/zoneinfo/US/Mountain\nmissing pytz/zoneinfo/US/Pacific\nmissing pytz/zoneinfo/US/Samoa\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n563 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.107,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "_functions.py\nmissing pandas/tests/window/test_rolling_quantile.py\nmissing pandas/tests/window/test_rolling_skew_kurt.py\nmissing pandas/tests/window/test_timeseries_window.py\nmissing pandas/tests/window/test_win_type.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n1273 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.024,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.095,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.075,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.12,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "US/Hawaii\nmissing pytz/zoneinfo/US/Indiana-Starke\nmissing pytz/zoneinfo/US/Michigan\nmissing pytz/zoneinfo/US/Mountain\nmissing pytz/zoneinfo/US/Pacific\nmissing pytz/zoneinfo/US/Samoa\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n265 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.127,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "r(\"cannot import name 'version' from partially initialized module 'numpy' (most likely due to a circular import) (uv-pip-i\nimport pandas ImportError(\"Unable to import required dependencies:\\nnumpy: cannot import name 'version' from partially initialized module 'numpy' (most likely due t\n562 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.043,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.104,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "US/Hawaii\nmissing pytz/zoneinfo/US/Indiana-Starke\nmissing pytz/zoneinfo/US/Michigan\nmissing pytz/zoneinfo/US/Mountain\nmissing pytz/zoneinfo/US/Pacific\nmissing pytz/zoneinfo/US/Samoa\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n262 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.116,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "error: Failed to read `werkzeug==3.1.9`\n  cause: Failed to read metadata from installed package `werkzeug==3.1.9`\n  cause: failed to open file `uv-pip-install/v/lib/python3.13/site-packages/werkzeug-3.1.9.dist-info/METADATA`: No such file or directory (os error 2)\n\nhint: `werkzeug` (v3.1.9) was included because `flask` (v3.1.2) depends on `werkzeug>=3.1.0`",
+   "wrong": "no RECORD or METADATA in werkzeug-3.1.9.dist-info\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz'\")\n2 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.119,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.141,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "US/Hawaii\nmissing pytz/zoneinfo/US/Indiana-Starke\nmissing pytz/zoneinfo/US/Michigan\nmissing pytz/zoneinfo/US/Mountain\nmissing pytz/zoneinfo/US/Pacific\nmissing pytz/zoneinfo/US/Samoa\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n510 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.036,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.101,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "(\"cannot import name 'version' from partially initialized module 'numpy' (most likely due to a circular import) (uv-pip-i\nimport pandas ImportError(\"Unable to import required dependencies:\\nnumpy: cannot import name 'version' from partially initialized module 'numpy' (most likely due t\n1160 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.088,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.004,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.085,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.139,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ssing pandas/tests/tools/test_to_datetime.py\nmissing pandas/tests/tools/test_to_numeric.py\nmissing pandas/tests/tools/test_to_time.py\nmissing pandas/tests/tools/test_to_timedelta.py\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n639 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.119,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.141,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.101,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.088,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

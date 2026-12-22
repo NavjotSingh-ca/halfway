@@ -1,0 +1,295 @@
+{
+ "id": "git-pull",
+ "version": "git version 2.43.0",
+ "seconds": 0.22,
+ "writes": [
+  0.19,
+  0.25
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.205,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.121,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.201,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.173,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.088,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.004,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.193,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.14,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.228,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.207,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.108,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.024,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.16,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.076,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.213,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.128,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.225,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-pull/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.121,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.036,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.173,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.088,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.004,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.14,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.193,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.108,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.121,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.201,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.173,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.088,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

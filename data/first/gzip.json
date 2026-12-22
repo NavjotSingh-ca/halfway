@@ -1,0 +1,346 @@
+{
+ "id": "gzip",
+ "version": "gzip 1.12",
+ "seconds": 1.22,
+ "writes": [
+  1.18,
+  1.19
+ ],
+ "again": {
+  "code": 1,
+  "right": true,
+  "says": "gzip: big.txt: No such file or directory"
+ },
+ "kills": [
+  {
+   "at": 0.378,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.178,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.667,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.181,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.2,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.177,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.955,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.183,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.489,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.022,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.175,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.777,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.31,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.178,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.065,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.184,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.599,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.132,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.176,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.887,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.378,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.178,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.185,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.667,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.2,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.177,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.955,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.489,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.022,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.777,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.378,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.185,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.667,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.2,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.955,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.489,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

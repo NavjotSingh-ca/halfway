@@ -1,0 +1,44 @@
+{
+  "name": "halfway",
+  "version": "1.0.0",
+  "description": "What commands leave behind when they are killed halfway, and whether running them again repairs it. Command line tool, MCP server, Claude Code hook and data.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "hooks",
+    "ai-agents",
+    "timeout",
+    "sigkill",
+    "idempotent",
+    "retry",
+    "recovery"
+  ],
+  "homepage": "https://navjotsingh-ca.github.io/halfway/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NavjotSingh-ca/halfway.git"
+  },
+  "bugs": "https://github.com/NavjotSingh-ca/halfway/issues",
+  "license": "MIT",
+  "author": "Navjot Singh (https://github.com/NavjotSingh-ca)",
+  "type": "module",
+  "bin": {
+    "halfway": "bin/halfway.mjs"
+  },
+  "exports": {
+    ".": "./data/commands.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "data/commands.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "python3 site/build.py",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

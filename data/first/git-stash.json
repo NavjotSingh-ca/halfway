@@ -1,0 +1,349 @@
+{
+ "id": "git-stash",
+ "version": "git version 2.43.0",
+ "seconds": 0.27,
+ "writes": [
+  0.01,
+  0.25
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.082,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.087,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.246,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.233,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.145,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.143,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.207,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.199,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.106,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.108,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.005,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.017,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.169,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.164,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.067,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.073,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.231,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.22,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.082,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.087,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.145,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.143,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.044,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.052,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.207,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.199,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.106,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.108,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.082,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.087,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.246,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.233,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.145,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.143,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

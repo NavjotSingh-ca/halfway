@@ -1,0 +1,367 @@
+{
+ "id": "git-merge",
+ "version": "git version 2.43.0",
+ "seconds": 0.27,
+ "writes": [
+  0.0,
+  0.23
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.083,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.071,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to write index.\nAutomatic merge failed; fix conflicts and then commit the result.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.248,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.146,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.125,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to write index.\nAutomatic merge failed; fix conflicts and then commit the result.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.038,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to write index.\nAutomatic merge failed; fix conflicts and then commit the result.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.209,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.178,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.107,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.092,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.005,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.005,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.17,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.145,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to write index.\nAutomatic merge failed; fix conflicts and then commit the result.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.059,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to write index.\nAutomatic merge failed; fix conflicts and then commit the result.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.199,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 128,
+   "right": true,
+   "result": "refuses",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.131,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.112,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.083,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.071,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\to26\nAborting\nMerge with strategy ort failed.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.211,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.146,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.125,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.044,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\to26\nAborting\nMerge with strategy ort failed.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.038,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.178,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.107,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.092,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.083,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.071,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.211,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.146,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.125,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

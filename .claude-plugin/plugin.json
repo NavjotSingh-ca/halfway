@@ -1,0 +1,28 @@
+{
+  "name": "halfway",
+  "description": "When a command is killed or times out, tells Claude what it leaves behind and which cleanup was tested.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Navjot Singh",
+    "url": "https://github.com/NavjotSingh-ca"
+  },
+  "homepage": "https://navjotsingh-ca.github.io/halfway/",
+  "repository": "https://github.com/NavjotSingh-ca/halfway",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "timeout",
+    "recovery",
+    "git",
+    "npm"
+  ],
+  "mcpServers": {
+    "halfway": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/bin/halfway.mjs",
+        "mcp"
+      ]
+    }
+  }
+}

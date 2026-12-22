@@ -1,0 +1,24 @@
+name: Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - name: The website and data files match the results
+        run: python3 site/build.py && git diff --exit-code
+      - run: npm test
+      - name: The entry for the MCP Registry is valid
+        run: |
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz | tar xz -C "$RUNNER_TEMP" mcp-publisher
+          mkdir "$RUNNER_TEMP/entry" && jq --arg h "$(printf '0%.0s' {1..64})" '.packages[0].fileSha256 = $h' server.json > "$RUNNER_TEMP/entry/server.json"
+          cd "$RUNNER_TEMP/entry" && ../mcp-publisher validate
+      - name: The one-click bundle can be built
+        run: ./mcpb/build.sh

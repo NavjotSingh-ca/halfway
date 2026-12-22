@@ -1,0 +1,17 @@
+{
+  "name": "halfway",
+  "owner": {
+    "name": "Navjot Singh",
+    "url": "https://github.com/NavjotSingh-ca"
+  },
+  "metadata": {
+    "description": "What commands leave behind when they are killed halfway, and whether running them again repairs it."
+  },
+  "plugins": [
+    {
+      "name": "halfway",
+      "source": "./",
+      "description": "When a command is killed or times out, tells Claude what it leaves behind and which cleanup was tested."
+    }
+  ]
+}

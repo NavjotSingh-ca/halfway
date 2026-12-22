@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.NavjotSingh-ca/halfway",
+  "title": "Halfway",
+  "description": "A command was killed. What did it leave behind, and which cleanup works? Tested, with fixes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://navjotsingh-ca.github.io/halfway/",
+  "repository": {
+    "url": "https://github.com/NavjotSingh-ca/halfway",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/NavjotSingh-ca/halfway/releases/download/v1.0.0/halfway.mcpb",
+      "fileSha256": "",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

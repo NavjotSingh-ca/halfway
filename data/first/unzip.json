@@ -1,0 +1,370 @@
+{
+ "id": "unzip",
+ "version": "UnZip 6.00 of 20 April 2009, by Debian. Original by Info-ZIP.",
+ "seconds": 0.12,
+ "writes": [
+  0.0,
+  0.1
+ ],
+ "again": {
+  "code": 1,
+  "right": true,
+  "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)"
+ },
+ "kills": [
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d30/6.txt and tree/d30/6.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d18/18.txt and tree/d18/18.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d12/7.txt and tree/d12/7.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.063,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d4/9.txt and tree/d4/9.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.053,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d3/12.txt and tree/d3/12.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d7/23.txt and tree/d7/23.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.076,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d15/5.txt and tree/d15/5.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.046,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.039,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d19/2.txt and tree/d19/2.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.002,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.002,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.073,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d1/5.txt and tree/d1/5.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d21/16.txt and tree/d21/16.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d18/20.txt and tree/d18/20.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.025,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.084,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d14/29.txt and tree/d14/29.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d21/30.txt and tree/d21/30.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.048,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d5/6.txt and tree/d5/6.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.036,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d30/23.txt and tree/d30/23.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.03,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.107,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d14/11.txt and tree/d14/11.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d35/5.txt and tree/d35/5.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.063,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d23/1.txt and tree/d23/1.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.053,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d21/2.txt and tree/d21/2.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d8/2.txt and tree/d8/2.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d14/4.txt and tree/d14/4.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.076,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "wrong": "Files tree/d32/4.txt and tree/d32/4.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.063,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.053,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

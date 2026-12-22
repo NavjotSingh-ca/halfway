@@ -1,0 +1,60 @@
+{
+  "manifest_version": "0.3",
+  "name": "halfway",
+  "display_name": "Halfway",
+  "version": "1.0.0",
+  "description": "What commands leave behind when they are killed halfway, and whether running them again repairs it.",
+  "long_description": "Ask this when a command was killed, timed out or lost its connection, before running it again. Some commands then report success while files are missing or rows are there twice. Every answer comes from killing the command many times and checking the result. Works offline and runs nothing itself.",
+  "author": {
+    "name": "Navjot Singh",
+    "url": "https://github.com/NavjotSingh-ca"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NavjotSingh-ca/halfway"
+  },
+  "homepage": "https://navjotsingh-ca.github.io/halfway/",
+  "documentation": "https://github.com/NavjotSingh-ca/halfway#readme",
+  "support": "https://github.com/NavjotSingh-ca/halfway/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/halfway.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/halfway.mjs",
+        "mcp"
+      ],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "after_a_kill",
+      "description": "What does a killed command leave behind?"
+    },
+    {
+      "name": "list_commands",
+      "description": "All tested commands"
+    }
+  ],
+  "keywords": [
+    "recovery",
+    "timeout",
+    "git",
+    "npm",
+    "retry"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

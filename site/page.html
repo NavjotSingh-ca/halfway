@@ -1,0 +1,19 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Halfway: what a killed command leaves behind</title>
+<meta name=description content="{{COMMANDS}} commands, killed {{KILLS}} times. Which ones can you just run again, which ones only say it worked, and how to clean up.">
+<meta property=og:title content="Halfway"><meta property=og:description content="What {{COMMANDS}} commands leave behind when they are killed halfway.">
+<link rel=icon href=icon.svg><link rel=stylesheet href=style.css><link rel=alternate type=application/json href=commands.json>
+<header><h1 aria-label=Halfway><span aria-hidden=true>Halfway</span><span aria-hidden=true>Halfway</span></h1>
+<p class=lead>A command got killed. You run it again and it says it worked. Did it?</p>
+<form id=ask><label for=q>The command that was stopped</label><input id=q autocomplete=off autocapitalize=off spellcheck=false placeholder="cd app && npm install"><div id=answer aria-live=polite></div></form></header>
+<main><section class=how><p>We killed {{COMMANDS}} commands {{KILLS}} times, ran each one again, and checked every result. <b>{{BROKEN}} of them can say it worked while the result is wrong.</b></p>
+<figure>{{STAR}}<figcaption>This is <code>npm install</code>, from start to end. Every mark is one kill, at the moment it happened.
+<ul class=key><li><i class=m3></i>said it worked, but was wrong</li><li><i class=m2></i>second try failed</li><li><i class=m1></i>right, but not clean</li><li><i class=m0></i>right</li></ul></figcaption></figure></section>
+{{SECTIONS}}
+<section id=agents><h2>For AI agents</h2><p>Agents run commands with a time limit, so this happens to them often. Halfway can tell yours what to do at that moment.</p>
+<h3>Claude Code</h3><p>This plugin speaks up only when a command was stopped and needs a cleanup:</p><pre><code>/plugin install halfway --marketplace NavjotSingh-ca/halfway</code></pre>
+<h3>Any agent with MCP</h3><pre><code>npx -y github:NavjotSingh-ca/halfway mcp</code></pre>
+<h3>In a terminal</h3><pre><code>npx -y github:NavjotSingh-ca/halfway "npm install"</code></pre>
+<p><a href=commands.json>All data as JSON</a>, free to use for anything.</p></section>
+<section id=limits><h2>Know before you rely on it</h2><p>Half of the kills were aimed at the time when a command writes files, so these numbers are higher than in daily life. They show what can happen, not how often it will.</p><p>Everything ran on Linux with small examples and full download caches. {{SAMELINE}} "Safe" means that nothing went wrong in these tries.</p><p>Made with AI (Claude). <a href="{{REPO}}">All tests and results are on GitHub</a>. <a href="{{REPO}}/issues/new/choose">Tell us if you see something else</a>.</p></section></main>
+<script type=module src=look.js></script></html>

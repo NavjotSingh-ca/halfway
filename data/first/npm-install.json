@@ -1,0 +1,298 @@
+{
+ "id": "npm-install",
+ "version": "12.2.3",
+ "seconds": 3.54,
+ "writes": [
+  1.22,
+  4.04
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 1.097,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.099,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.285,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 656ms",
+   "wrong": "missing date-fns/CHANGELOG.md\nmissing date-fns/LICENSE.md\nmissing date-fns/README.md\nmissing date-fns/SECURITY.md\nmissing date-fns/_lib/addLeadingZeros.d.ts\n1342 problems",
+   "cleanup": true
+  },
+  {
+   "at": 1.933,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.764,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.581,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.687,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.769,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.417,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.353,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.064,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.276,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.252,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 2 packages in 3s",
+   "wrong": "missing zod/index.d.ts\nmissing zod/locales/index.d.ts\nmissing zod/mini/index.d.ts\nmissing zod/src/index.ts\nmissing zod/src/locales/index.ts\n311 problems",
+   "cleanup": true
+  },
+  {
+   "at": 3.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 561ms",
+   "wrong": "missing date-fns/_lib/format/formatters.d.ts\nmissing date-fns/_lib/format/lightFormatters.d.ts\nmissing date-fns/_lib/format/longFormatters.d.ts\nmissing date-fns/_lib/getRoundingMethod.d.ts\nmissing date-fns/_lib/getTimezoneOffsetInMilliseconds.d.ts\n1068 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.9,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.941,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.088,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.736,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.607,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 1 package in 2s",
+   "wrong": "missing zod/src/v3/ZodError.ts\nmissing zod/src/v3/benchmarks/ipv4.ts\nmissing zod/src/v3/benchmarks/object.ts\nmissing zod/src/v3/benchmarks/primitives.ts\nmissing zod/src/v3/benchmarks/realworld.ts\n186 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.384,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.097,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.099,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.285,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.933,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.764,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.581,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.687,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.769,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.43,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.417,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.097,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.099,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 3.285,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.933,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.764,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.581,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

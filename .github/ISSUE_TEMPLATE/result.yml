@@ -1,0 +1,6 @@
+name: I saw something else, or a command is missing
+description: A command that behaves differently, or one that should be tested
+body:
+  - { type: input, id: command, attributes: { label: The command, placeholder: npm install }, validations: { required: true } }
+  - { type: input, id: version, attributes: { label: Version and system } }
+  - { type: textarea, id: what, attributes: { label: What happened after the kill, description: Please leave out passwords and private paths. }, validations: { required: true } }

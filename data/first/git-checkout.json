@@ -1,0 +1,370 @@
+{
+ "id": "git-checkout",
+ "version": "git version 2.43.0",
+ "seconds": 0.16,
+ "writes": [
+  0.02,
+  0.14
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.055,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.084,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.037,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.042,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.048,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.081,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.077,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.018,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.106,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.057,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.059,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.096,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xt\n\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.055,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "1041.txt\n\to1042.txt\n\to1043.txt\n\to1044.txt\n\to1045.txt\n\to1046.txt\n\to1047.txt\n\to1048.txt\n\to1049.txt\n\to105.txt\n\to1050.txt\n\to1051.txt\n\to1052.txt\n\to1053.txt\n\to1054.txt\n\to1055.txt\n\to1056.txt\n\to1057.txt\n\to1058.txt\n\to1059.txt\n\to106.txt\n\to1060.txt\n\to1061.txt\n\to1062.txt\n\to1063.txt\n\to1064.txt\n\to1065.txt\n\to1066.txt\n\to1067.txt\n\to1068.txt\n\to1069.txt\nPlease move or remove them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "o1136.txt\n\to1137.txt\n\to1138.txt\n\to1139.txt\n\to114.txt\n\to1140.txt\n\to1141.txt\n\to1142.txt\n\to1143.txt\n\to1144.txt\n\to1145.txt\n\to1146.txt\n\to1147.txt\n\to1148.txt\n\to1149.txt\n\to115.txt\n\to1150.txt\n\to1151.txt\n\to1152.txt\n\to1153.txt\n\to1154.txt\n\to1155.txt\n\to1156.txt\n\to1157.txt\n\to1158.txt\n\to1159.txt\n\to116.txt\n\to1160.txt\n\to1161.txt\n\to1162.txt\n\to1163.txt\nPlease move or remove them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.084,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\to228.txt\n\to229.txt\n\to23.txt\n\to230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\t\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.027,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "2.txt\n\tf123.txt\n\tf124.txt\n\tf125.txt\n\tf126.txt\n\tf127.txt\n\tf128.txt\n\tf129.txt\n\tf13.txt\n\tf130.txt\n\tf131.txt\n\tf132.txt\n\tf133.txt\n\tf134.txt\n\tf135.txt\n\tf136.txt\n\tf137.txt\n\tf138.txt\n\tf139.txt\n\tf14.txt\n\tf140.txt\n\tf141.txt\n\tf142.txt\n\tf143.txt\n\tf144.txt\n\tf145.txt\n\tf146.txt\n\tf147.txt\n\tf148.txt\n\tf149.txt\n\tf15.txt\n\tf150.txt\n\tf151.txt\nPlease commit your changes or stash them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.037,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "7.txt\n\tf1170.txt\n\tf1171.txt\n\tf1172.txt\n\tf1173.txt\n\tf1174.txt\n\tf1175.txt\n\tf1176.txt\n\tf1177.txt\n\tf1178.txt\n\tf1179.txt\n\tf118.txt\n\tf1180.txt\n\tf1181.txt\n\tf1182.txt\n\tf1183.txt\n\tf1184.txt\n\tf1185.txt\n\tf1186.txt\n\tf1187.txt\n\tf1188.txt\n\tf1189.txt\n\tf119.txt\n\tf1190.txt\n\tf1191.txt\n\tf1192.txt\n\tf1193.txt\n\tf1194.txt\n\tf1195.txt\n\tf1196.txt\nPlease commit your changes or stash them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "\n\to1099.txt\n\to11.txt\n\to110.txt\n\to1100.txt\n\to1101.txt\n\to1102.txt\n\to1103.txt\n\to1104.txt\n\to1105.txt\n\to1106.txt\n\to1107.txt\n\to1108.txt\n\to1109.txt\n\to111.txt\n\to1110.txt\n\to1111.txt\n\to1112.txt\n\to1113.txt\n\to1114.txt\n\to1115.txt\n\to1116.txt\n\to1117.txt\n\to1118.txt\n\to1119.txt\n\to112.txt\n\to1120.txt\n\to1121.txt\n\to1122.txt\n\to1123.txt\n\to1124.txt\n\to1125.txt\nPlease move or remove them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "1041.txt\n\to1042.txt\n\to1043.txt\n\to1044.txt\n\to1045.txt\n\to1046.txt\n\to1047.txt\n\to1048.txt\n\to1049.txt\n\to105.txt\n\to1050.txt\n\to1051.txt\n\to1052.txt\n\to1053.txt\n\to1054.txt\n\to1055.txt\n\to1056.txt\n\to1057.txt\n\to1058.txt\n\to1059.txt\n\to106.txt\n\to1060.txt\n\to1061.txt\n\to1062.txt\n\to1063.txt\n\to1064.txt\n\to1065.txt\n\to1066.txt\n\to1067.txt\n\to1068.txt\n\to1069.txt\nPlease move or remove them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.003,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "082.txt\n\tf1083.txt\n\tf1084.txt\n\tf1085.txt\n\tf1086.txt\n\tf1087.txt\n\tf1088.txt\n\tf1089.txt\n\tf109.txt\n\tf1090.txt\n\tf1091.txt\n\tf1092.txt\n\tf1093.txt\n\tf1094.txt\n\tf1095.txt\n\tf1096.txt\n\tf1097.txt\n\tf1098.txt\n\tf1099.txt\n\tf11.txt\n\tf110.txt\n\tf1100.txt\n\tf1101.txt\n\tf1102.txt\n\tf1103.txt\n\tf1104.txt\n\tf1105.txt\n\tf1106.txt\n\tf1107.txt\n\tf1108.txt\nPlease commit your changes or stash them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.055,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.084,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.037,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

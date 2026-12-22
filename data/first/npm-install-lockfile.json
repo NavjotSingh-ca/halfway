@@ -1,0 +1,307 @@
+{
+ "id": "npm-install-lockfile",
+ "version": "12.2.3",
+ "seconds": 2.94,
+ "writes": [
+  0.5,
+  2.79
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.911,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.208,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 22 packages in 3s",
+   "wrong": "missing asynckit/lib/abort.js\nmissing asynckit/lib/async.js\nmissing asynckit/lib/defer.js\nmissing asynckit/lib/iterate.js\nmissing asynckit/lib/readable_asynckit.js\n74 problems",
+   "cleanup": true
+  },
+  {
+   "at": 2.726,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 529ms",
+   "wrong": "missing date-fns/CHANGELOG.md\nmissing date-fns/LICENSE.md\nmissing date-fns/README.md\nmissing date-fns/SECURITY.md\nmissing date-fns/_lib/addLeadingZeros.d.ts\n1377 problems",
+   "cleanup": true
+  },
+  {
+   "at": 2.623,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.604,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 1 package in 2s",
+   "wrong": "missing zod/index.d.ts\nmissing zod/locales/index.d.ts\nmissing zod/mini/index.d.ts\nmissing zod/src/index.ts\nmissing zod/src/locales/index.ts\n267 problems",
+   "cleanup": true
+  },
+  {
+   "at": 1.749,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 1 package in 2s",
+   "wrong": "missing zod/src/v3/ZodError.ts\ndamaged zod/src/v3/benchmarks/union.ts\nmissing zod/src/v3/helpers/util.ts\nmissing zod/src/v3/tests/unions.test.ts\nmissing zod/src/v3/tests/validations.test.ts\n25 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.482,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.874,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.298,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "up to date in 555ms",
+   "wrong": "missing date-fns/CHANGELOG.md\nmissing date-fns/LICENSE.md\nmissing date-fns/README.md\nmissing date-fns/SECURITY.md\nmissing date-fns/_lib/addLeadingZeros.d.ts\n1279 problems",
+   "cleanup": true
+  },
+  {
+   "at": 2.289,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.176,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.414,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.053,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.54,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.869,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.955,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.747,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.08,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 43 packages in 3s",
+   "wrong": "damaged accepts/HISTORY.md\nmissing accepts/README.md\ndamaged asynckit/bench.js\nmissing asynckit/index.js\nmissing asynckit/lib/abort.js\n81 problems",
+   "cleanup": true
+  },
+  {
+   "at": 1.441,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.621,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 1 package in 2s",
+   "wrong": "missing zod/src/v3/ZodError.ts\nmissing zod/src/v3/benchmarks/object.ts\nmissing zod/src/v3/benchmarks/primitives.ts\nmissing zod/src/v3/benchmarks/realworld.ts\nmissing zod/src/v3/benchmarks/string.ts\n164 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.911,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.208,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.726,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.623,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.604,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.749,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.482,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.874,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.289,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.176,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.911,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.208,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.623,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.604,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.749,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.482,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

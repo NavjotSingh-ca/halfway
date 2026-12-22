@@ -1,0 +1,13216 @@
+{
+ "meta": {
+  "name": "Halfway",
+  "about": "What commands leave behind when they are killed halfway, and whether running them again repairs it.",
+  "website": "https://navjotsingh-ca.github.io/halfway/",
+  "repository": "https://github.com/NavjotSingh-ca/halfway",
+  "license": "CC0-1.0 (data), MIT (code)",
+  "measured_on": "2026-12-22",
+  "commands": 81,
+  "kills": 2407,
+  "broken": 27,
+  "stuck": 16,
+  "leftovers": 6,
+  "safe": 32,
+  "tested_twice": 0,
+  "same_verdict_twice": 0,
+  "cleanup_worked": [
+   1426,
+   1426
+  ]
+ },
+ "commands": [
+  {
+   "id": "npm-install",
+   "tool": "npm",
+   "title": "npm install",
+   "group": "Packages",
+   "version": "12.2.3",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 26,
+    "silent": 4,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 26,
+     "silent": 4,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "npm looks at which folders exist, not at whether they are complete. A package that was only half written counts as installed, even when npm says \"up to date\".",
+   "cleanup": "rm -rf node_modules && npm install",
+   "cleanup_worked": [
+    10,
+    10
+   ],
+   "warning": "",
+   "better": "npm ci (needs package-lock.json)",
+   "it_said": "up to date in 656ms",
+   "match": "^npm (i|install)\\b",
+   "order": 3,
+   "test": {
+    "command": "npm install --no-audit --no-fund",
+    "check": "node $K/modules.mjs check $S/npm-install.json express lodash axios date-fns zod",
+    "cleanup": "rm -rf node_modules && npm install --no-audit --no-fund"
+   },
+   "moments": [
+    [
+     0.31,
+     0
+    ],
+    [
+     0.593,
+     0
+    ],
+    [
+     0.928,
+     3
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.477,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.665,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.36,
+     0
+    ],
+    [
+     0.636,
+     3
+    ],
+    [
+     0.853,
+     3
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.548,
+     0
+    ],
+    [
+     0.872,
+     0
+    ],
+    [
+     0.49,
+     0
+    ],
+    [
+     0.736,
+     3
+    ],
+    [
+     0.108,
+     0
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.593,
+     0
+    ],
+    [
+     0.928,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.477,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     0.969,
+     0
+    ],
+    [
+     0.4,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "npm-install-lockfile",
+   "tool": "npm",
+   "title": "npm install, with a lock file",
+   "group": "Packages",
+   "version": "12.2.3",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 23,
+    "silent": 7,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 23,
+     "silent": 7,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "npm looks at which folders exist, not at whether they are complete.",
+   "cleanup": "rm -rf node_modules && npm install",
+   "cleanup_worked": [
+    13,
+    13
+   ],
+   "warning": "",
+   "better": "npm ci",
+   "it_said": "changed 22 packages in 3s",
+   "match": "",
+   "order": 4,
+   "test": {
+    "command": "npm install --no-audit --no-fund",
+    "check": "node $K/modules.mjs check $S/npm-install-lockfile.json express lodash axios date-fns zod",
+    "cleanup": "rm -rf node_modules && npm install --no-audit --no-fund"
+   },
+   "moments": [
+    [
+     0.31,
+     0
+    ],
+    [
+     0.411,
+     3
+    ],
+    [
+     0.927,
+     3
+    ],
+    [
+     0.892,
+     0
+    ],
+    [
+     0.546,
+     3
+    ],
+    [
+     0.595,
+     3
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.297,
+     0
+    ],
+    [
+     0.782,
+     3
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.481,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.184,
+     0
+    ],
+    [
+     0.636,
+     0
+    ],
+    [
+     0.665,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.367,
+     3
+    ],
+    [
+     0.49,
+     0
+    ],
+    [
+     0.551,
+     3
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.411,
+     0
+    ],
+    [
+     0.927,
+     0
+    ],
+    [
+     0.892,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.595,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.297,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.4,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "npm-ci",
+   "tool": "npm",
+   "title": "npm ci",
+   "group": "Packages",
+   "version": "12.2.3",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "npm ci deletes node_modules first, so it always starts clean.",
+   "cleanup": "npm ci",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^npm (ci|clean-install)\\b",
+   "order": 0,
+   "test": {
+    "command": "npm ci --no-audit --no-fund",
+    "check": "node $K/modules.mjs check $S/npm-ci.json express lodash axios date-fns zod",
+    "cleanup": "npm ci --no-audit --no-fund"
+   },
+   "moments": [
+    [
+     0.311,
+     0
+    ],
+    [
+     0.431,
+     0
+    ],
+    [
+     0.93,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.623,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.312,
+     0
+    ],
+    [
+     0.784,
+     0
+    ],
+    [
+     0.816,
+     0
+    ],
+    [
+     0.401,
+     0
+    ],
+    [
+     0.504,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.193,
+     0
+    ],
+    [
+     0.638,
+     0
+    ],
+    [
+     0.697,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.385,
+     0
+    ],
+    [
+     0.874,
+     0
+    ],
+    [
+     0.889,
+     0
+    ],
+    [
+     0.492,
+     0
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.431,
+     0
+    ],
+    [
+     0.93,
+     0
+    ],
+    [
+     0.934,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.623,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.312,
+     0
+    ],
+    [
+     0.784,
+     0
+    ],
+    [
+     0.816,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "pnpm-install",
+   "tool": "pnpm",
+   "title": "pnpm install",
+   "group": "Packages",
+   "version": "12.30.1",
+   "verdict": "leftovers",
+   "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
+   "tested": {
+    "kills": 30,
+    "fine": 20,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 10
+   },
+   "by_run": {
+    "first": {
+     "fine": 20,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 10
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "rm -rf node_modules && pnpm install",
+   "cleanup_worked": [
+    16,
+    16
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^pnpm (i|install|add)\\b",
+   "order": 5,
+   "test": {
+    "command": "pnpm install --no-frozen-lockfile",
+    "check": "node $K/modules.mjs check $S/pnpm-install.json express lodash axios date-fns zod",
+    "cleanup": "rm -rf node_modules && pnpm install --no-frozen-lockfile"
+   },
+   "moments": [
+    [
+     0.315,
+     0
+    ],
+    [
+     0.504,
+     0
+    ],
+    [
+     0.854,
+     0
+    ],
+    [
+     0.558,
+     0
+    ],
+    [
+     0.638,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.419,
+     0
+    ],
+    [
+     0.796,
+     1
+    ],
+    [
+     0.773,
+     0
+    ],
+    [
+     0.408,
+     1
+    ],
+    [
+     0.554,
+     1
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.335,
+     0
+    ],
+    [
+     0.646,
+     1
+    ],
+    [
+     0.688,
+     1
+    ],
+    [
+     0.258,
+     0
+    ],
+    [
+     0.469,
+     0
+    ],
+    [
+     0.823,
+     0
+    ],
+    [
+     0.5,
+     1
+    ],
+    [
+     0.604,
+     1
+    ],
+    [
+     0.315,
+     0
+    ],
+    [
+     0.504,
+     1
+    ],
+    [
+     0.946,
+     0
+    ],
+    [
+     0.854,
+     0
+    ],
+    [
+     0.558,
+     0
+    ],
+    [
+     0.638,
+     1
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.419,
+     1
+    ],
+    [
+     0.796,
+     0
+    ],
+    [
+     0.773,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "bun-install",
+   "tool": "bun",
+   "title": "bun install",
+   "group": "Packages",
+   "version": "1.5.0",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "rm -rf node_modules && bun install",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^bun (i|install|add)\\b",
+   "order": 7,
+   "test": {
+    "command": "bun install",
+    "check": "node $K/modules.mjs check $S/bun-install.json express lodash axios date-fns zod",
+    "cleanup": "rm -rf node_modules && bun install"
+   },
+   "moments": [
+    [
+     0.3,
+     0
+    ],
+    [
+     0.275,
+     0
+    ],
+    [
+     0.742,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.458,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.633,
+     0
+    ],
+    [
+     0.392,
+     0
+    ],
+    [
+     0.342,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.05,
+     0
+    ],
+    [
+     0.617,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.233,
+     0
+    ],
+    [
+     0.475,
+     0
+    ],
+    [
+     0.417,
+     0
+    ],
+    [
+     0.108,
+     0
+    ],
+    [
+     0.125,
+     0
+    ],
+    [
+     0.592,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.275,
+     0
+    ],
+    [
+     0.742,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.458,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.633,
+     0
+    ],
+    [
+     0.392,
+     0
+    ],
+    [
+     0.342,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "npm-install-package",
+   "tool": "npm",
+   "title": "npm install <package> in a finished project",
+   "group": "Packages",
+   "version": "12.2.3",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "npm looks at which folders exist, not at whether they are complete. A package that was only half written counts as installed.",
+   "cleanup": "rm -rf node_modules && npm install",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^npm (i|install|add) +(?!-)\\S|^npm (i|install|add) .*\\s(?!-)[@\\w]\\S*",
+   "order": 2,
+   "test": {
+    "command": "npm install --no-audit --no-fund typescript@5.9.2",
+    "check": "node $K/modules.mjs check $S/npm-add.json express lodash axios date-fns zod typescript && grep -q typescript package.json",
+    "cleanup": "rm -rf node_modules && npm install --no-audit --no-fund typescript@5.9.2"
+   },
+   "moments": [
+    [
+     0.311,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.896,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     0.783,
+     0
+    ],
+    [
+     0.931,
+     0
+    ],
+    [
+     0.401,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.819,
+     0
+    ],
+    [
+     0.637,
+     0
+    ],
+    [
+     0.91,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.854,
+     0
+    ],
+    [
+     0.491,
+     0
+    ],
+    [
+     0.888,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.832,
+     0
+    ],
+    [
+     0.727,
+     0
+    ],
+    [
+     0.345,
+     0
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.862,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.896,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     0.783,
+     0
+    ],
+    [
+     0.931,
+     0
+    ],
+    [
+     0.401,
+     0
+    ],
+    [
+     0.019,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "npm-install-global",
+   "tool": "npm",
+   "title": "npm install -g",
+   "group": "Packages",
+   "version": "12.2.3",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "npm uninstall -g <package>; npm install -g <package>",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^npm (i|install|add)\\b.*\\s(-g|--global)\\b",
+   "order": 1,
+   "test": {
+    "command": "npm install -g --prefix $PWD/g --no-audit --no-fund typescript@5.9.2",
+    "check": "test \"$(g/bin/tsc --version)\" = \"Version 5.9.2\" && diff -rq g/lib/node_modules/typescript $S/glob/lib/node_modules/typescript",
+    "cleanup": "rm -rf g/lib/node_modules/typescript g/lib/node_modules/.typescript-* g/bin/tsc g/bin/tsserver && npm install -g --prefix $PWD/g --no-audit --no-fund typescript@5.9.2"
+   },
+   "moments": [
+    [
+     0.311,
+     0
+    ],
+    [
+     0.77,
+     0
+    ],
+    [
+     0.931,
+     0
+    ],
+    [
+     0.909,
+     0
+    ],
+    [
+     0.548,
+     0
+    ],
+    [
+     0.824,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.737,
+     0
+    ],
+    [
+     0.785,
+     0
+    ],
+    [
+     0.876,
+     0
+    ],
+    [
+     0.402,
+     0
+    ],
+    [
+     0.791,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.705,
+     0
+    ],
+    [
+     0.638,
+     0
+    ],
+    [
+     0.843,
+     0
+    ],
+    [
+     0.256,
+     0
+    ],
+    [
+     0.758,
+     0
+    ],
+    [
+     0.875,
+     0
+    ],
+    [
+     0.492,
+     0
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.77,
+     0
+    ],
+    [
+     0.931,
+     0
+    ],
+    [
+     0.909,
+     0
+    ],
+    [
+     0.548,
+     0
+    ],
+    [
+     0.824,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.737,
+     0
+    ],
+    [
+     0.785,
+     0
+    ],
+    [
+     0.876,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "npm-create-vite",
+   "tool": "npm",
+   "title": "npm create vite",
+   "group": "Projects and builds",
+   "version": "12.2.3",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 28,
+    "silent": 2,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 28,
+     "silent": 2,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "rm -rf <app> && npm create vite@latest <app>",
+   "cleanup_worked": [
+    8,
+    8
+   ],
+   "warning": "Only if you have not changed anything in that folder yet.",
+   "better": "",
+   "it_said": "npm notice run npx\nnpm notice run 'create-vite' app --template react-ts --no-interactive\n\ncreate-vite v9.4.2\n\n—  Operation cancelled",
+   "match": "^(npm (create|init) .*vite|npx .*create-vite|(pnpm|yarn|bun) create vite)",
+   "order": 8,
+   "test": {
+    "command": "npm create -y vite@latest app -- --template react-ts --no-interactive",
+    "check": "bash $K/same.sh app $S/vite-new",
+    "cleanup": "rm -rf app && npm create -y vite@latest app -- --template react-ts --no-interactive"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.812,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.806,
+     0
+    ],
+    [
+     0.778,
+     0
+    ],
+    [
+     0.817,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.81,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.804,
+     0
+    ],
+    [
+     0.633,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.808,
+     0
+    ],
+    [
+     0.818,
+     3
+    ],
+    [
+     0.487,
+     0
+    ],
+    [
+     0.108,
+     0
+    ],
+    [
+     0.722,
+     0
+    ],
+    [
+     0.343,
+     0
+    ],
+    [
+     0.81,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.819,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.812,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.778,
+     3
+    ],
+    [
+     0.817,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.633,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "pip-install",
+   "tool": "pip",
+   "title": "pip install",
+   "group": "Packages",
+   "version": "pip 26.2.1 from /usr/local/lib/python3.13/site-packages/pip",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "pip writes the list of files last, so a half-written package does not count as installed.",
+   "cleanup": "pip install --force-reinstall <same packages>",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^(\\S*python\\S* -m )?\\S*pip3? install\\b",
+   "order": 10,
+   "test": {
+    "command": "v/bin/pip install -q flask==3.1.2 numpy==2.3.3 requests==2.32.5 pandas==2.3.2",
+    "check": "v/bin/python $K/record.py v/lib/python3.13/site-packages flask numpy requests pandas",
+    "cleanup": "v/bin/pip install -q --force-reinstall flask==3.1.2 numpy==2.3.3 requests==2.32.5 pandas==2.3.2"
+   },
+   "moments": [
+    [
+     0.31,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.927,
+     0
+    ],
+    [
+     0.891,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.526,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.161,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.751,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.386,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.022,
+     0
+    ],
+    [
+     0.636,
+     0
+    ],
+    [
+     0.612,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.247,
+     0
+    ],
+    [
+     0.838,
+     0
+    ],
+    [
+     0.49,
+     0
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.526,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.161,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.751,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.386,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "uv-pip-install",
+   "tool": "uv",
+   "title": "uv pip install",
+   "group": "Packages",
+   "version": "uv 0.14.0",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 16,
+    "silent": 13,
+    "fails": 1,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 16,
+     "silent": 13,
+     "fails": 1,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A package counts as installed as soon as its .dist-info folder is there, even when its files are missing.",
+   "cleanup": "uv pip install --reinstall <same packages>",
+   "cleanup_worked": [
+    20,
+    20
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": " read metadata from installed package `werkzeug==3.1.9`\n  cause: failed to open file `uv-pip-install/v/lib/python3.13/site-packages/werkzeug-3.1.9.dist-info/METADATA`: No such file or directory (os error 2)\n\nhint: `werkzeug` (v3.1.9) was included because `flask` (v3.1.2) depends on `werkzeug>=3.1.0`",
+   "match": "^uv pip (install|sync)\\b",
+   "order": 11,
+   "test": {
+    "command": "uv pip install -q -p v/bin/python flask==3.1.2 numpy==2.3.3 requests==2.32.5 pandas==2.3.2",
+    "check": "v/bin/python $K/record.py v/lib/python3.13/site-packages flask numpy requests pandas",
+    "cleanup": "uv pip install -q -p v/bin/python --reinstall flask==3.1.2 numpy==2.3.3 requests==2.32.5 pandas==2.3.2"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.527,
+     3
+    ],
+    [
+     0.541,
+     3
+    ],
+    [
+     0.641,
+     3
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.459,
+     3
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.573,
+     3
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.386,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.5,
+     3
+    ],
+    [
+     0.486,
+     3
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.432,
+     0
+    ],
+    [
+     0.341,
+     0
+    ],
+    [
+     0.545,
+     3
+    ],
+    [
+     0.577,
+     3
+    ],
+    [
+     0.195,
+     0
+    ],
+    [
+     0.473,
+     3
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.527,
+     2
+    ],
+    [
+     0.541,
+     0
+    ],
+    [
+     0.641,
+     3
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.459,
+     3
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.386,
+     0
+    ],
+    [
+     0.632,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "uv-sync",
+   "tool": "uv",
+   "title": "uv sync",
+   "group": "Packages",
+   "version": "uv 0.14.0",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 19,
+    "silent": 11,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 19,
+     "silent": 11,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A package counts as installed as soon as its .dist-info folder is there, even when its files are missing.",
+   "cleanup": "rm -rf .venv && uv sync",
+   "cleanup_worked": [
+    17,
+    17
+   ],
+   "warning": "",
+   "better": "uv sync --reinstall",
+   "it_said": "",
+   "match": "^uv (sync|run)\\b",
+   "order": 13,
+   "test": {
+    "command": "uv sync -q -p 3.13",
+    "check": ".venv/bin/python $K/record.py .venv/lib/python3.13/site-packages flask numpy requests pandas",
+    "cleanup": "rm -rf .venv && uv sync -q -p 3.13"
+   },
+   "moments": [
+    [
+     0.3,
+     0
+    ],
+    [
+     0.342,
+     0
+    ],
+    [
+     0.525,
+     3
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.217,
+     0
+    ],
+    [
+     0.392,
+     3
+    ],
+    [
+     0.425,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.083,
+     0
+    ],
+    [
+     0.617,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.292,
+     0
+    ],
+    [
+     0.475,
+     3
+    ],
+    [
+     0.508,
+     3
+    ],
+    [
+     0.108,
+     0
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.725,
+     3
+    ],
+    [
+     0.333,
+     3
+    ],
+    [
+     0.375,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.342,
+     3
+    ],
+    [
+     0.525,
+     3
+    ],
+    [
+     0.558,
+     3
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.217,
+     0
+    ],
+    [
+     0.392,
+     3
+    ],
+    [
+     0.425,
+     3
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.083,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "uv-add",
+   "tool": "uv",
+   "title": "uv add <package>",
+   "group": "Packages",
+   "version": "uv 0.14.0",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A package counts as installed as soon as its .dist-info folder is there, even when its files are missing.",
+   "cleanup": "rm -rf .venv && uv sync",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^uv add\\b",
+   "order": 12,
+   "test": {
+    "command": "uv add -q scipy==1.16.2",
+    "check": ".venv/bin/python $K/record.py .venv/lib/python3.13/site-packages scipy && grep -q scipy pyproject.toml && grep -q scipy uv.lock",
+    "cleanup": "rm -rf .venv && uv add -q scipy==1.16.2"
+   },
+   "moments": [
+    [
+     0.3,
+     0
+    ],
+    [
+     0.565,
+     0
+    ],
+    [
+     0.529,
+     0
+    ],
+    [
+     0.159,
+     0
+    ],
+    [
+     0.524,
+     0
+    ],
+    [
+     0.388,
+     0
+    ],
+    [
+     0.582,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.488,
+     0
+    ],
+    [
+     0.247,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.476,
+     0
+    ],
+    [
+     0.606,
+     0
+    ],
+    [
+     0.106,
+     0
+    ],
+    [
+     0.512,
+     0
+    ],
+    [
+     0.665,
+     0
+    ],
+    [
+     0.335,
+     0
+    ],
+    [
+     0.571,
+     0
+    ],
+    [
+     0.565,
+     0
+    ],
+    [
+     0.194,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.565,
+     0
+    ],
+    [
+     0.529,
+     0
+    ],
+    [
+     0.624,
+     0
+    ],
+    [
+     0.159,
+     0
+    ],
+    [
+     0.524,
+     0
+    ],
+    [
+     0.388,
+     0
+    ],
+    [
+     0.582,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.488,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "poetry-install",
+   "tool": "poetry",
+   "title": "poetry install",
+   "group": "Packages",
+   "version": "Poetry",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 28,
+    "silent": 2,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 28,
+     "silent": 2,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "remove the virtual environment (poetry env remove --all, or rm -rf .venv), then poetry install",
+   "cleanup_worked": [
+    8,
+    8
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^poetry (install|add|update|sync)\\b",
+   "order": 14,
+   "test": {
+    "command": "poetry install -q --no-root",
+    "check": ".venv/bin/python $K/record.py .venv/lib/python3.13/site-packages flask numpy requests pandas",
+    "cleanup": "rm -rf .venv && poetry install -q --no-root"
+   },
+   "moments": [
+    [
+     0.311,
+     0
+    ],
+    [
+     0.393,
+     0
+    ],
+    [
+     0.731,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.522,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.313,
+     0
+    ],
+    [
+     0.784,
+     0
+    ],
+    [
+     0.651,
+     0
+    ],
+    [
+     0.401,
+     0
+    ],
+    [
+     0.442,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.233,
+     0
+    ],
+    [
+     0.637,
+     0
+    ],
+    [
+     0.571,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.362,
+     0
+    ],
+    [
+     0.874,
+     0
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.491,
+     0
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.393,
+     3
+    ],
+    [
+     0.731,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.522,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.313,
+     0
+    ],
+    [
+     0.784,
+     0
+    ],
+    [
+     0.651,
+     3
+    ],
+    [
+     0.401,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "python-venv",
+   "tool": "python3",
+   "title": "python -m venv",
+   "group": "Projects and builds",
+   "version": "3.13.18",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 20,
+    "silent": 10,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 20,
+     "silent": 10,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "rm -rf <folder> && python3 -m venv <folder>",
+   "cleanup_worked": [
+    16,
+    16
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^\\S*python\\S* -m venv\\b",
+   "order": 15,
+   "test": {
+    "command": "python3 -m venv v",
+    "check": "v/bin/pip --version && v/bin/python $K/record.py v/lib/python3.13/site-packages pip",
+    "cleanup": "rm -rf v && python3 -m venv v"
+   },
+   "moments": [
+    [
+     0.311,
+     0
+    ],
+    [
+     0.316,
+     0
+    ],
+    [
+     0.93,
+     3
+    ],
+    [
+     0.915,
+     3
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.174,
+     0
+    ],
+    [
+     0.784,
+     3
+    ],
+    [
+     0.774,
+     3
+    ],
+    [
+     0.401,
+     0
+    ],
+    [
+     0.403,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.032,
+     0
+    ],
+    [
+     0.637,
+     0
+    ],
+    [
+     0.632,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.262,
+     0
+    ],
+    [
+     0.874,
+     3
+    ],
+    [
+     0.861,
+     3
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.316,
+     0
+    ],
+    [
+     0.93,
+     3
+    ],
+    [
+     0.915,
+     3
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.174,
+     0
+    ],
+    [
+     0.784,
+     3
+    ],
+    [
+     0.774,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "pipx-install",
+   "tool": "pipx",
+   "title": "pipx install",
+   "group": "Packages",
+   "version": "1.4.3",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 3,
+    "silent": 27,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 3,
+     "silent": 27,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "pipx only looks at whether the folder for the package exists. It says \"already seems to be installed\", but the command is not there.",
+   "cleanup": "pipx install --force <package>",
+   "cleanup_worked": [
+    33,
+    33
+   ],
+   "warning": "",
+   "better": "pipx install --force <package>",
+   "it_said": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "match": "^pipx install\\b",
+   "order": 16,
+   "test": {
+    "command": "PIPX_HOME=$PWD/h PIPX_BIN_DIR=$PWD/b pipx install -q httpie==3.2.4",
+    "check": "b/http --version",
+    "cleanup": "PIPX_HOME=$PWD/h PIPX_BIN_DIR=$PWD/b pipx install -q --force httpie==3.2.4"
+   },
+   "moments": [
+    [
+     0.31,
+     3
+    ],
+    [
+     0.633,
+     3
+    ],
+    [
+     0.546,
+     3
+    ],
+    [
+     0.164,
+     3
+    ],
+    [
+     0.358,
+     3
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.4,
+     3
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.084,
+     3
+    ],
+    [
+     0.636,
+     3
+    ],
+    [
+     0.254,
+     3
+    ],
+    [
+     0.528,
+     3
+    ],
+    [
+     0.49,
+     3
+    ],
+    [
+     0.108,
+     3
+    ],
+    [
+     0.253,
+     3
+    ],
+    [
+     0.726,
+     3
+    ],
+    [
+     0.344,
+     3
+    ],
+    [
+     0.698,
+     3
+    ],
+    [
+     0.58,
+     3
+    ],
+    [
+     0.198,
+     3
+    ],
+    [
+     0.31,
+     3
+    ],
+    [
+     0.633,
+     3
+    ],
+    [
+     0.546,
+     3
+    ],
+    [
+     0.164,
+     3
+    ],
+    [
+     0.358,
+     3
+    ],
+    [
+     0.781,
+     3
+    ],
+    [
+     0.4,
+     3
+    ],
+    [
+     0.803,
+     3
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.084,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "go-build",
+   "tool": "go",
+   "title": "go build",
+   "group": "Projects and builds",
+   "version": "go version go1.24.7 linux/amd64",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^go (build|install|run|test)\\b",
+   "order": 21,
+   "test": {
+    "command": "GOFLAGS=-buildvcs=false go build -o app .",
+    "check": "./app | grep -q works",
+    "cleanup": "rm -f app && GOFLAGS=-buildvcs=false go build -o app ."
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.883,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.881,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.894,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.885,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.877,
+     0
+    ],
+    [
+     0.632,
+     0
+    ],
+    [
+     0.889,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.881,
+     0
+    ],
+    [
+     0.868,
+     0
+    ],
+    [
+     0.896,
+     0
+    ],
+    [
+     0.487,
+     0
+    ],
+    [
+     0.887,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.883,
+     0
+    ],
+    [
+     0.923,
+     0
+    ],
+    [
+     0.896,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.887,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.881,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.894,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "cargo-build",
+   "tool": "cargo",
+   "title": "cargo build",
+   "group": "Projects and builds",
+   "version": "1.97.0",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "cargo clean && cargo build",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^cargo (build|run|test|check|install)\\b",
+   "order": 22,
+   "test": {
+    "command": "cargo build -q --offline",
+    "check": "./target/debug/t | grep -q works",
+    "cleanup": "cargo clean -q && cargo build -q --offline"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.375,
+     0
+    ],
+    [
+     0.924,
+     0
+    ],
+    [
+     0.924,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.584,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.246,
+     0
+    ],
+    [
+     0.78,
+     0
+    ],
+    [
+     0.795,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.455,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.116,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.665,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.325,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.875,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.375,
+     0
+    ],
+    [
+     0.924,
+     0
+    ],
+    [
+     0.924,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.584,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.246,
+     0
+    ],
+    [
+     0.78,
+     0
+    ],
+    [
+     0.795,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "make-redirect",
+   "tool": "make",
+   "title": "make, with a recipe that writes using >",
+   "group": "Projects and builds",
+   "version": "Make 4.3",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 16,
+    "silent": 14,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 16,
+     "silent": 14,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "make only looks at the date of a file. A half-written file is new, so make says it is up to date.",
+   "cleanup": "delete the file it was writing (or make clean), then make",
+   "cleanup_worked": [
+    20,
+    20
+   ],
+   "warning": "",
+   "better": "Put .DELETE_ON_ERROR: in the Makefile (helps for errors and gentle stops, not for a hard kill), or write to a temporary file and rename it: cmd > out.tmp && mv out.tmp out",
+   "it_said": "",
+   "match": "^make\\b",
+   "order": 24,
+   "test": {
+    "command": "make -s",
+    "check": "cmp out.txt $S/mk.txt",
+    "cleanup": "rm -f out.txt && make -s"
+   },
+   "moments": [
+    [
+     0.308,
+     3
+    ],
+    [
+     0.827,
+     3
+    ],
+    [
+     0.922,
+     0
+    ],
+    [
+     0.846,
+     0
+    ],
+    [
+     0.543,
+     3
+    ],
+    [
+     0.835,
+     3
+    ],
+    [
+     0.162,
+     3
+    ],
+    [
+     0.824,
+     3
+    ],
+    [
+     0.776,
+     3
+    ],
+    [
+     0.841,
+     0
+    ],
+    [
+     0.397,
+     3
+    ],
+    [
+     0.83,
+     3
+    ],
+    [
+     0.019,
+     3
+    ],
+    [
+     0.819,
+     3
+    ],
+    [
+     0.632,
+     3
+    ],
+    [
+     0.838,
+     0
+    ],
+    [
+     0.251,
+     3
+    ],
+    [
+     0.827,
+     3
+    ],
+    [
+     0.865,
+     0
+    ],
+    [
+     0.843,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.827,
+     0
+    ],
+    [
+     0.922,
+     0
+    ],
+    [
+     0.846,
+     0
+    ],
+    [
+     0.543,
+     0
+    ],
+    [
+     0.835,
+     0
+    ],
+    [
+     0.162,
+     0
+    ],
+    [
+     0.824,
+     0
+    ],
+    [
+     0.776,
+     0
+    ],
+    [
+     0.841,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "make-c",
+   "tool": "make",
+   "title": "make, for a C program",
+   "group": "Projects and builds",
+   "version": "Make 4.3",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 28,
+    "silent": 2,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 28,
+     "silent": 2,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "make clean && make",
+   "cleanup_worked": [
+    8,
+    8
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "",
+   "order": 23,
+   "test": {
+    "command": "make -s",
+    "check": "./app | grep -q \"works 162\"",
+    "cleanup": "make -s clean && make -s"
+   },
+   "moments": [
+    [
+     0.311,
+     0
+    ],
+    [
+     0.368,
+     0
+    ],
+    [
+     0.929,
+     0
+    ],
+    [
+     0.972,
+     3
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.599,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.226,
+     0
+    ],
+    [
+     0.784,
+     0
+    ],
+    [
+     0.829,
+     0
+    ],
+    [
+     0.401,
+     0
+    ],
+    [
+     0.456,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.083,
+     0
+    ],
+    [
+     0.637,
+     0
+    ],
+    [
+     0.687,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.313,
+     0
+    ],
+    [
+     0.874,
+     0
+    ],
+    [
+     0.918,
+     3
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.368,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.599,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.226,
+     0
+    ],
+    [
+     0.784,
+     0
+    ],
+    [
+     0.829,
+     0
+    ],
+    [
+     0.401,
+     0
+    ],
+    [
+     0.456,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "cmake-build",
+   "tool": "cmake",
+   "title": "cmake --build",
+   "group": "Projects and builds",
+   "version": "cmake version 3.28.3",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "cmake --build <folder> --clean-first",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^cmake --build\\b",
+   "order": 25,
+   "test": {
+    "command": "cmake --build b",
+    "check": "./b/app | grep -q \"works 162\"",
+    "cleanup": "cmake --build b --clean-first"
+   },
+   "moments": [
+    [
+     0.31,
+     0
+    ],
+    [
+     0.379,
+     0
+    ],
+    [
+     0.928,
+     0
+    ],
+    [
+     0.951,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.597,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.244,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     0.816,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.462,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.636,
+     0
+    ],
+    [
+     0.681,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.327,
+     0
+    ],
+    [
+     0.872,
+     0
+    ],
+    [
+     0.899,
+     0
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.379,
+     0
+    ],
+    [
+     0.928,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.597,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.244,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     0.816,
+     0
+    ],
+    [
+     0.4,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "ninja-build",
+   "tool": "ninja",
+   "title": "ninja",
+   "group": "Projects and builds",
+   "version": "1.11.1",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "ninja -t clean && ninja",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^ninja\\b",
+   "order": 26,
+   "test": {
+    "command": "ninja -C b",
+    "check": "./b/app | grep -q \"works 162\"",
+    "cleanup": "ninja -C b -t clean && ninja -C b"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.434,
+     0
+    ],
+    [
+     0.926,
+     0
+    ],
+    [
+     0.917,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.618,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.319,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.803,
+     0
+    ],
+    [
+     0.399,
+     0
+    ],
+    [
+     0.504,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.206,
+     0
+    ],
+    [
+     0.635,
+     0
+    ],
+    [
+     0.688,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.391,
+     0
+    ],
+    [
+     0.87,
+     0
+    ],
+    [
+     0.873,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.434,
+     0
+    ],
+    [
+     0.926,
+     0
+    ],
+    [
+     0.917,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.618,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.319,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.803,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "tsc-incremental",
+   "tool": "tsc",
+   "title": "tsc --incremental",
+   "group": "Projects and builds",
+   "version": "Version 7.1.2",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "rm -rf <output folder> *.tsbuildinfo && tsc",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^(npx |pnpm (exec )?|yarn |bunx )?tsc\\b",
+   "order": 27,
+   "test": {
+    "command": "$S/ts/node_modules/.bin/tsc -p .",
+    "check": "bash $K/same.sh out $S/tsout",
+    "cleanup": "rm -rf out *.tsbuildinfo && $S/ts/node_modules/.bin/tsc -p ."
+   },
+   "moments": [
+    [
+     0.311,
+     0
+    ],
+    [
+     0.846,
+     0
+    ],
+    [
+     0.927,
+     0
+    ],
+    [
+     0.892,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.862,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.835,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.881,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.851,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.824,
+     0
+    ],
+    [
+     0.635,
+     0
+    ],
+    [
+     0.87,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.841,
+     0
+    ],
+    [
+     0.87,
+     0
+    ],
+    [
+     0.886,
+     0
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.846,
+     0
+    ],
+    [
+     0.927,
+     0
+    ],
+    [
+     0.892,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.862,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.835,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.881,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vite-build",
+   "tool": "vite",
+   "title": "vite build",
+   "group": "Projects and builds",
+   "version": "vite/8.4.5 linux-x64 node-v22.23.5",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "rm -rf dist && vite build",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^(npx |pnpm (exec )?|yarn |bunx )?vite build\\b",
+   "order": 28,
+   "test": {
+    "command": "$S/vt/node_modules/.bin/vite build --logLevel error",
+    "check": "bash $K/same.sh dist $S/../halfway-ref/vite/dist",
+    "cleanup": "rm -rf dist && $S/vt/node_modules/.bin/vite build --logLevel error"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.743,
+     0
+    ],
+    [
+     0.926,
+     0
+    ],
+    [
+     0.87,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.791,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.711,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.76,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.681,
+     0
+    ],
+    [
+     0.634,
+     0
+    ],
+    [
+     0.811,
+     0
+    ],
+    [
+     0.253,
+     0
+    ],
+    [
+     0.489,
+     0
+    ],
+    [
+     0.779,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.743,
+     0
+    ],
+    [
+     0.87,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.791,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.711,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.76,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "git-clone",
+   "tool": "git",
+   "title": "git clone",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 10,
+    "silent": 0,
+    "fails": 20,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 10,
+     "silent": 0,
+     "fails": 20,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A gentle stop removes the half-made folder. A hard kill leaves it, and then git refuses because the folder is not empty.",
+   "cleanup": "rm -rf <folder> && git clone <url>",
+   "cleanup_worked": [
+    26,
+    26
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "match": "^(git clone|gh repo clone)\\b",
+   "order": 31,
+   "test": {
+    "command": "git clone -q file://$S/src app",
+    "check": "cd app && test -z \"$(git status --porcelain)\" && test ! -e .git/index.lock && git fsck --no-dangling 2>&1 | { ! grep -E \"error|missing|broken\"; } && test $(ls | wc -l) = 1200",
+    "cleanup": "rm -rf app && git clone -q file://$S/src app"
+   },
+   "moments": [
+    [
+     0.308,
+     2
+    ],
+    [
+     0.257,
+     2
+    ],
+    [
+     0.922,
+     2
+    ],
+    [
+     0.765,
+     2
+    ],
+    [
+     0.541,
+     2
+    ],
+    [
+     0.451,
+     2
+    ],
+    [
+     0.162,
+     2
+    ],
+    [
+     0.138,
+     2
+    ],
+    [
+     0.776,
+     2
+    ],
+    [
+     0.646,
+     2
+    ],
+    [
+     0.397,
+     2
+    ],
+    [
+     0.33,
+     2
+    ],
+    [
+     0.019,
+     2
+    ],
+    [
+     0.016,
+     2
+    ],
+    [
+     0.63,
+     2
+    ],
+    [
+     0.524,
+     2
+    ],
+    [
+     0.251,
+     2
+    ],
+    [
+     0.211,
+     2
+    ],
+    [
+     0.719,
+     2
+    ],
+    [
+     0.486,
+     2
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.257,
+     0
+    ],
+    [
+     0.922,
+     0
+    ],
+    [
+     0.765,
+     0
+    ],
+    [
+     0.541,
+     0
+    ],
+    [
+     0.451,
+     0
+    ],
+    [
+     0.162,
+     0
+    ],
+    [
+     0.138,
+     0
+    ],
+    [
+     0.776,
+     0
+    ],
+    [
+     0.646,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "git-checkout",
+   "tool": "git",
+   "title": "git checkout <branch>",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 2,
+    "silent": 0,
+    "fails": 28,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 2,
+     "silent": 0,
+     "fails": 28,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The lock file .git/index.lock stays behind, and files of the other branch are already there.",
+   "cleanup": "find .git -name \"*.lock\" -delete && git reset --hard && git clean -fd && git checkout <branch>",
+   "cleanup_worked": [
+    34,
+    34
+   ],
+   "warning": "This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.",
+   "better": "",
+   "it_said": "ex.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "match": "^git (checkout|switch)\\b",
+   "order": 32,
+   "test": {
+    "command": "git checkout -q other",
+    "check": "test -z \"$(git status --porcelain)\" && test ! -e .git/index.lock && git fsck --no-dangling 2>&1 | { ! grep -E \"error|missing|broken\"; } && test \"$(git branch --show-current)\" = other && test $(ls | wc -l) = 2400",
+    "cleanup": "find .git -name \"*.lock\" -delete && git reset -q --hard && git clean -qfd && git checkout -q other"
+   },
+   "moments": [
+    [
+     0.319,
+     2
+    ],
+    [
+     0.344,
+     2
+    ],
+    [
+     0.562,
+     2
+    ],
+    [
+     0.525,
+     2
+    ],
+    [
+     0.169,
+     2
+    ],
+    [
+     0.231,
+     2
+    ],
+    [
+     0.413,
+     2
+    ],
+    [
+     0.413,
+     2
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.119,
+     2
+    ],
+    [
+     0.263,
+     2
+    ],
+    [
+     0.3,
+     2
+    ],
+    [
+     0.506,
+     2
+    ],
+    [
+     0.481,
+     2
+    ],
+    [
+     0.112,
+     2
+    ],
+    [
+     0.188,
+     2
+    ],
+    [
+     0.662,
+     2
+    ],
+    [
+     0.356,
+     2
+    ],
+    [
+     0.369,
+     2
+    ],
+    [
+     0.6,
+     2
+    ],
+    [
+     0.319,
+     2
+    ],
+    [
+     0.344,
+     2
+    ],
+    [
+     0.562,
+     2
+    ],
+    [
+     0.525,
+     2
+    ],
+    [
+     0.169,
+     2
+    ],
+    [
+     0.231,
+     2
+    ],
+    [
+     0.413,
+     2
+    ],
+    [
+     0.413,
+     2
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.119,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "git-merge",
+   "tool": "git",
+   "title": "git merge",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 29,
+    "fine": 3,
+    "silent": 0,
+    "fails": 26,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 3,
+     "silent": 0,
+     "fails": 26,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The lock file stays behind, and files of the other branch are already there.",
+   "cleanup": "find .git -name \"*.lock\" -delete && git reset --hard && git clean -fd && git merge <branch>",
+   "cleanup_worked": [
+    33,
+    33
+   ],
+   "warning": "This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.",
+   "better": "",
+   "it_said": "fatal: You have not concluded your merge (MERGE_HEAD exists).\nPlease, commit your changes before you merge.",
+   "match": "^git merge\\b",
+   "order": 34,
+   "test": {
+    "command": "git merge -q --no-edit other",
+    "check": "test -z \"$(git status --porcelain)\" && test ! -e .git/index.lock && git fsck --no-dangling 2>&1 | { ! grep -E \"error|missing|broken\"; } && git merge-base --is-ancestor other HEAD && test $(ls | wc -l) = 2400",
+    "cleanup": "find .git -name \"*.lock\" -delete && git reset -q --hard && git clean -qfd && git merge -q --no-edit other"
+   },
+   "moments": [
+    [
+     0.307,
+     2
+    ],
+    [
+     0.263,
+     2
+    ],
+    [
+     0.919,
+     2
+    ],
+    [
+     0.541,
+     2
+    ],
+    [
+     0.463,
+     2
+    ],
+    [
+     0.163,
+     2
+    ],
+    [
+     0.141,
+     2
+    ],
+    [
+     0.774,
+     2
+    ],
+    [
+     0.659,
+     2
+    ],
+    [
+     0.396,
+     2
+    ],
+    [
+     0.341,
+     2
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.63,
+     2
+    ],
+    [
+     0.537,
+     2
+    ],
+    [
+     0.252,
+     2
+    ],
+    [
+     0.219,
+     2
+    ],
+    [
+     0.485,
+     2
+    ],
+    [
+     0.415,
+     2
+    ],
+    [
+     0.307,
+     2
+    ],
+    [
+     0.263,
+     2
+    ],
+    [
+     0.781,
+     2
+    ],
+    [
+     0.541,
+     2
+    ],
+    [
+     0.463,
+     2
+    ],
+    [
+     0.163,
+     2
+    ],
+    [
+     0.141,
+     0
+    ],
+    [
+     0.659,
+     2
+    ],
+    [
+     0.396,
+     2
+    ],
+    [
+     0.341,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "git-rebase",
+   "tool": "git",
+   "title": "git rebase",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 0,
+    "silent": 0,
+    "fails": 30,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 0,
+     "silent": 0,
+     "fails": 30,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "Git is stopped in the middle of the rebase. Your commits are still in git reflog.",
+   "cleanup": "find .git -name \"*.lock\" -delete; git rebase --abort || rm -rf .git/rebase-merge; git checkout -f <branch> && git reset --hard <your last commit> && git clean -fd, then rebase again",
+   "cleanup_worked": [
+    36,
+    36
+   ],
+   "warning": "This throws away changes you have not committed. Find your last commit with git reflog first. Only when no other git command is still running in this folder.",
+   "better": "",
+   "it_said": " rebase-merge directory, and\nI wonder if you are in the middle of another rebase.  If that is the\ncase, please try\n\tgit rebase (--continue | --abort | --skip)\nIf that is not the case, please\n\trm -fr \".git/rebase-merge\"\nand run me again.  I am stopping in case you still have something\nvaluable there.",
+   "match": "^git (rebase|pull .*--rebase)\\b",
+   "order": 35,
+   "test": {
+    "command": "git rebase -q other",
+    "check": "test -z \"$(git status --porcelain)\" && test ! -e .git/index.lock && git fsck --no-dangling 2>&1 | { ! grep -E \"error|missing|broken\"; } && test ! -d .git/rebase-merge && git merge-base --is-ancestor other HEAD && test \"$(git log --oneline | wc -l)\" = 6 && test $(ls | wc -l) = 2400",
+    "cleanup": "find .git -name \"*.lock\" -delete; { git rebase --abort || rm -rf .git/rebase-merge; } 2>/dev/null; git checkout -q -f main && git reset -q --hard origin/main && git clean -qfd && git rebase -q other"
+   },
+   "moments": [
+    [
+     0.31,
+     2
+    ],
+    [
+     0.457,
+     2
+    ],
+    [
+     0.927,
+     2
+    ],
+    [
+     0.164,
+     2
+    ],
+    [
+     0.347,
+     2
+    ],
+    [
+     0.813,
+     2
+    ],
+    [
+     0.4,
+     2
+    ],
+    [
+     0.018,
+     2
+    ],
+    [
+     0.237,
+     2
+    ],
+    [
+     0.254,
+     2
+    ],
+    [
+     0.415,
+     2
+    ],
+    [
+     0.491,
+     2
+    ],
+    [
+     0.593,
+     2
+    ],
+    [
+     0.109,
+     2
+    ],
+    [
+     0.304,
+     2
+    ],
+    [
+     0.344,
+     2
+    ],
+    [
+     0.198,
+     2
+    ],
+    [
+     0.373,
+     2
+    ],
+    [
+     0.434,
+     2
+    ],
+    [
+     0.053,
+     2
+    ],
+    [
+     0.31,
+     2
+    ],
+    [
+     0.457,
+     2
+    ],
+    [
+     0.546,
+     2
+    ],
+    [
+     0.164,
+     2
+    ],
+    [
+     0.347,
+     2
+    ],
+    [
+     0.4,
+     2
+    ],
+    [
+     0.018,
+     2
+    ],
+    [
+     0.237,
+     2
+    ],
+    [
+     0.254,
+     2
+    ],
+    [
+     0.415,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "git-stash",
+   "tool": "git",
+   "title": "git stash",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 9,
+    "silent": 5,
+    "fails": 16,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 9,
+     "silent": 5,
+     "fails": 16,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The stash can already be saved while the files are not reset yet. The second try then makes another, incomplete stash on top. The older one has everything.",
+   "cleanup": "find .git -name \"*.lock\" -delete && git stash, then compare git stash list",
+   "cleanup_worked": [
+    27,
+    27
+   ],
+   "warning": "Do not drop a stash before you have looked inside. Only when no other git command is still running in this folder.",
+   "better": "",
+   "it_said": "",
+   "match": "^git stash\\b",
+   "order": 37,
+   "test": {
+    "command": "git stash -q",
+    "check": "test ! -e .git/index.lock || { echo index.lock; exit 1; }; test -z \"$(git status --porcelain)\" || { echo not clean; exit 1; }; n=$(git stash list | wc -l); echo $n stashes; test $n -gt 0 && test \"$(git stash show --name-only stash@{0} | wc -l)\" = 1200 && test \"$(git show stash@{0}:f7.txt)\" = \"new 7\" && { test $n = 1 || exit 3; }",
+    "cleanup": "find .git -name \"*.lock\" -delete && { test -z \"$(git status --porcelain)\" || git stash -q; } && while [ $(git stash list | wc -l) -gt 1 ]; do git stash drop -q; done"
+   },
+   "moments": [
+    [
+     0.304,
+     2
+    ],
+    [
+     0.322,
+     0
+    ],
+    [
+     0.911,
+     2
+    ],
+    [
+     0.863,
+     2
+    ],
+    [
+     0.537,
+     2
+    ],
+    [
+     0.53,
+     2
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.193,
+     0
+    ],
+    [
+     0.767,
+     2
+    ],
+    [
+     0.737,
+     2
+    ],
+    [
+     0.393,
+     2
+    ],
+    [
+     0.4,
+     2
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.063,
+     0
+    ],
+    [
+     0.626,
+     2
+    ],
+    [
+     0.607,
+     2
+    ],
+    [
+     0.248,
+     0
+    ],
+    [
+     0.27,
+     2
+    ],
+    [
+     0.856,
+     2
+    ],
+    [
+     0.815,
+     2
+    ],
+    [
+     0.304,
+     2
+    ],
+    [
+     0.322,
+     0
+    ],
+    [
+     0.537,
+     3
+    ],
+    [
+     0.53,
+     2
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.193,
+     0
+    ],
+    [
+     0.767,
+     3
+    ],
+    [
+     0.737,
+     3
+    ],
+    [
+     0.393,
+     3
+    ],
+    [
+     0.4,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "git-stash-pop",
+   "tool": "git",
+   "title": "git stash pop",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 29,
+    "fine": 4,
+    "silent": 0,
+    "fails": 25,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 4,
+     "silent": 0,
+     "fails": 25,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "Some files are already back, so git refuses to overwrite them. The stash is kept.",
+   "cleanup": "find .git -name \"*.lock\" -delete && git reset --hard && git stash pop",
+   "cleanup_worked": [
+    32,
+    32
+   ],
+   "warning": "Check with git stash list that the stash is still there before the reset. Only when no other git command is still running in this folder.",
+   "better": "",
+   "it_said": "The stash entry is kept in case you need it again.",
+   "match": "^git stash (pop|apply)\\b",
+   "order": 36,
+   "test": {
+    "command": "git stash pop -q",
+    "check": "test ! -e .git/index.lock && test \"$(git stash list | wc -l)\" = 0 && test \"$(git status --porcelain | wc -l)\" = 1200 && test \"$(cat f7.txt)\" = \"new 7\"",
+    "cleanup": "find .git -name \"*.lock\" -delete && if git stash list | grep -q .; then git reset -q --hard && git stash pop -q; fi"
+   },
+   "moments": [
+    [
+     0.333,
+     2
+    ],
+    [
+     0.433,
+     2
+    ],
+    [
+     0.583,
+     2
+    ],
+    [
+     0.65,
+     2
+    ],
+    [
+     0.183,
+     2
+    ],
+    [
+     0.3,
+     2
+    ],
+    [
+     0.833,
+     2
+    ],
+    [
+     0.85,
+     2
+    ],
+    [
+     0.433,
+     2
+    ],
+    [
+     0.517,
+     2
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.167,
+     2
+    ],
+    [
+     0.683,
+     2
+    ],
+    [
+     0.717,
+     2
+    ],
+    [
+     0.267,
+     2
+    ],
+    [
+     0.383,
+     2
+    ],
+    [
+     0.933,
+     2
+    ],
+    [
+     0.933,
+     2
+    ],
+    [
+     0.533,
+     2
+    ],
+    [
+     0.333,
+     2
+    ],
+    [
+     0.433,
+     2
+    ],
+    [
+     1.0,
+     0
+    ],
+    [
+     0.583,
+     2
+    ],
+    [
+     0.65,
+     2
+    ],
+    [
+     0.183,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.833,
+     2
+    ],
+    [
+     0.85,
+     2
+    ],
+    [
+     0.433,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "git-reset-hard",
+   "tool": "git",
+   "title": "git reset --hard",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 12,
+    "silent": 0,
+    "fails": 18,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 12,
+     "silent": 0,
+     "fails": 18,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "The lock file .git/index.lock stays behind.",
+   "cleanup": "find .git -name \"*.lock\" -delete && git reset --hard <commit>",
+   "cleanup_worked": [
+    24,
+    24
+   ],
+   "warning": "This throws away changes you have not committed. Only when no other git command is still running in this folder.",
+   "better": "Name the exact commit, not HEAD~2: if the first try got through, the second goes back two more.",
+   "it_said": "ex.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "match": "^git (reset|restore|revert|cherry-pick)\\b",
+   "order": 38,
+   "test": {
+    "command": "git reset -q --hard HEAD~2",
+    "check": "test -z \"$(git status --porcelain)\" && test ! -e .git/index.lock && git fsck --no-dangling 2>&1 | { ! grep -E \"error|missing|broken\"; } && test \"$(git log -1 --format=%s)\" = 3",
+    "cleanup": "find .git -name \"*.lock\" -delete && git reset -q --hard origin/main~2"
+   },
+   "moments": [
+    [
+     0.333,
+     2
+    ],
+    [
+     0.3,
+     2
+    ],
+    [
+     0.883,
+     2
+    ],
+    [
+     0.583,
+     2
+    ],
+    [
+     0.517,
+     2
+    ],
+    [
+     0.183,
+     2
+    ],
+    [
+     0.15,
+     2
+    ],
+    [
+     0.85,
+     2
+    ],
+    [
+     0.75,
+     2
+    ],
+    [
+     0.433,
+     2
+    ],
+    [
+     0.383,
+     2
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.683,
+     2
+    ],
+    [
+     0.617,
+     2
+    ],
+    [
+     0.267,
+     2
+    ],
+    [
+     0.25,
+     2
+    ],
+    [
+     0.95,
+     2
+    ],
+    [
+     0.833,
+     2
+    ],
+    [
+     0.533,
+     2
+    ],
+    [
+     0.333,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     1.0,
+     0
+    ],
+    [
+     0.883,
+     0
+    ],
+    [
+     0.583,
+     0
+    ],
+    [
+     0.517,
+     0
+    ],
+    [
+     0.183,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.85,
+     0
+    ],
+    [
+     0.75,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "git-fetch",
+   "tool": "git",
+   "title": "git fetch",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "git fetch",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^git (fetch|remote update)\\b",
+   "order": 40,
+   "test": {
+    "command": "git fetch -q file://$S/src main:got",
+    "check": "git fsck --no-dangling 2>&1 | { ! grep -E \"error|missing|broken\"; } && test \"$(git rev-parse got)\" = \"$(git -C $S/src rev-parse main)\"",
+    "cleanup": "find .git -name \"*.lock\" -delete && git fetch -q file://$S/src main:got"
+   },
+   "moments": [
+    [
+     0.315,
+     0
+    ],
+    [
+     0.835,
+     0
+    ],
+    [
+     0.946,
+     0
+    ],
+    [
+     0.877,
+     0
+    ],
+    [
+     0.554,
+     0
+    ],
+    [
+     0.854,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.827,
+     0
+    ],
+    [
+     0.796,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.408,
+     0
+    ],
+    [
+     0.842,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.815,
+     0
+    ],
+    [
+     0.646,
+     0
+    ],
+    [
+     0.858,
+     0
+    ],
+    [
+     0.258,
+     0
+    ],
+    [
+     0.831,
+     0
+    ],
+    [
+     0.873,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.315,
+     0
+    ],
+    [
+     0.835,
+     0
+    ],
+    [
+     0.877,
+     0
+    ],
+    [
+     0.554,
+     0
+    ],
+    [
+     0.854,
+     0
+    ],
+    [
+     0.165,
+     0
+    ],
+    [
+     0.827,
+     0
+    ],
+    [
+     0.796,
+     0
+    ],
+    [
+     0.869,
+     0
+    ],
+    [
+     0.408,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "git-pull",
+   "tool": "git",
+   "title": "git pull",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 27,
+    "silent": 0,
+    "fails": 3,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 27,
+     "silent": 0,
+     "fails": 3,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The lock file stays behind, and some new files are already there.",
+   "cleanup": "find .git -name \"*.lock\" -delete && git reset --hard && git clean -fd && git pull",
+   "cleanup_worked": [
+    9,
+    9
+   ],
+   "warning": "This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.",
+   "better": "",
+   "it_said": "ex.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "match": "^git pull\\b",
+   "order": 39,
+   "test": {
+    "command": "git pull -q --ff-only",
+    "check": "test -z \"$(git status --porcelain)\" && test ! -e .git/index.lock && git fsck --no-dangling 2>&1 | { ! grep -E \"error|missing|broken\"; } && test \"$(git rev-parse HEAD)\" = \"$(git -C $S/src rev-parse main)\"",
+    "cleanup": "find .git -name \"*.lock\" -delete && git reset -q --hard && git clean -qfd && git pull -q --ff-only"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.932,
+     0
+    ],
+    [
+     0.55,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.914,
+     0
+    ],
+    [
+     0.786,
+     2
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.877,
+     0
+    ],
+    [
+     0.636,
+     0
+    ],
+    [
+     1.036,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.941,
+     0
+    ],
+    [
+     0.491,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.727,
+     0
+    ],
+    [
+     0.345,
+     0
+    ],
+    [
+     0.968,
+     0
+    ],
+    [
+     0.582,
+     0
+    ],
+    [
+     1.023,
+     2
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.55,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.786,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.636,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.877,
+     2
+    ],
+    [
+     0.491,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "git-gc",
+   "tool": "git",
+   "title": "git gc",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "leftovers",
+   "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
+   "tested": {
+    "kills": 30,
+    "fine": 26,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 4
+   },
+   "by_run": {
+    "first": {
+     "fine": 26,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 4
+    }
+   },
+   "not_repeatable": false,
+   "why": "Half-written pack files can stay behind. They only take space.",
+   "cleanup": "find .git -name \"*.lock\" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* && git gc",
+   "cleanup_worked": [
+    10,
+    10
+   ],
+   "warning": "Only when no other git command is still running in this folder.",
+   "better": "",
+   "it_said": "",
+   "match": "^git (gc|repack|prune)\\b",
+   "order": 41,
+   "test": {
+    "command": "git gc -q",
+    "check": "git fsck --no-dangling 2>&1 | { ! grep -E \"error|missing|broken\"; } && test ! -e .git/gc.pid && { test -z \"$(ls -A .git/objects/pack | grep tmp)\" || { ls -A .git/objects/pack; exit 3; }; }",
+    "cleanup": "find .git -name \"*.lock\" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* .git/objects/pack/.tmp-* && git gc -q"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.919,
+     0
+    ],
+    [
+     0.892,
+     0
+    ],
+    [
+     0.541,
+     0
+    ],
+    [
+     0.53,
+     1
+    ],
+    [
+     0.162,
+     0
+    ],
+    [
+     0.168,
+     0
+    ],
+    [
+     0.776,
+     0
+    ],
+    [
+     0.754,
+     1
+    ],
+    [
+     0.397,
+     0
+    ],
+    [
+     0.392,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.03,
+     0
+    ],
+    [
+     0.63,
+     0
+    ],
+    [
+     0.616,
+     1
+    ],
+    [
+     0.251,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.865,
+     0
+    ],
+    [
+     0.841,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.919,
+     0
+    ],
+    [
+     0.892,
+     0
+    ],
+    [
+     0.541,
+     0
+    ],
+    [
+     0.53,
+     0
+    ],
+    [
+     0.162,
+     0
+    ],
+    [
+     0.168,
+     0
+    ],
+    [
+     0.776,
+     1
+    ],
+    [
+     0.754,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "git-worktree-add",
+   "tool": "git",
+   "title": "git worktree add",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 12,
+    "silent": 0,
+    "fails": 18,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 12,
+     "silent": 0,
+     "fails": 18,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "Git already knows the folder, but the files are not all there.",
+   "cleanup": "git worktree remove -f -f <folder>; rm -rf <folder>; git worktree prune && git worktree add <folder> <branch>",
+   "cleanup_worked": [
+    24,
+    24
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "fatal: '../git-worktree-add/w' already exists",
+   "match": "^git worktree add\\b",
+   "order": 42,
+   "test": {
+    "command": "git worktree add -q ../git-worktree-add/w other",
+    "check": "cd w && test -z \"$(git status --porcelain)\" && test $(ls | wc -l) = 2400",
+    "cleanup": "git worktree remove -f -f w 2>/dev/null; rm -rf w; git worktree prune && git worktree add -q ../git-worktree-add/w other"
+   },
+   "moments": [
+    [
+     0.3,
+     2
+    ],
+    [
+     0.267,
+     2
+    ],
+    [
+     0.533,
+     2
+    ],
+    [
+     0.467,
+     2
+    ],
+    [
+     0.158,
+     2
+    ],
+    [
+     0.15,
+     2
+    ],
+    [
+     0.658,
+     2
+    ],
+    [
+     0.392,
+     2
+    ],
+    [
+     0.342,
+     2
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.025,
+     0
+    ],
+    [
+     0.625,
+     2
+    ],
+    [
+     0.542,
+     2
+    ],
+    [
+     0.25,
+     2
+    ],
+    [
+     0.225,
+     2
+    ],
+    [
+     0.483,
+     2
+    ],
+    [
+     0.417,
+     2
+    ],
+    [
+     0.108,
+     2
+    ],
+    [
+     0.1,
+     2
+    ],
+    [
+     0.608,
+     2
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.267,
+     0
+    ],
+    [
+     0.908,
+     0
+    ],
+    [
+     0.533,
+     0
+    ],
+    [
+     0.467,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.658,
+     0
+    ],
+    [
+     0.392,
+     0
+    ],
+    [
+     0.342,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "git-submodule",
+   "tool": "git",
+   "title": "git submodule update --init",
+   "group": "Git",
+   "version": "2.43.0",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 6,
+    "silent": 2,
+    "fails": 22,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 6,
+     "silent": 2,
+     "fails": 22,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The submodule folder is there, but it has no commit yet. Git does not start over by itself.",
+   "cleanup": "git submodule deinit -f --all; rm -rf .git/modules/<name> && git submodule update --init",
+   "cleanup_worked": [
+    30,
+    30
+   ],
+   "warning": "This removes changes inside the submodule.",
+   "better": "",
+   "it_said": "fatal: Unable to find current revision in submodule path 'sub'",
+   "match": "^git submodule .*(update|init|add)\\b",
+   "order": 30,
+   "test": {
+    "command": "git -c protocol.file.allow=always submodule --quiet update --init",
+    "check": "test $(ls sub | wc -l) = 1200 && test -z \"$(git -C sub status --porcelain)\" && test ! -e .git/modules/sub/index.lock",
+    "cleanup": "git submodule --quiet deinit -f --all; rm -rf .git/modules/sub && git -c protocol.file.allow=always submodule --quiet update --init"
+   },
+   "moments": [
+    [
+     0.31,
+     2
+    ],
+    [
+     0.376,
+     2
+    ],
+    [
+     0.548,
+     2
+    ],
+    [
+     0.59,
+     2
+    ],
+    [
+     0.164,
+     2
+    ],
+    [
+     0.243,
+     2
+    ],
+    [
+     0.783,
+     2
+    ],
+    [
+     0.805,
+     2
+    ],
+    [
+     0.4,
+     2
+    ],
+    [
+     0.457,
+     2
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.11,
+     0
+    ],
+    [
+     0.638,
+     2
+    ],
+    [
+     0.674,
+     2
+    ],
+    [
+     0.255,
+     2
+    ],
+    [
+     0.326,
+     2
+    ],
+    [
+     0.49,
+     2
+    ],
+    [
+     0.54,
+     2
+    ],
+    [
+     0.11,
+     0
+    ],
+    [
+     0.193,
+     2
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.376,
+     0
+    ],
+    [
+     0.938,
+     3
+    ],
+    [
+     0.548,
+     2
+    ],
+    [
+     0.59,
+     2
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.243,
+     2
+    ],
+    [
+     0.783,
+     2
+    ],
+    [
+     0.805,
+     3
+    ],
+    [
+     0.4,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "psql-file",
+   "tool": "psql",
+   "title": "psql -f file.sql",
+   "group": "Databases",
+   "version": "psql",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 6,
+    "silent": 24,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 6,
+     "silent": 24,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "Each line is saved on its own. The second try starts from the first line, so rows are there twice.",
+   "cleanup": "drop and create the database, then load the file again",
+   "cleanup_worked": [
+    30,
+    30
+   ],
+   "warning": "Dropping a database deletes everything in it.",
+   "better": "psql -1 -v ON_ERROR_STOP=1 -f file.sql (all or nothing)",
+   "it_said": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "match": "^psql\\b.*(\\s-f|<)",
+   "order": 45,
+   "test": {
+    "command": "export PGHOST=$S/pg PGUSER=postgres; psql -q -v ON_ERROR_STOP=1 -f $S/rows.sql db1",
+    "check": "export PGHOST=$S/pg PGUSER=postgres; test \"$(psql -Atc \"select count(*) from t\" db1)\" = 1500",
+    "cleanup": "export PGHOST=$S/pg PGUSER=postgres; dropdb --force db1 && createdb db1 && psql -q -v ON_ERROR_STOP=1 -f $S/rows.sql db1"
+   },
+   "moments": [
+    [
+     0.319,
+     3
+    ],
+    [
+     0.319,
+     3
+    ],
+    [
+     0.557,
+     3
+    ],
+    [
+     0.557,
+     3
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.8,
+     3
+    ],
+    [
+     0.8,
+     3
+    ],
+    [
+     0.41,
+     3
+    ],
+    [
+     0.41,
+     3
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.652,
+     3
+    ],
+    [
+     0.652,
+     3
+    ],
+    [
+     0.262,
+     3
+    ],
+    [
+     0.262,
+     3
+    ],
+    [
+     0.89,
+     3
+    ],
+    [
+     0.89,
+     3
+    ],
+    [
+     0.5,
+     3
+    ],
+    [
+     0.5,
+     3
+    ],
+    [
+     0.319,
+     3
+    ],
+    [
+     0.319,
+     3
+    ],
+    [
+     0.948,
+     3
+    ],
+    [
+     0.948,
+     3
+    ],
+    [
+     0.557,
+     3
+    ],
+    [
+     0.557,
+     3
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.8,
+     3
+    ],
+    [
+     0.8,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "psql-file-transaction",
+   "tool": "psql",
+   "title": "psql -1 -f file.sql (one transaction)",
+   "group": "Databases",
+   "version": "psql",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 29,
+    "fine": 29,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 29,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "Everything happens in one transaction, so a kill leaves nothing behind.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    7,
+    7
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^psql\\b.*\\s(-1|--single-transaction)\\b",
+   "order": 43,
+   "test": {
+    "command": "export PGHOST=$S/pg PGUSER=postgres; psql -q -1 -v ON_ERROR_STOP=1 -f $S/rows.sql db2",
+    "check": "export PGHOST=$S/pg PGUSER=postgres; test \"$(psql -Atc \"select count(*) from t\" db2)\" = 1500",
+    "cleanup": "export PGHOST=$S/pg PGUSER=postgres; dropdb --force db2 && createdb db2 && psql -q -1 -v ON_ERROR_STOP=1 -f $S/rows.sql db2"
+   },
+   "moments": [
+    [
+     0.3,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.383,
+     0
+    ],
+    [
+     0.383,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.608,
+     0
+    ],
+    [
+     0.242,
+     0
+    ],
+    [
+     0.242,
+     0
+    ],
+    [
+     0.475,
+     0
+    ],
+    [
+     0.475,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.333,
+     0
+    ],
+    [
+     0.333,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.383,
+     0
+    ],
+    [
+     0.383,
+     0
+    ],
+    [
+     0.017,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "pg-dump",
+   "tool": "pg_dump",
+   "title": "pg_dump > file",
+   "group": "Databases",
+   "version": "pg_dump",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-written file looks like a normal dump. A complete one ends with \"PostgreSQL database dump complete\".",
+   "cleanup": "pg_dump again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^pg_dump(all)?\\b",
+   "order": 47,
+   "test": {
+    "command": "export PGHOST=$S/pg PGUSER=postgres; pg_dump big > out.sql",
+    "check": "grep -q 'PostgreSQL database dump complete' out.sql",
+    "cleanup": "export PGHOST=$S/pg PGUSER=postgres; pg_dump big > out.sql"
+   },
+   "moments": [
+    [
+     0.305,
+     0
+    ],
+    [
+     0.659,
+     0
+    ],
+    [
+     0.686,
+     0
+    ],
+    [
+     0.541,
+     0
+    ],
+    [
+     0.668,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.65,
+     0
+    ],
+    [
+     0.773,
+     0
+    ],
+    [
+     0.395,
+     0
+    ],
+    [
+     0.664,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.645,
+     0
+    ],
+    [
+     0.627,
+     0
+    ],
+    [
+     0.673,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.655,
+     0
+    ],
+    [
+     0.864,
+     0
+    ],
+    [
+     0.486,
+     0
+    ],
+    [
+     0.668,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.305,
+     0
+    ],
+    [
+     0.659,
+     0
+    ],
+    [
+     0.686,
+     0
+    ],
+    [
+     0.541,
+     0
+    ],
+    [
+     0.668,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.65,
+     0
+    ],
+    [
+     0.773,
+     0
+    ],
+    [
+     0.682,
+     0
+    ],
+    [
+     0.395,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "pg-restore",
+   "tool": "pg_restore",
+   "title": "pg_restore",
+   "group": "Databases",
+   "version": "pg_restore",
+   "verdict": "leftovers",
+   "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
+   "tested": {
+    "kills": 30,
+    "fine": 3,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 27
+   },
+   "by_run": {
+    "first": {
+     "fine": 3,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 27,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The tables from the first try already exist.",
+   "cleanup": "drop and create the database, then pg_restore again",
+   "cleanup_worked": [
+    33,
+    33
+   ],
+   "warning": "Dropping a database deletes everything in it.",
+   "better": "pg_restore -1 (all or nothing)",
+   "it_said": "",
+   "match": "^pg_restore\\b",
+   "order": 46,
+   "test": {
+    "command": "export PGHOST=$S/pg PGUSER=postgres; pg_restore -d db3 $S/big.dump",
+    "check": "export PGHOST=$S/pg PGUSER=postgres; test \"$(psql -Atc \"select count(*) from big\" db3)\" = 300000 && test \"$(psql -Atc \"select count(*) from small\" db3)\" = 1",
+    "cleanup": "export PGHOST=$S/pg PGUSER=postgres; dropdb --force db3 && createdb db3 && pg_restore -d db3 $S/big.dump"
+   },
+   "moments": [
+    [
+     0.307,
+     1
+    ],
+    [
+     0.304,
+     1
+    ],
+    [
+     0.922,
+     1
+    ],
+    [
+     0.911,
+     1
+    ],
+    [
+     0.541,
+     1
+    ],
+    [
+     0.537,
+     1
+    ],
+    [
+     0.163,
+     1
+    ],
+    [
+     0.163,
+     1
+    ],
+    [
+     0.778,
+     1
+    ],
+    [
+     0.767,
+     1
+    ],
+    [
+     0.396,
+     1
+    ],
+    [
+     0.393,
+     1
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.633,
+     1
+    ],
+    [
+     0.626,
+     1
+    ],
+    [
+     0.252,
+     1
+    ],
+    [
+     0.248,
+     1
+    ],
+    [
+     0.867,
+     1
+    ],
+    [
+     0.856,
+     1
+    ],
+    [
+     0.307,
+     1
+    ],
+    [
+     0.304,
+     1
+    ],
+    [
+     0.922,
+     1
+    ],
+    [
+     0.911,
+     1
+    ],
+    [
+     0.541,
+     1
+    ],
+    [
+     0.537,
+     1
+    ],
+    [
+     0.163,
+     1
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.778,
+     1
+    ],
+    [
+     0.767,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "create-index-concurrently",
+   "tool": "psql",
+   "title": "CREATE INDEX CONCURRENTLY IF NOT EXISTS",
+   "group": "Databases",
+   "version": "psql",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "Killing psql does not stop the server: it goes on building the index.",
+   "cleanup": "DROP INDEX IF EXISTS <name>, then create it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "Look whether it is still being built (pg_stat_progress_create_index) before you try again.",
+   "it_said": "",
+   "match": "(?i)create +(unique +)?index +concurrently",
+   "order": 44,
+   "test": {
+    "command": "export PGHOST=$S/pg PGUSER=postgres; psql -qc \"create index concurrently if not exists ix on big(m)\" db4",
+    "check": "export PGHOST=$S/pg PGUSER=postgres; sleep 0.6; test \"$(psql -Atc \"select indisvalid from pg_index where indexrelid='ix'::regclass\" db4)\" = t",
+    "cleanup": "export PGHOST=$S/pg PGUSER=postgres; psql -Atc \"select pg_terminate_backend(pid) from pg_stat_activity where datname='db4' and pid<>pg_backend_pid()\" db4 >/dev/null; psql -qc \"drop index if exists ix\" db4 && psql -qc \"create index concurrently if not exists ix on big(m)\" db4"
+   },
+   "moments": [
+    [
+     0.311,
+     0
+    ],
+    [
+     0.335,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.589,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.177,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.432,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.635,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.275,
+     0
+    ],
+    [
+     0.489,
+     0
+    ],
+    [
+     0.53,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.118,
+     0
+    ],
+    [
+     0.344,
+     0
+    ],
+    [
+     0.372,
+     0
+    ],
+    [
+     0.581,
+     0
+    ],
+    [
+     0.311,
+     0
+    ],
+    [
+     0.335,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.589,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.177,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.432,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.019,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "mysql-file",
+   "tool": "mysql",
+   "title": "mysql < file.sql",
+   "group": "Databases",
+   "version": "mysql  Ver 8.0.46-0ubuntu0.24.04.6 for Linux on x86_64",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 8,
+    "silent": 22,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 8,
+     "silent": 22,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "Each line is saved on its own. The second try starts from the first line, so rows are there twice.",
+   "cleanup": "drop and create the database, then load the file again",
+   "cleanup_worked": [
+    28,
+    28
+   ],
+   "warning": "Dropping a database deletes everything in it.",
+   "better": "Put START TRANSACTION; at the start of the file and COMMIT; at the end (does not cover CREATE TABLE)",
+   "it_said": "",
+   "match": "",
+   "order": 48,
+   "test": {
+    "command": "export MYSQL_UNIX_PORT=$S/my.sock; mysql -uroot d1 < $S/rows.sql",
+    "check": "export MYSQL_UNIX_PORT=$S/my.sock; test \"$(mysql -uroot -Ne \"select count(*) from t\" d1)\" = 1500",
+    "cleanup": "export MYSQL_UNIX_PORT=$S/my.sock; mysql -uroot -e \"drop database d1; create database d1\" && mysql -uroot d1 < $S/rows.sql"
+   },
+   "moments": [
+    [
+     0.286,
+     3
+    ],
+    [
+     0.286,
+     0
+    ],
+    [
+     0.857,
+     3
+    ],
+    [
+     0.514,
+     3
+    ],
+    [
+     0.5,
+     3
+    ],
+    [
+     0.157,
+     0
+    ],
+    [
+     0.157,
+     0
+    ],
+    [
+     0.729,
+     3
+    ],
+    [
+     0.714,
+     3
+    ],
+    [
+     0.371,
+     3
+    ],
+    [
+     0.371,
+     3
+    ],
+    [
+     0.014,
+     0
+    ],
+    [
+     0.014,
+     0
+    ],
+    [
+     0.586,
+     3
+    ],
+    [
+     0.586,
+     3
+    ],
+    [
+     0.243,
+     3
+    ],
+    [
+     0.229,
+     0
+    ],
+    [
+     0.814,
+     3
+    ],
+    [
+     0.457,
+     3
+    ],
+    [
+     0.457,
+     3
+    ],
+    [
+     0.286,
+     3
+    ],
+    [
+     0.286,
+     3
+    ],
+    [
+     0.857,
+     3
+    ],
+    [
+     0.857,
+     3
+    ],
+    [
+     0.514,
+     3
+    ],
+    [
+     0.5,
+     3
+    ],
+    [
+     0.157,
+     0
+    ],
+    [
+     0.157,
+     0
+    ],
+    [
+     0.729,
+     3
+    ],
+    [
+     0.714,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "mysqldump",
+   "tool": "mysqldump",
+   "title": "mysqldump > file",
+   "group": "Databases",
+   "version": "mysqldump  Ver 8.0.46-0ubuntu0.24.04.6 for Linux on x86_64",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-written file looks like a normal dump. A complete one ends with \"Dump completed\".",
+   "cleanup": "mysqldump again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^(mysqldump|mariadb-dump)\\b",
+   "order": 50,
+   "test": {
+    "command": "export MYSQL_UNIX_PORT=$S/my.sock; mysqldump -uroot --no-tablespaces big > out.sql",
+    "check": "tail -1 out.sql | grep -q \"Dump completed\"",
+    "cleanup": "export MYSQL_UNIX_PORT=$S/my.sock; mysqldump -uroot --no-tablespaces big > out.sql"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.855,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.836,
+     0
+    ],
+    [
+     0.864,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.85,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.632,
+     0
+    ],
+    [
+     0.859,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.841,
+     0
+    ],
+    [
+     0.486,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.723,
+     0
+    ],
+    [
+     0.864,
+     0
+    ],
+    [
+     0.341,
+     0
+    ],
+    [
+     0.845,
+     0
+    ],
+    [
+     0.577,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     0.845,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.855,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.836,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.85,
+     0
+    ],
+    [
+     0.018,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "mysqldump-import",
+   "tool": "mysql",
+   "title": "mysql < a file made by mysqldump",
+   "group": "Databases",
+   "version": "mysql  Ver 8.0.46-0ubuntu0.24.04.6 for Linux on x86_64",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A mysqldump file drops each table before it fills it, so it can be loaded again. A file with only INSERT lines adds the rows twice.",
+   "cleanup": "if the file was made by mysqldump: run it again. Otherwise: drop and create the database first",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "Dropping a database deletes everything in it.",
+   "better": "",
+   "it_said": "",
+   "match": "^(mysql|mariadb)\\b.*<",
+   "order": 49,
+   "test": {
+    "command": "export MYSQL_UNIX_PORT=$S/my.sock; mysql -uroot d2 < $S/mydump.sql",
+    "check": "export MYSQL_UNIX_PORT=$S/my.sock; test \"$(mysql -uroot -Ne \"select count(*) from b\" d2)\" = 200000",
+    "cleanup": "export MYSQL_UNIX_PORT=$S/my.sock; mysql -uroot d2 < $S/mydump.sql"
+   },
+   "moments": [
+    [
+     0.31,
+     0
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.928,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.636,
+     0
+    ],
+    [
+     0.636,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.871,
+     0
+    ],
+    [
+     0.871,
+     0
+    ],
+    [
+     0.49,
+     0
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.928,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.781,
+     0
+    ],
+    [
+     0.4,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sqlite-file",
+   "tool": "sqlite3",
+   "title": "sqlite3 < file.sql",
+   "group": "Databases",
+   "version": "3.45.1",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 0,
+    "silent": 30,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 0,
+     "silent": 30,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "Each line is saved on its own. The second try starts from the first line, so rows are there twice.",
+   "cleanup": "start again from an empty database (or your backup)",
+   "cleanup_worked": [
+    36,
+    36
+   ],
+   "warning": "Deleting the database file deletes everything in it.",
+   "better": "Put BEGIN; at the start of the file and COMMIT; at the end",
+   "it_said": "",
+   "match": "^sqlite3\\b.*(<|\\.read)",
+   "order": 52,
+   "test": {
+    "command": "sqlite3 a.db < $S/rows.sql",
+    "check": "test \"$(sqlite3 a.db \"select count(*) from t\")\" = 1500",
+    "cleanup": "rm -f a.db a.db-journal && sqlite3 a.db < $S/rows.sql"
+   },
+   "moments": [
+    [
+     0.309,
+     3
+    ],
+    [
+     1.123,
+     3
+    ],
+    [
+     0.927,
+     3
+    ],
+    [
+     1.129,
+     3
+    ],
+    [
+     0.546,
+     3
+    ],
+    [
+     1.125,
+     3
+    ],
+    [
+     0.164,
+     3
+    ],
+    [
+     1.121,
+     3
+    ],
+    [
+     0.781,
+     3
+    ],
+    [
+     1.128,
+     3
+    ],
+    [
+     0.4,
+     3
+    ],
+    [
+     1.124,
+     3
+    ],
+    [
+     0.018,
+     3
+    ],
+    [
+     1.121,
+     3
+    ],
+    [
+     0.636,
+     3
+    ],
+    [
+     1.126,
+     3
+    ],
+    [
+     0.254,
+     3
+    ],
+    [
+     1.122,
+     3
+    ],
+    [
+     0.872,
+     3
+    ],
+    [
+     0.49,
+     3
+    ],
+    [
+     0.309,
+     3
+    ],
+    [
+     1.123,
+     3
+    ],
+    [
+     0.927,
+     3
+    ],
+    [
+     0.546,
+     3
+    ],
+    [
+     1.125,
+     3
+    ],
+    [
+     0.164,
+     3
+    ],
+    [
+     0.781,
+     3
+    ],
+    [
+     0.4,
+     3
+    ],
+    [
+     1.124,
+     3
+    ],
+    [
+     0.018,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "sqlite-file-transaction",
+   "tool": "sqlite3",
+   "title": "sqlite3 < file.sql with BEGIN and COMMIT",
+   "group": "Databases",
+   "version": "3.45.1",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 28,
+    "fine": 28,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 28,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "Everything happens in one transaction, so a kill leaves nothing behind.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    8,
+    8
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "",
+   "order": 53,
+   "test": {
+    "command": "sqlite3 a.db < $S/rows-tx.sql",
+    "check": "test \"$(sqlite3 a.db \"select count(*) from t\")\" = 1500",
+    "cleanup": "rm -f a.db a.db-journal && sqlite3 a.db < $S/rows-tx.sql"
+   },
+   "moments": [
+    [
+     0.25,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.45,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.05,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.05,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.05,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sqlite-vacuum",
+   "tool": "sqlite3",
+   "title": "sqlite3 VACUUM",
+   "group": "Databases",
+   "version": "3.45.1",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "(?i)^sqlite3\\b.*vacuum",
+   "order": 51,
+   "test": {
+    "command": "sqlite3 a.db vacuum",
+    "check": "test \"$(sqlite3 a.db \"pragma integrity_check; select count(*) from z\")\" = \"$(printf \"ok\\n200000\")\"",
+    "cleanup": "sqlite3 a.db vacuum"
+   },
+   "moments": [
+    [
+     0.3,
+     0
+    ],
+    [
+     0.492,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.508,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.475,
+     0
+    ],
+    [
+     0.533,
+     0
+    ],
+    [
+     0.383,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.467,
+     0
+    ],
+    [
+     0.608,
+     0
+    ],
+    [
+     0.517,
+     0
+    ],
+    [
+     0.242,
+     0
+    ],
+    [
+     0.483,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.467,
+     0
+    ],
+    [
+     0.508,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.492,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.508,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.475,
+     0
+    ],
+    [
+     0.533,
+     0
+    ],
+    [
+     0.383,
+     0
+    ],
+    [
+     0.5,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "redis-pipe",
+   "tool": "redis-cli",
+   "title": "redis-cli --pipe, adding to a list",
+   "group": "Databases",
+   "version": "redis-cli 7.0.15",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 2,
+    "silent": 28,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 2,
+     "silent": 28,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "Every command that arrived is already done. Lists and counters get the same values again.",
+   "cleanup": "delete the keys it was filling, then load them again",
+   "cleanup_worked": [
+    34,
+    34
+   ],
+   "warning": "",
+   "better": "Use commands that can run twice, such as SET, instead of RPUSH or INCR",
+   "it_said": "All data transferred. Waiting for the last reply...\nLast reply received from server.\nerrors: 0, replies: 200000",
+   "match": "^redis-cli\\b.*--pipe",
+   "order": 54,
+   "test": {
+    "command": "redis-cli -s $S/r.sock --pipe < $S/push.txt",
+    "check": "test \"$(redis-cli -s $S/r.sock llen l)\" = 200000",
+    "cleanup": "redis-cli -s $S/r.sock del l && redis-cli -s $S/r.sock --pipe < $S/push.txt"
+   },
+   "moments": [
+    [
+     0.315,
+     3
+    ],
+    [
+     0.315,
+     3
+    ],
+    [
+     0.946,
+     3
+    ],
+    [
+     0.558,
+     3
+    ],
+    [
+     0.558,
+     3
+    ],
+    [
+     0.165,
+     3
+    ],
+    [
+     0.165,
+     3
+    ],
+    [
+     0.796,
+     3
+    ],
+    [
+     0.408,
+     3
+    ],
+    [
+     0.408,
+     3
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.65,
+     3
+    ],
+    [
+     0.65,
+     3
+    ],
+    [
+     0.258,
+     3
+    ],
+    [
+     0.258,
+     3
+    ],
+    [
+     0.888,
+     3
+    ],
+    [
+     0.888,
+     3
+    ],
+    [
+     0.5,
+     3
+    ],
+    [
+     0.5,
+     3
+    ],
+    [
+     0.315,
+     3
+    ],
+    [
+     0.315,
+     3
+    ],
+    [
+     0.558,
+     3
+    ],
+    [
+     0.558,
+     3
+    ],
+    [
+     0.165,
+     3
+    ],
+    [
+     0.165,
+     3
+    ],
+    [
+     0.796,
+     3
+    ],
+    [
+     0.796,
+     3
+    ],
+    [
+     0.408,
+     3
+    ],
+    [
+     0.408,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "django-migrate-sqlite",
+   "tool": "django",
+   "title": "Django migrate, on SQLite",
+   "group": "Databases",
+   "version": "Django 5.2.20",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 29,
+    "silent": 0,
+    "fails": 1,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 29,
+     "silent": 0,
+     "fails": 1,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A table can be there while Django has not written down that the migration ran. On MySQL this happens much more often.",
+   "cleanup": "if it says a table already exists: restore your backup, or remove that table by hand, then migrate",
+   "cleanup_worked": [
+    7,
+    7
+   ],
+   "warning": "Make a copy of the database first.",
+   "better": "",
+   "it_said": "self.cursor.execute(sql)\n           ~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"dj/v/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py\", line 356, in execute\n    return super().execute(query)\n           ~~~~~~~~~~~~~~~^^^^^^^\ndjango.db.utils.OperationalError: table \"django_session\" already exists",
+   "match": "^\\S*python\\S* \\S*manage\\.py migrate\\b",
+   "order": 56,
+   "test": {
+    "command": "$S/dj/v/bin/python manage.py migrate -v0",
+    "check": "$S/dj/v/bin/python manage.py migrate --check && $S/dj/v/bin/python manage.py shell -v0 -c \"from django.apps import apps; [m.objects.count() for m in apps.get_models()]\"",
+    "cleanup": "rm -f db.sqlite3* && $S/dj/v/bin/python manage.py migrate -v0"
+   },
+   "moments": [
+    [
+     0.31,
+     0
+    ],
+    [
+     0.354,
+     0
+    ],
+    [
+     0.928,
+     0
+    ],
+    [
+     0.742,
+     2
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.501,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.263,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     0.651,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.41,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.172,
+     0
+    ],
+    [
+     0.637,
+     0
+    ],
+    [
+     0.558,
+     0
+    ],
+    [
+     0.254,
+     0
+    ],
+    [
+     0.319,
+     0
+    ],
+    [
+     0.873,
+     0
+    ],
+    [
+     0.707,
+     0
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.354,
+     0
+    ],
+    [
+     0.928,
+     0
+    ],
+    [
+     0.742,
+     0
+    ],
+    [
+     0.546,
+     0
+    ],
+    [
+     0.501,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.263,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     0.651,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "django-migrate-mysql",
+   "tool": "django",
+   "title": "Django migrate, on MySQL",
+   "group": "Databases",
+   "version": "Django 5.2.20",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 20,
+    "silent": 0,
+    "fails": 10,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 20,
+     "silent": 0,
+     "fails": 10,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "MySQL can't undo CREATE TABLE. The table is there, but Django did not write down that the migration ran.",
+   "cleanup": "drop and create the database, or remove the tables of the half-done migration by hand, then migrate",
+   "cleanup_worked": [
+    16,
+    16
+   ],
+   "warning": "Dropping a database deletes everything in it. Make a backup first.",
+   "better": "",
+   "it_said": "r.raise_mysql_exception(self._data)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"dj/v/lib/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\ndjango.db.utils.OperationalError: (1050, \"Table 'a_m3x0' already exists\")",
+   "match": "",
+   "order": 55,
+   "test": {
+    "command": "export MYSQL_UNIX_PORT=$S/my.sock; export MYDB=dj; $S/dj/v/bin/python manage.py migrate -v0",
+    "check": "export MYSQL_UNIX_PORT=$S/my.sock; export MYDB=dj; $S/dj/v/bin/python manage.py migrate --check && test \"$(mysql -uroot -Ne \"select count(*) from information_schema.tables where table_schema='dj' and table_name like 'a_m%'\")\" = 32",
+    "cleanup": "export MYSQL_UNIX_PORT=$S/my.sock; export MYDB=dj; mysql -uroot -e \"drop database dj; create database dj\" && $S/dj/v/bin/python manage.py migrate -v0"
+   },
+   "moments": [
+    [
+     0.31,
+     2
+    ],
+    [
+     0.103,
+     0
+    ],
+    [
+     0.928,
+     0
+    ],
+    [
+     0.185,
+     0
+    ],
+    [
+     0.546,
+     2
+    ],
+    [
+     0.134,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.083,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     0.166,
+     0
+    ],
+    [
+     0.4,
+     2
+    ],
+    [
+     0.115,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.064,
+     0
+    ],
+    [
+     0.636,
+     2
+    ],
+    [
+     0.146,
+     0
+    ],
+    [
+     0.254,
+     2
+    ],
+    [
+     0.095,
+     0
+    ],
+    [
+     0.872,
+     0
+    ],
+    [
+     0.178,
+     0
+    ],
+    [
+     0.31,
+     2
+    ],
+    [
+     0.103,
+     0
+    ],
+    [
+     0.185,
+     2
+    ],
+    [
+     0.546,
+     2
+    ],
+    [
+     0.134,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.083,
+     0
+    ],
+    [
+     0.782,
+     2
+    ],
+    [
+     0.166,
+     0
+    ],
+    [
+     0.4,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "cp-r",
+   "tool": "cp",
+   "title": "cp -r folder new-name",
+   "group": "Files and downloads",
+   "version": "cp",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 3,
+    "silent": 27,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 3,
+     "silent": 27,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "When the new folder already exists, cp puts a second copy inside it and leaves the first one incomplete.",
+   "cleanup": "rm -rf <copy> && cp -r <folder> <copy>",
+   "cleanup_worked": [
+    33,
+    33
+   ],
+   "warning": "",
+   "better": "cp -rT <folder> <copy> (can be run again)",
+   "it_said": "",
+   "match": "^cp +(-\\w*[ra]\\w*|--recursive)\\b",
+   "order": 59,
+   "test": {
+    "command": "cp -r $S/tree tree",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rm -rf tree && cp -r $S/tree tree"
+   },
+   "moments": [
+    [
+     0.333,
+     3
+    ],
+    [
+     0.333,
+     3
+    ],
+    [
+     0.6,
+     3
+    ],
+    [
+     0.567,
+     3
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.167,
+     3
+    ],
+    [
+     0.833,
+     3
+    ],
+    [
+     0.833,
+     3
+    ],
+    [
+     0.433,
+     3
+    ],
+    [
+     0.433,
+     3
+    ],
+    [
+     0.033,
+     0
+    ],
+    [
+     0.033,
+     0
+    ],
+    [
+     0.7,
+     3
+    ],
+    [
+     0.667,
+     3
+    ],
+    [
+     0.267,
+     3
+    ],
+    [
+     0.267,
+     3
+    ],
+    [
+     0.933,
+     3
+    ],
+    [
+     0.933,
+     3
+    ],
+    [
+     0.533,
+     3
+    ],
+    [
+     0.533,
+     3
+    ],
+    [
+     0.333,
+     3
+    ],
+    [
+     0.333,
+     3
+    ],
+    [
+     0.6,
+     3
+    ],
+    [
+     0.567,
+     3
+    ],
+    [
+     0.167,
+     3
+    ],
+    [
+     0.167,
+     3
+    ],
+    [
+     0.833,
+     3
+    ],
+    [
+     0.833,
+     3
+    ],
+    [
+     0.433,
+     3
+    ],
+    [
+     0.433,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "cp-rt",
+   "tool": "cp",
+   "title": "cp -rT folder new-name",
+   "group": "Files and downloads",
+   "version": "cp",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "-T copies onto the folder itself, never inside it.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^cp +-\\w*T\\b",
+   "order": 57,
+   "test": {
+    "command": "cp -rT $S/tree tree",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rm -rf tree && cp -rT $S/tree tree"
+   },
+   "moments": [
+    [
+     0.333,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.617,
+     0
+    ],
+    [
+     0.367,
+     0
+    ],
+    [
+     0.183,
+     0
+    ],
+    [
+     0.117,
+     0
+    ],
+    [
+     0.517,
+     0
+    ],
+    [
+     0.433,
+     0
+    ],
+    [
+     0.267,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.417,
+     0
+    ],
+    [
+     0.267,
+     0
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.583,
+     0
+    ],
+    [
+     0.533,
+     0
+    ],
+    [
+     0.333,
+     0
+    ],
+    [
+     0.117,
+     0
+    ],
+    [
+     0.083,
+     0
+    ],
+    [
+     0.483,
+     0
+    ],
+    [
+     0.333,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.583,
+     0
+    ],
+    [
+     0.367,
+     0
+    ],
+    [
+     0.183,
+     0
+    ],
+    [
+     0.117,
+     0
+    ],
+    [
+     0.517,
+     0
+    ],
+    [
+     0.433,
+     0
+    ],
+    [
+     0.267,
+     0
+    ],
+    [
+     0.017,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "cp-n",
+   "tool": "cp",
+   "title": "cp -rn folder . (keep files that exist)",
+   "group": "Files and downloads",
+   "version": "cp",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 17,
+    "silent": 13,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 17,
+     "silent": 13,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A half-copied file exists, so -n skips it.",
+   "cleanup": "rm -rf <copy> && cp -r <folder> <copy>",
+   "cleanup_worked": [
+    19,
+    19
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "match": "^cp +-\\w*n\\b",
+   "order": 58,
+   "test": {
+    "command": "cp -rn $S/tree .",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rm -rf tree && cp -rn $S/tree ."
+   },
+   "moments": [
+    [
+     0.333,
+     0
+    ],
+    [
+     0.333,
+     3
+    ],
+    [
+     0.6,
+     0
+    ],
+    [
+     0.6,
+     3
+    ],
+    [
+     0.167,
+     0
+    ],
+    [
+     0.2,
+     3
+    ],
+    [
+     0.867,
+     0
+    ],
+    [
+     0.867,
+     3
+    ],
+    [
+     0.433,
+     0
+    ],
+    [
+     0.433,
+     0
+    ],
+    [
+     0.033,
+     0
+    ],
+    [
+     0.033,
+     0
+    ],
+    [
+     0.7,
+     3
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.267,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.533,
+     3
+    ],
+    [
+     0.533,
+     0
+    ],
+    [
+     0.133,
+     3
+    ],
+    [
+     0.133,
+     0
+    ],
+    [
+     0.333,
+     3
+    ],
+    [
+     0.333,
+     0
+    ],
+    [
+     1.0,
+     3
+    ],
+    [
+     0.6,
+     0
+    ],
+    [
+     0.6,
+     3
+    ],
+    [
+     0.167,
+     3
+    ],
+    [
+     0.2,
+     3
+    ],
+    [
+     0.867,
+     0
+    ],
+    [
+     0.867,
+     3
+    ],
+    [
+     0.433,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "cp-file",
+   "tool": "cp",
+   "title": "cp big-file new-name",
+   "group": "Files and downloads",
+   "version": "cp",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^cp\\b",
+   "order": 60,
+   "test": {
+    "command": "cp $S/big.txt big.txt",
+    "check": "test \"$(md5sum < big.txt)\" = \"$(cat $S/big.md5)\"",
+    "cleanup": "cp $S/big.txt big.txt"
+   },
+   "moments": [
+    [
+     0.25,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.45,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.65,
+     0
+    ],
+    [
+     0.6,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.55,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.65,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.45,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.65,
+     0
+    ],
+    [
+     0.6,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "mv-other-disk",
+   "tool": "mv",
+   "title": "mv folder to another disk",
+   "group": "Files and downloads",
+   "version": "mv",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 29,
+    "fine": 2,
+    "silent": 26,
+    "fails": 0,
+    "leftovers": 1
+   },
+   "by_run": {
+    "first": {
+     "fine": 2,
+     "silent": 26,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 1
+    }
+   },
+   "not_repeatable": false,
+   "why": "Between disks, mv copies first and deletes after. On the second try the new folder already exists, so the old one is moved inside it.",
+   "cleanup": "cp -aT <old> <new> && rm -rf <old>, and look for a second folder inside the new one",
+   "cleanup_worked": [
+    34,
+    34
+   ],
+   "warning": "On the same disk mv is one step and can't stop halfway.",
+   "better": "rsync -a --remove-source-files",
+   "it_said": "",
+   "match": "^mv\\b",
+   "order": 61,
+   "test": {
+    "command": "mv src/tree ./tree || exit 1",
+    "check": "test ! -e src/tree && bash $K/same.sh tree $S/tree",
+    "cleanup": "{ test ! -d tree/tree || { cp -aT tree/tree tree && rm -rf tree/tree; }; } && { test ! -d src/tree || { cp -aT src/tree tree && rm -rf src/tree; }; }"
+   },
+   "moments": [
+    [
+     0.333,
+     3
+    ],
+    [
+     0.217,
+     3
+    ],
+    [
+     0.583,
+     3
+    ],
+    [
+     0.367,
+     3
+    ],
+    [
+     0.183,
+     3
+    ],
+    [
+     0.117,
+     3
+    ],
+    [
+     0.533,
+     3
+    ],
+    [
+     0.433,
+     3
+    ],
+    [
+     0.267,
+     3
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.433,
+     3
+    ],
+    [
+     0.267,
+     3
+    ],
+    [
+     0.167,
+     3
+    ],
+    [
+     0.583,
+     3
+    ],
+    [
+     0.533,
+     3
+    ],
+    [
+     0.333,
+     3
+    ],
+    [
+     0.117,
+     3
+    ],
+    [
+     0.083,
+     3
+    ],
+    [
+     0.333,
+     3
+    ],
+    [
+     0.217,
+     3
+    ],
+    [
+     0.617,
+     1
+    ],
+    [
+     0.583,
+     3
+    ],
+    [
+     0.367,
+     3
+    ],
+    [
+     0.183,
+     3
+    ],
+    [
+     0.117,
+     3
+    ],
+    [
+     0.533,
+     3
+    ],
+    [
+     0.433,
+     3
+    ],
+    [
+     0.267,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "rsync",
+   "tool": "rsync",
+   "title": "rsync -a",
+   "group": "Files and downloads",
+   "version": "rsync  version 3.2.8  protocol version 31",
+   "verdict": "leftovers",
+   "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
+   "tested": {
+    "kills": 30,
+    "fine": 21,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 9
+   },
+   "by_run": {
+    "first": {
+     "fine": 21,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 9
+    }
+   },
+   "not_repeatable": false,
+   "why": "rsync writes to a hidden temporary file first, so files are never half. That temporary file can stay behind.",
+   "cleanup": "rsync -a --delete <from>/ <to>/",
+   "cleanup_worked": [
+    15,
+    15
+   ],
+   "warning": "--delete also removes other files in the target folder that are not in the source.",
+   "better": "",
+   "it_said": "",
+   "match": "^rsync\\b",
+   "order": 63,
+   "test": {
+    "command": "rsync -a $S/tree/ tree/",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rsync -a --delete $S/tree/ tree/"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.225,
+     1
+    ],
+    [
+     0.917,
+     0
+    ],
+    [
+     0.55,
+     1
+    ],
+    [
+     0.533,
+     1
+    ],
+    [
+     0.35,
+     1
+    ],
+    [
+     0.158,
+     1
+    ],
+    [
+     0.142,
+     0
+    ],
+    [
+     0.767,
+     0
+    ],
+    [
+     0.475,
+     0
+    ],
+    [
+     0.392,
+     0
+    ],
+    [
+     0.267,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.067,
+     0
+    ],
+    [
+     0.625,
+     1
+    ],
+    [
+     0.392,
+     1
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.192,
+     1
+    ],
+    [
+     0.525,
+     1
+    ],
+    [
+     0.483,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.225,
+     0
+    ],
+    [
+     0.55,
+     0
+    ],
+    [
+     0.533,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.142,
+     0
+    ],
+    [
+     0.767,
+     0
+    ],
+    [
+     0.475,
+     0
+    ],
+    [
+     0.392,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "rsync-append",
+   "tool": "rsync",
+   "title": "rsync --size-only --inplace",
+   "group": "Files and downloads",
+   "version": "rsync  version 3.2.8  protocol version 31",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "rsync -a --delete <from>/ <to>/",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "",
+   "order": 62,
+   "test": {
+    "command": "rsync -a --inplace --size-only $S/tree/ tree/",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rsync -a --inplace --checksum --delete $S/tree/ tree/"
+   },
+   "moments": [
+    [
+     0.327,
+     0
+    ],
+    [
+     0.282,
+     0
+    ],
+    [
+     0.973,
+     0
+    ],
+    [
+     0.655,
+     0
+    ],
+    [
+     0.573,
+     0
+    ],
+    [
+     0.427,
+     0
+    ],
+    [
+     0.173,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.818,
+     0
+    ],
+    [
+     0.564,
+     0
+    ],
+    [
+     0.418,
+     0
+    ],
+    [
+     0.336,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.109,
+     0
+    ],
+    [
+     0.664,
+     0
+    ],
+    [
+     0.473,
+     0
+    ],
+    [
+     0.264,
+     0
+    ],
+    [
+     0.245,
+     0
+    ],
+    [
+     0.909,
+     0
+    ],
+    [
+     0.618,
+     0
+    ],
+    [
+     0.327,
+     0
+    ],
+    [
+     0.282,
+     0
+    ],
+    [
+     0.655,
+     0
+    ],
+    [
+     0.573,
+     0
+    ],
+    [
+     0.427,
+     0
+    ],
+    [
+     0.173,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.818,
+     0
+    ],
+    [
+     0.564,
+     0
+    ],
+    [
+     0.418,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "tar-extract",
+   "tool": "tar",
+   "title": "tar -xzf",
+   "group": "Files and downloads",
+   "version": "tar",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "tar writes every file again.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^tar +(-?\\w*x\\w*|--extract)\\b",
+   "order": 68,
+   "test": {
+    "command": "tar -xzf $S/tree.tgz",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rm -rf tree && tar -xzf $S/tree.tgz"
+   },
+   "moments": [
+    [
+     0.3,
+     0
+    ],
+    [
+     0.242,
+     0
+    ],
+    [
+     0.658,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.142,
+     0
+    ],
+    [
+     0.558,
+     0
+    ],
+    [
+     0.383,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.042,
+     0
+    ],
+    [
+     0.617,
+     0
+    ],
+    [
+     0.458,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.625,
+     0
+    ],
+    [
+     0.475,
+     0
+    ],
+    [
+     0.358,
+     0
+    ],
+    [
+     0.108,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.242,
+     0
+    ],
+    [
+     0.525,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.142,
+     0
+    ],
+    [
+     0.558,
+     0
+    ],
+    [
+     0.383,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.017,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "tar-extract-k",
+   "tool": "tar",
+   "title": "tar -xzf --skip-old-files",
+   "group": "Files and downloads",
+   "version": "tar",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 9,
+    "silent": 21,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 9,
+     "silent": 21,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A half-written file exists, so tar skips it.",
+   "cleanup": "rm -rf <folder> && tar -xzf <file>",
+   "cleanup_worked": [
+    27,
+    27
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^tar\\b.*(--skip-old-files|--keep-old-files|\\s-\\w*k)",
+   "order": 65,
+   "test": {
+    "command": "tar -xzf $S/tree.tgz --skip-old-files",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rm -rf tree && tar -xzf $S/tree.tgz"
+   },
+   "moments": [
+    [
+     0.3,
+     3
+    ],
+    [
+     0.275,
+     0
+    ],
+    [
+     0.775,
+     3
+    ],
+    [
+     0.525,
+     3
+    ],
+    [
+     0.467,
+     3
+    ],
+    [
+     0.158,
+     3
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.658,
+     3
+    ],
+    [
+     0.383,
+     3
+    ],
+    [
+     0.342,
+     3
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.033,
+     0
+    ],
+    [
+     0.608,
+     3
+    ],
+    [
+     0.542,
+     3
+    ],
+    [
+     0.242,
+     3
+    ],
+    [
+     0.225,
+     0
+    ],
+    [
+     0.733,
+     3
+    ],
+    [
+     0.475,
+     3
+    ],
+    [
+     0.417,
+     0
+    ],
+    [
+     0.3,
+     3
+    ],
+    [
+     0.275,
+     3
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.525,
+     3
+    ],
+    [
+     0.467,
+     3
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.15,
+     3
+    ],
+    [
+     0.75,
+     3
+    ],
+    [
+     0.658,
+     3
+    ],
+    [
+     0.383,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "tar-create",
+   "tool": "tar",
+   "title": "tar -czf",
+   "group": "Files and downloads",
+   "version": "tar",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^tar +(-?\\w*c\\w*|--create)\\b",
+   "order": 64,
+   "test": {
+    "command": "tar -czf out.tgz -C $S tree",
+    "check": "gzip -t out.tgz && tar -xzf out.tgz && bash $K/same.sh tree $S/tree",
+    "cleanup": "tar -czf out.tgz -C $S tree"
+   },
+   "moments": [
+    [
+     0.309,
+     0
+    ],
+    [
+     0.927,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     1.127,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.635,
+     0
+    ],
+    [
+     0.255,
+     0
+    ],
+    [
+     0.871,
+     0
+    ],
+    [
+     0.49,
+     0
+    ],
+    [
+     0.108,
+     0
+    ],
+    [
+     0.726,
+     0
+    ],
+    [
+     0.344,
+     0
+    ],
+    [
+     0.961,
+     0
+    ],
+    [
+     0.581,
+     0
+    ],
+    [
+     0.199,
+     0
+    ],
+    [
+     1.119,
+     0
+    ],
+    [
+     0.816,
+     0
+    ],
+    [
+     0.309,
+     0
+    ],
+    [
+     1.121,
+     0
+    ],
+    [
+     0.927,
+     0
+    ],
+    [
+     1.13,
+     0
+    ],
+    [
+     0.545,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.782,
+     0
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.635,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "zip-create",
+   "tool": "zip",
+   "title": "zip -r",
+   "group": "Files and downloads",
+   "version": "This is Zip 3.0",
+   "verdict": "leftovers",
+   "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
+   "tested": {
+    "kills": 30,
+    "fine": 11,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 19
+   },
+   "by_run": {
+    "first": {
+     "fine": 11,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 19
+    }
+   },
+   "not_repeatable": false,
+   "why": "A temporary file with a name like ziAb12Cd stays behind.",
+   "cleanup": "rm -f zi?????? and zip again",
+   "cleanup_worked": [
+    25,
+    25
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^zip\\b",
+   "order": 69,
+   "test": {
+    "command": "cd $S && zip -qr $OLDPWD/out.zip tree",
+    "check": "unzip -tq out.zip && unzip -q out.zip && bash $K/same.sh tree $S/tree && rm -rf tree && { test \"$(ls -A)\" = out.zip || { ls -A; exit 3; }; }",
+    "cleanup": "rm -f out.zip zi?????? && (cd $S && zip -qr $OLDPWD/out.zip tree)"
+   },
+   "moments": [
+    [
+     0.308,
+     1
+    ],
+    [
+     0.919,
+     1
+    ],
+    [
+     0.541,
+     1
+    ],
+    [
+     0.162,
+     1
+    ],
+    [
+     0.773,
+     1
+    ],
+    [
+     0.397,
+     1
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.63,
+     1
+    ],
+    [
+     0.251,
+     1
+    ],
+    [
+     0.862,
+     1
+    ],
+    [
+     0.486,
+     1
+    ],
+    [
+     0.108,
+     1
+    ],
+    [
+     0.719,
+     1
+    ],
+    [
+     0.341,
+     1
+    ],
+    [
+     0.951,
+     1
+    ],
+    [
+     0.576,
+     1
+    ],
+    [
+     0.197,
+     1
+    ],
+    [
+     0.808,
+     1
+    ],
+    [
+     0.43,
+     1
+    ],
+    [
+     1.084,
+     1
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.919,
+     0
+    ],
+    [
+     0.541,
+     0
+    ],
+    [
+     0.162,
+     0
+    ],
+    [
+     0.773,
+     0
+    ],
+    [
+     0.397,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.63,
+     0
+    ],
+    [
+     0.251,
+     0
+    ],
+    [
+     0.862,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "unzip",
+   "tool": "unzip",
+   "title": "unzip",
+   "group": "Files and downloads",
+   "version": "UnZip 6.00 of 20 April 2009",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 2,
+    "silent": 0,
+    "fails": 22,
+    "leftovers": 6
+   },
+   "by_run": {
+    "first": {
+     "fine": 2,
+     "silent": 0,
+     "fails": 22,
+     "refuses": 6,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "It asks whether to replace each file. Without a person to answer, it skips them, also the half-written one.",
+   "cleanup": "unzip -o <file>",
+   "cleanup_worked": [
+    34,
+    34
+   ],
+   "warning": "",
+   "better": "unzip -o <file>",
+   "it_said": "replace tree/d6/29.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename:  NULL\n(EOF or read error, treating as \"[N]one\" ...)",
+   "match": "^unzip\\b",
+   "order": 72,
+   "test": {
+    "command": "unzip -q $S/tree.zip",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "unzip -qo $S/tree.zip"
+   },
+   "moments": [
+    [
+     0.3,
+     2
+    ],
+    [
+     0.25,
+     2
+    ],
+    [
+     0.75,
+     2
+    ],
+    [
+     0.525,
+     2
+    ],
+    [
+     0.442,
+     2
+    ],
+    [
+     0.158,
+     2
+    ],
+    [
+     0.133,
+     1
+    ],
+    [
+     0.633,
+     2
+    ],
+    [
+     0.383,
+     1
+    ],
+    [
+     0.325,
+     2
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.608,
+     2
+    ],
+    [
+     0.517,
+     2
+    ],
+    [
+     0.242,
+     2
+    ],
+    [
+     0.208,
+     1
+    ],
+    [
+     0.7,
+     2
+    ],
+    [
+     0.467,
+     2
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.1,
+     2
+    ],
+    [
+     0.3,
+     2
+    ],
+    [
+     0.25,
+     1
+    ],
+    [
+     0.892,
+     2
+    ],
+    [
+     0.75,
+     2
+    ],
+    [
+     0.525,
+     2
+    ],
+    [
+     0.442,
+     2
+    ],
+    [
+     0.158,
+     1
+    ],
+    [
+     0.133,
+     2
+    ],
+    [
+     0.75,
+     2
+    ],
+    [
+     0.633,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "unzip-o",
+   "tool": "unzip",
+   "title": "unzip -o",
+   "group": "Files and downloads",
+   "version": "UnZip 6.00 of 20 April 2009",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "-o writes every file again.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^unzip +-\\w*o",
+   "order": 70,
+   "test": {
+    "command": "unzip -qo $S/tree.zip",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "unzip -qo $S/tree.zip"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.258,
+     0
+    ],
+    [
+     0.917,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.458,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.142,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.65,
+     0
+    ],
+    [
+     0.392,
+     0
+    ],
+    [
+     0.333,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.625,
+     0
+    ],
+    [
+     0.533,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.217,
+     0
+    ],
+    [
+     0.858,
+     0
+    ],
+    [
+     0.725,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.258,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.458,
+     0
+    ],
+    [
+     0.158,
+     0
+    ],
+    [
+     0.142,
+     0
+    ],
+    [
+     0.775,
+     0
+    ],
+    [
+     0.65,
+     0
+    ],
+    [
+     0.392,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "unzip-n",
+   "tool": "unzip",
+   "title": "unzip -n (keep files that exist)",
+   "group": "Files and downloads",
+   "version": "UnZip 6.00 of 20 April 2009",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 9,
+    "silent": 21,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 9,
+     "silent": 21,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "A half-written file exists, so -n skips it.",
+   "cleanup": "unzip -o <file>",
+   "cleanup_worked": [
+    27,
+    27
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^unzip +-\\w*n",
+   "order": 71,
+   "test": {
+    "command": "unzip -qn $S/tree.zip",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "unzip -qo $S/tree.zip"
+   },
+   "moments": [
+    [
+     0.327,
+     3
+    ],
+    [
+     0.327,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.573,
+     3
+    ],
+    [
+     0.555,
+     0
+    ],
+    [
+     0.173,
+     3
+    ],
+    [
+     0.182,
+     3
+    ],
+    [
+     0.818,
+     3
+    ],
+    [
+     0.791,
+     3
+    ],
+    [
+     0.418,
+     3
+    ],
+    [
+     0.409,
+     3
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.036,
+     0
+    ],
+    [
+     0.664,
+     3
+    ],
+    [
+     0.645,
+     0
+    ],
+    [
+     0.264,
+     3
+    ],
+    [
+     0.264,
+     0
+    ],
+    [
+     0.509,
+     3
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.109,
+     3
+    ],
+    [
+     0.327,
+     3
+    ],
+    [
+     0.327,
+     3
+    ],
+    [
+     0.573,
+     0
+    ],
+    [
+     0.555,
+     0
+    ],
+    [
+     0.173,
+     3
+    ],
+    [
+     0.182,
+     3
+    ],
+    [
+     0.818,
+     3
+    ],
+    [
+     0.791,
+     3
+    ],
+    [
+     0.418,
+     0
+    ],
+    [
+     0.409,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "gzip",
+   "tool": "gzip",
+   "title": "gzip file",
+   "group": "Files and downloads",
+   "version": "gzip 1.12",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 10,
+    "silent": 0,
+    "fails": 20,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 10,
+     "silent": 0,
+     "fails": 20,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-written .gz is in the way. The original is still there.",
+   "cleanup": "gzip -f <file>",
+   "cleanup_worked": [
+    26,
+    26
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "gzip: big.txt.gz already exists;\tnot overwritten",
+   "match": "^gzip\\b",
+   "order": 74,
+   "test": {
+    "command": "gzip big.txt",
+    "check": "test ! -e big.txt && gzip -dc big.txt.gz | cmp - $S/big.txt",
+    "cleanup": "{ test ! -e big.txt || gzip -f big.txt; }"
+   },
+   "moments": [
+    [
+     0.31,
+     2
+    ],
+    [
+     0.966,
+     2
+    ],
+    [
+     0.547,
+     2
+    ],
+    [
+     0.968,
+     2
+    ],
+    [
+     0.164,
+     2
+    ],
+    [
+     0.965,
+     2
+    ],
+    [
+     0.783,
+     2
+    ],
+    [
+     0.97,
+     2
+    ],
+    [
+     0.401,
+     2
+    ],
+    [
+     0.018,
+     2
+    ],
+    [
+     0.963,
+     2
+    ],
+    [
+     0.637,
+     2
+    ],
+    [
+     0.254,
+     2
+    ],
+    [
+     0.966,
+     2
+    ],
+    [
+     0.873,
+     2
+    ],
+    [
+     0.97,
+     2
+    ],
+    [
+     0.491,
+     2
+    ],
+    [
+     0.108,
+     2
+    ],
+    [
+     0.964,
+     2
+    ],
+    [
+     0.727,
+     2
+    ],
+    [
+     0.31,
+     0
+    ],
+    [
+     0.966,
+     0
+    ],
+    [
+     0.971,
+     0
+    ],
+    [
+     0.547,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.965,
+     0
+    ],
+    [
+     0.783,
+     0
+    ],
+    [
+     0.401,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.637,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "gunzip",
+   "tool": "gunzip",
+   "title": "gunzip file.gz",
+   "group": "Files and downloads",
+   "version": "gunzip",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 10,
+    "silent": 0,
+    "fails": 20,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 10,
+     "silent": 0,
+     "fails": 20,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-written file is in the way. The .gz file is still there.",
+   "cleanup": "gunzip -f <file>.gz",
+   "cleanup_worked": [
+    26,
+    26
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "gzip: big.txt already exists;\tnot overwritten",
+   "match": "^(gunzip|gzip +-\\w*d)\\b",
+   "order": 73,
+   "test": {
+    "command": "gunzip big.txt.gz",
+    "check": "test ! -e big.txt.gz && test \"$(md5sum < big.txt)\" = \"$(cat $S/big.md5)\"",
+    "cleanup": "{ test ! -e big.txt.gz || gunzip -f big.txt.gz; }"
+   },
+   "moments": [
+    [
+     0.305,
+     2
+    ],
+    [
+     0.732,
+     2
+    ],
+    [
+     0.759,
+     2
+    ],
+    [
+     0.536,
+     2
+    ],
+    [
+     0.741,
+     2
+    ],
+    [
+     0.159,
+     2
+    ],
+    [
+     0.727,
+     2
+    ],
+    [
+     0.768,
+     2
+    ],
+    [
+     0.755,
+     2
+    ],
+    [
+     0.391,
+     2
+    ],
+    [
+     0.736,
+     2
+    ],
+    [
+     0.018,
+     2
+    ],
+    [
+     0.718,
+     2
+    ],
+    [
+     0.623,
+     2
+    ],
+    [
+     0.745,
+     2
+    ],
+    [
+     0.25,
+     2
+    ],
+    [
+     0.732,
+     2
+    ],
+    [
+     0.759,
+     2
+    ],
+    [
+     0.482,
+     2
+    ],
+    [
+     0.741,
+     2
+    ],
+    [
+     0.305,
+     0
+    ],
+    [
+     0.732,
+     0
+    ],
+    [
+     0.759,
+     0
+    ],
+    [
+     0.536,
+     0
+    ],
+    [
+     0.741,
+     0
+    ],
+    [
+     0.159,
+     0
+    ],
+    [
+     0.727,
+     0
+    ],
+    [
+     0.768,
+     0
+    ],
+    [
+     0.755,
+     0
+    ],
+    [
+     0.391,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "zstd",
+   "tool": "zstd",
+   "title": "zstd -d file.zst",
+   "group": "Files and downloads",
+   "version": "*** Zstandard CLI",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 2,
+    "silent": 0,
+    "fails": 28,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 2,
+     "silent": 0,
+     "fails": 28,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-written file is in the way.",
+   "cleanup": "zstd -d -f <file>",
+   "cleanup_worked": [
+    34,
+    34
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "zstd: big.txt already exists; not overwritten",
+   "match": "^(zstd|unzstd)\\b",
+   "order": 75,
+   "test": {
+    "command": "zstd -q -d big.txt.zst",
+    "check": "test \"$(md5sum < big.txt)\" = \"$(cat $S/big.md5)\"",
+    "cleanup": "zstd -q -d -f big.txt.zst"
+   },
+   "moments": [
+    [
+     0.327,
+     2
+    ],
+    [
+     0.809,
+     2
+    ],
+    [
+     0.573,
+     2
+    ],
+    [
+     0.173,
+     2
+    ],
+    [
+     0.855,
+     2
+    ],
+    [
+     0.418,
+     2
+    ],
+    [
+     0.818,
+     2
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.782,
+     2
+    ],
+    [
+     0.836,
+     2
+    ],
+    [
+     0.264,
+     2
+    ],
+    [
+     0.809,
+     2
+    ],
+    [
+     0.509,
+     2
+    ],
+    [
+     0.109,
+     2
+    ],
+    [
+     0.791,
+     2
+    ],
+    [
+     0.755,
+     2
+    ],
+    [
+     0.845,
+     2
+    ],
+    [
+     0.355,
+     2
+    ],
+    [
+     0.609,
+     2
+    ],
+    [
+     0.209,
+     2
+    ],
+    [
+     0.327,
+     2
+    ],
+    [
+     0.573,
+     2
+    ],
+    [
+     0.827,
+     2
+    ],
+    [
+     0.173,
+     2
+    ],
+    [
+     0.8,
+     2
+    ],
+    [
+     0.418,
+     2
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.664,
+     2
+    ],
+    [
+     0.836,
+     2
+    ],
+    [
+     0.264,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "xz",
+   "tool": "xz",
+   "title": "xz -d file.xz",
+   "group": "Files and downloads",
+   "version": "xz",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 11,
+    "silent": 0,
+    "fails": 19,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 11,
+     "silent": 0,
+     "fails": 19,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-written file is in the way. The .xz file is still there.",
+   "cleanup": "xz -d -f <file>",
+   "cleanup_worked": [
+    25,
+    25
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "xz: big.txt: File exists",
+   "match": "^(xz|unxz)\\b",
+   "order": 76,
+   "test": {
+    "command": "xz -d big.txt.xz",
+    "check": "test ! -e big.txt.xz && test \"$(md5sum < big.txt)\" = \"$(cat $S/big.md5)\"",
+    "cleanup": "{ test ! -e big.txt.xz || xz -d -f big.txt.xz; }"
+   },
+   "moments": [
+    [
+     0.3,
+     2
+    ],
+    [
+     1.053,
+     2
+    ],
+    [
+     0.9,
+     2
+    ],
+    [
+     0.529,
+     2
+    ],
+    [
+     1.071,
+     2
+    ],
+    [
+     0.159,
+     2
+    ],
+    [
+     0.759,
+     2
+    ],
+    [
+     1.082,
+     2
+    ],
+    [
+     0.388,
+     2
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.618,
+     2
+    ],
+    [
+     0.247,
+     2
+    ],
+    [
+     0.847,
+     2
+    ],
+    [
+     0.476,
+     2
+    ],
+    [
+     0.106,
+     2
+    ],
+    [
+     0.706,
+     2
+    ],
+    [
+     0.335,
+     2
+    ],
+    [
+     0.565,
+     2
+    ],
+    [
+     0.194,
+     2
+    ],
+    [
+     0.794,
+     2
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.529,
+     0
+    ],
+    [
+     0.159,
+     0
+    ],
+    [
+     0.759,
+     0
+    ],
+    [
+     0.388,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.618,
+     0
+    ],
+    [
+     0.247,
+     0
+    ],
+    [
+     0.847,
+     0
+    ],
+    [
+     0.476,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "bunzip2",
+   "tool": "bunzip2",
+   "title": "bunzip2 file.bz2",
+   "group": "Files and downloads",
+   "version": "bzip2",
+   "verdict": "stuck",
+   "verdict_text": "the second try can fail until you clean up",
+   "tested": {
+    "kills": 30,
+    "fine": 10,
+    "silent": 0,
+    "fails": 20,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 10,
+     "silent": 0,
+     "fails": 20,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-written file is in the way. The .bz2 file is still there.",
+   "cleanup": "bunzip2 -f <file>",
+   "cleanup_worked": [
+    26,
+    26
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "bunzip2: Output file big.txt already exists.",
+   "match": "^(bzip2|bunzip2)\\b",
+   "order": 77,
+   "test": {
+    "command": "bunzip2 big.txt.bz2",
+    "check": "test ! -e big.txt.bz2 && test \"$(md5sum < big.txt)\" = \"$(cat $S/big.md5)\"",
+    "cleanup": "{ test ! -e big.txt.bz2 || bunzip2 -f big.txt.bz2; }"
+   },
+   "moments": [
+    [
+     0.308,
+     2
+    ],
+    [
+     0.94,
+     2
+    ],
+    [
+     0.952,
+     2
+    ],
+    [
+     0.542,
+     2
+    ],
+    [
+     0.163,
+     2
+    ],
+    [
+     0.777,
+     2
+    ],
+    [
+     0.95,
+     2
+    ],
+    [
+     0.398,
+     2
+    ],
+    [
+     0.017,
+     2
+    ],
+    [
+     0.935,
+     2
+    ],
+    [
+     0.631,
+     2
+    ],
+    [
+     0.946,
+     2
+    ],
+    [
+     0.252,
+     2
+    ],
+    [
+     0.938,
+     2
+    ],
+    [
+     0.487,
+     2
+    ],
+    [
+     0.108,
+     2
+    ],
+    [
+     0.937,
+     2
+    ],
+    [
+     0.721,
+     2
+    ],
+    [
+     0.342,
+     2
+    ],
+    [
+     0.956,
+     2
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.94,
+     0
+    ],
+    [
+     0.952,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.95,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.942,
+     0
+    ],
+    [
+     0.017,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sed-i",
+   "tool": "sed",
+   "title": "sed -i",
+   "group": "Files and downloads",
+   "version": "sed",
+   "verdict": "leftovers",
+   "verdict_text": "the second try repairs it, but extra files can stay behind or it ends with an error",
+   "tested": {
+    "kills": 25,
+    "fine": 0,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 25
+   },
+   "by_run": {
+    "first": {
+     "fine": 0,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 25
+    }
+   },
+   "not_repeatable": true,
+   "why": "sed writes a new file and renames it at the end, so your file is never half. The temporary file stays behind.",
+   "cleanup": "rm -f sed?????? (the temporary file). First look whether the change is already in the file",
+   "cleanup_worked": [
+    36,
+    36
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^sed\\b.*\\s-\\w*i",
+   "order": 78,
+   "test": {
+    "command": "sed -i \"s/9/9-9/\" big.txt",
+    "check": "test \"$(md5sum < big.txt)\" = \"$(sed \"s/9/9-9/\" $S/big.txt | md5sum)\" && { test $(ls -A | wc -l) = 1 || { ls -A; exit 3; }; }",
+    "cleanup": "rm -f sed?????? && cp $S/big.txt big.txt && sed -i \"s/9/9-9/\" big.txt"
+   },
+   "moments": [
+    [
+     0.308,
+     1
+    ],
+    [
+     0.544,
+     1
+    ],
+    [
+     0.163,
+     1
+    ],
+    [
+     0.777,
+     1
+    ],
+    [
+     0.398,
+     1
+    ],
+    [
+     0.018,
+     1
+    ],
+    [
+     0.632,
+     1
+    ],
+    [
+     0.911,
+     1
+    ],
+    [
+     0.253,
+     1
+    ],
+    [
+     0.487,
+     1
+    ],
+    [
+     0.108,
+     1
+    ],
+    [
+     0.723,
+     1
+    ],
+    [
+     0.342,
+     1
+    ],
+    [
+     0.577,
+     1
+    ],
+    [
+     0.197,
+     1
+    ],
+    [
+     0.432,
+     1
+    ],
+    [
+     0.052,
+     1
+    ],
+    [
+     0.308,
+     1
+    ],
+    [
+     0.544,
+     1
+    ],
+    [
+     0.163,
+     1
+    ],
+    [
+     0.777,
+     1
+    ],
+    [
+     0.398,
+     1
+    ],
+    [
+     0.018,
+     1
+    ],
+    [
+     0.632,
+     1
+    ],
+    [
+     0.253,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "append-loop",
+   "tool": "bash",
+   "title": "a loop that appends with >>",
+   "group": "Files and downloads",
+   "version": "bash",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 18,
+    "fine": 0,
+    "silent": 18,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 0,
+     "silent": 18,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": true,
+   "why": "The lines from the first try are still there.",
+   "cleanup": "delete the file, then run the loop again",
+   "cleanup_worked": [
+    36,
+    36
+   ],
+   "warning": "",
+   "better": "Write to a new file with >, and rename it when done",
+   "it_said": "",
+   "match": "",
+   "order": 79,
+   "test": {
+    "command": "for i in $(seq 12); do echo \"line $i\" >> log.txt; sleep 0.02; done",
+    "check": "test \"$(cat log.txt)\" = \"$(for i in $(seq 12); do echo \"line $i\"; done)\"",
+    "cleanup": "rm -f log.txt; for i in $(seq 12); do echo \"line $i\" >> log.txt; sleep 0.02; done"
+   },
+   "moments": [
+    [
+     0.309,
+     3
+    ],
+    [
+     0.544,
+     3
+    ],
+    [
+     0.162,
+     3
+    ],
+    [
+     0.781,
+     3
+    ],
+    [
+     0.778,
+     3
+    ],
+    [
+     0.8,
+     3
+    ],
+    [
+     0.397,
+     3
+    ],
+    [
+     0.019,
+     3
+    ],
+    [
+     0.631,
+     3
+    ],
+    [
+     0.253,
+     3
+    ],
+    [
+     0.487,
+     3
+    ],
+    [
+     0.309,
+     3
+    ],
+    [
+     0.544,
+     3
+    ],
+    [
+     0.162,
+     3
+    ],
+    [
+     0.781,
+     3
+    ],
+    [
+     0.778,
+     3
+    ],
+    [
+     0.8,
+     3
+    ],
+    [
+     0.397,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "split",
+   "tool": "split",
+   "title": "split -l",
+   "group": "Files and downloads",
+   "version": "split",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^split\\b",
+   "order": 80,
+   "test": {
+    "command": "split -l 20000 $S/big.txt p_",
+    "check": "test $(ls p_* | wc -l) = 200 && cat p_* | cmp - $S/big.txt",
+    "cleanup": "rm -f p_* && split -l 20000 $S/big.txt p_"
+   },
+   "moments": [
+    [
+     0.333,
+     0
+    ],
+    [
+     0.267,
+     0
+    ],
+    [
+     0.8,
+     0
+    ],
+    [
+     0.583,
+     0
+    ],
+    [
+     0.467,
+     0
+    ],
+    [
+     0.183,
+     0
+    ],
+    [
+     0.133,
+     0
+    ],
+    [
+     0.667,
+     0
+    ],
+    [
+     0.433,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.683,
+     0
+    ],
+    [
+     0.55,
+     0
+    ],
+    [
+     0.283,
+     0
+    ],
+    [
+     0.217,
+     0
+    ],
+    [
+     0.75,
+     0
+    ],
+    [
+     0.533,
+     0
+    ],
+    [
+     0.417,
+     0
+    ],
+    [
+     0.117,
+     0
+    ],
+    [
+     0.333,
+     0
+    ],
+    [
+     0.267,
+     0
+    ],
+    [
+     0.583,
+     0
+    ],
+    [
+     0.467,
+     0
+    ],
+    [
+     0.183,
+     0
+    ],
+    [
+     0.133,
+     0
+    ],
+    [
+     0.667,
+     0
+    ],
+    [
+     0.433,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.017,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "ffmpeg",
+   "tool": "ffmpeg",
+   "title": "ffmpeg",
+   "group": "Files and downloads",
+   "version": "6.1.1-3ubuntu5",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 2,
+    "silent": 28,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 2,
+     "silent": 28,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-made video exists. Without a person to answer \"Overwrite?\", ffmpeg stops, and this version still reports success.",
+   "cleanup": "ffmpeg -y <same options>",
+   "cleanup_worked": [
+    34,
+    34
+   ],
+   "warning": "",
+   "better": "ffmpeg -y",
+   "it_said": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "match": "^ffmpeg\\b",
+   "order": 81,
+   "test": {
+    "command": "ffmpeg -loglevel error -f lavfi -i testsrc=duration=8:size=640x360:rate=30 out.mp4",
+    "check": "ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 out.mp4 | grep -qx \"240,\\?\"",
+    "cleanup": "ffmpeg -y -loglevel error -f lavfi -i testsrc=duration=8:size=640x360:rate=30 out.mp4"
+   },
+   "moments": [
+    [
+     0.31,
+     3
+    ],
+    [
+     0.98,
+     3
+    ],
+    [
+     0.546,
+     3
+    ],
+    [
+     0.164,
+     3
+    ],
+    [
+     0.782,
+     3
+    ],
+    [
+     0.4,
+     3
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.637,
+     3
+    ],
+    [
+     0.255,
+     3
+    ],
+    [
+     0.873,
+     3
+    ],
+    [
+     0.491,
+     3
+    ],
+    [
+     0.108,
+     3
+    ],
+    [
+     0.727,
+     3
+    ],
+    [
+     0.344,
+     3
+    ],
+    [
+     0.58,
+     3
+    ],
+    [
+     0.199,
+     3
+    ],
+    [
+     0.435,
+     3
+    ],
+    [
+     0.053,
+     3
+    ],
+    [
+     0.671,
+     3
+    ],
+    [
+     0.289,
+     3
+    ],
+    [
+     0.31,
+     3
+    ],
+    [
+     0.546,
+     3
+    ],
+    [
+     0.164,
+     3
+    ],
+    [
+     0.782,
+     3
+    ],
+    [
+     0.978,
+     3
+    ],
+    [
+     0.4,
+     3
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.637,
+     3
+    ],
+    [
+     0.255,
+     3
+    ],
+    [
+     0.491,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "curl-o",
+   "tool": "curl",
+   "title": "curl -o",
+   "group": "Files and downloads",
+   "version": "curl 8.5.0",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "curl starts the file again.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "curl -o file.tmp <url> && mv file.tmp file",
+   "it_said": "",
+   "match": "^curl\\b.*(\\s-\\w*[oO]\\b|--output|--remote-name)",
+   "order": 83,
+   "test": {
+    "command": "curl -sf -o file.bin http://127.0.0.1:8099/file.bin",
+    "check": "cmp file.bin $S/file.bin",
+    "cleanup": "curl -sf -o file.bin http://127.0.0.1:8099/file.bin"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.979,
+     0
+    ],
+    [
+     0.921,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.983,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.975,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.981,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.973,
+     0
+    ],
+    [
+     0.631,
+     0
+    ],
+    [
+     0.985,
+     0
+    ],
+    [
+     0.252,
+     0
+    ],
+    [
+     0.977,
+     0
+    ],
+    [
+     0.865,
+     0
+    ],
+    [
+     0.487,
+     0
+    ],
+    [
+     0.981,
+     0
+    ],
+    [
+     0.108,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.979,
+     0
+    ],
+    [
+     0.921,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.975,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.981,
+     0
+    ],
+    [
+     0.017,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "curl-continue",
+   "tool": "curl",
+   "title": "curl -C - -o (continue)",
+   "group": "Files and downloads",
+   "version": "curl 8.5.0",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "It asks the server for the missing part.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^curl\\b.*(\\s-C\\b|--continue-at)",
+   "order": 82,
+   "test": {
+    "command": "curl -sf -C - -o file.bin http://127.0.0.1:8099/file.bin",
+    "check": "cmp file.bin $S/file.bin",
+    "cleanup": "rm -f file.bin && curl -sf -o file.bin http://127.0.0.1:8099/file.bin"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.983,
+     0
+    ],
+    [
+     0.921,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.987,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.981,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.985,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.979,
+     0
+    ],
+    [
+     0.633,
+     0
+    ],
+    [
+     0.988,
+     0
+    ],
+    [
+     0.252,
+     0
+    ],
+    [
+     0.981,
+     0
+    ],
+    [
+     0.865,
+     0
+    ],
+    [
+     0.99,
+     0
+    ],
+    [
+     0.487,
+     0
+    ],
+    [
+     0.985,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.983,
+     0
+    ],
+    [
+     0.921,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.981,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.985,
+     0
+    ],
+    [
+     0.017,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "wget",
+   "tool": "wget",
+   "title": "wget",
+   "group": "Files and downloads",
+   "version": "Wget 1.21.4 built on linux-gnu.",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 1,
+    "silent": 29,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 1,
+     "silent": 29,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "wget keeps the half file and saves the good one as file.1.",
+   "cleanup": "rm -f <file> <file>.1 && wget <url>",
+   "cleanup_worked": [
+    35,
+    35
+   ],
+   "warning": "",
+   "better": "wget -c <url>, or wget -O <file> <url>",
+   "it_said": "",
+   "match": "^wget\\b",
+   "order": 87,
+   "test": {
+    "command": "wget -q http://127.0.0.1:8099/file.bin",
+    "check": "cmp file.bin $S/file.bin",
+    "cleanup": "rm -f file.bin && wget -q http://127.0.0.1:8099/file.bin"
+   },
+   "moments": [
+    [
+     0.308,
+     3
+    ],
+    [
+     0.969,
+     3
+    ],
+    [
+     0.921,
+     3
+    ],
+    [
+     0.542,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.163,
+     3
+    ],
+    [
+     0.965,
+     3
+    ],
+    [
+     0.777,
+     3
+    ],
+    [
+     0.398,
+     3
+    ],
+    [
+     0.971,
+     3
+    ],
+    [
+     0.017,
+     3
+    ],
+    [
+     0.963,
+     3
+    ],
+    [
+     0.631,
+     3
+    ],
+    [
+     0.975,
+     3
+    ],
+    [
+     0.252,
+     3
+    ],
+    [
+     0.967,
+     3
+    ],
+    [
+     0.865,
+     3
+    ],
+    [
+     0.487,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.108,
+     3
+    ],
+    [
+     0.308,
+     3
+    ],
+    [
+     0.969,
+     3
+    ],
+    [
+     0.921,
+     3
+    ],
+    [
+     0.542,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.163,
+     3
+    ],
+    [
+     0.965,
+     3
+    ],
+    [
+     0.777,
+     3
+    ],
+    [
+     0.979,
+     0
+    ],
+    [
+     0.398,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "wget-continue",
+   "tool": "wget",
+   "title": "wget -c (continue)",
+   "group": "Files and downloads",
+   "version": "Wget 1.21.4 built on linux-gnu.",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "It asks the server for the missing part.",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^wget\\b.*(\\s-\\w*c\\b|--continue)",
+   "order": 85,
+   "test": {
+    "command": "wget -q -c http://127.0.0.1:8099/file.bin",
+    "check": "cmp file.bin $S/file.bin",
+    "cleanup": "rm -f file.bin && wget -q http://127.0.0.1:8099/file.bin"
+   },
+   "moments": [
+    [
+     0.308,
+     0
+    ],
+    [
+     0.973,
+     0
+    ],
+    [
+     0.923,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.979,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.971,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.975,
+     0
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.967,
+     0
+    ],
+    [
+     0.633,
+     0
+    ],
+    [
+     0.979,
+     0
+    ],
+    [
+     0.252,
+     0
+    ],
+    [
+     0.973,
+     0
+    ],
+    [
+     0.867,
+     0
+    ],
+    [
+     0.487,
+     0
+    ],
+    [
+     0.977,
+     0
+    ],
+    [
+     0.108,
+     0
+    ],
+    [
+     0.308,
+     0
+    ],
+    [
+     0.973,
+     0
+    ],
+    [
+     0.923,
+     0
+    ],
+    [
+     0.542,
+     0
+    ],
+    [
+     0.163,
+     0
+    ],
+    [
+     0.971,
+     0
+    ],
+    [
+     0.777,
+     0
+    ],
+    [
+     0.398,
+     0
+    ],
+    [
+     0.975,
+     0
+    ],
+    [
+     0.017,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "wget-nc",
+   "tool": "wget",
+   "title": "wget -nc (skip if it exists)",
+   "group": "Files and downloads",
+   "version": "Wget 1.21.4 built on linux-gnu.",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 2,
+    "silent": 28,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 2,
+     "silent": 28,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-downloaded file exists, so wget skips it.",
+   "cleanup": "rm -f <file> && wget <url>",
+   "cleanup_worked": [
+    34,
+    34
+   ],
+   "warning": "",
+   "better": "wget -c",
+   "it_said": "",
+   "match": "^wget\\b.*(\\s-nc\\b|--no-clobber)",
+   "order": 86,
+   "test": {
+    "command": "wget -q -nc http://127.0.0.1:8099/file.bin",
+    "check": "cmp file.bin $S/file.bin",
+    "cleanup": "rm -f file.bin && wget -q http://127.0.0.1:8099/file.bin"
+   },
+   "moments": [
+    [
+     0.308,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.921,
+     3
+    ],
+    [
+     0.542,
+     3
+    ],
+    [
+     0.977,
+     0
+    ],
+    [
+     0.163,
+     3
+    ],
+    [
+     0.971,
+     3
+    ],
+    [
+     0.777,
+     3
+    ],
+    [
+     0.398,
+     3
+    ],
+    [
+     0.975,
+     3
+    ],
+    [
+     0.017,
+     3
+    ],
+    [
+     0.967,
+     3
+    ],
+    [
+     0.633,
+     3
+    ],
+    [
+     0.979,
+     0
+    ],
+    [
+     0.252,
+     3
+    ],
+    [
+     0.971,
+     3
+    ],
+    [
+     0.865,
+     3
+    ],
+    [
+     0.487,
+     3
+    ],
+    [
+     0.977,
+     3
+    ],
+    [
+     0.108,
+     3
+    ],
+    [
+     0.308,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.921,
+     3
+    ],
+    [
+     0.542,
+     3
+    ],
+    [
+     0.163,
+     3
+    ],
+    [
+     0.971,
+     3
+    ],
+    [
+     0.777,
+     3
+    ],
+    [
+     0.398,
+     3
+    ],
+    [
+     0.975,
+     3
+    ],
+    [
+     0.017,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "curl-tar",
+   "tool": "curl",
+   "title": "curl | tar -xz",
+   "group": "Files and downloads",
+   "version": "curl 8.5.0",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "run it again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "",
+   "order": 67,
+   "test": {
+    "command": "curl -sf http://127.0.0.1:8099/tree.tgz | tar -xz",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rm -rf tree && curl -sf http://127.0.0.1:8099/tree.tgz | tar -xz"
+   },
+   "moments": [
+    [
+     0.312,
+     0
+    ],
+    [
+     0.388,
+     0
+    ],
+    [
+     0.878,
+     0
+    ],
+    [
+     0.55,
+     0
+    ],
+    [
+     0.575,
+     0
+    ],
+    [
+     0.166,
+     0
+    ],
+    [
+     0.272,
+     0
+    ],
+    [
+     0.787,
+     0
+    ],
+    [
+     0.762,
+     0
+    ],
+    [
+     0.403,
+     0
+    ],
+    [
+     0.459,
+     0
+    ],
+    [
+     0.019,
+     0
+    ],
+    [
+     0.156,
+     0
+    ],
+    [
+     0.641,
+     0
+    ],
+    [
+     0.647,
+     0
+    ],
+    [
+     0.256,
+     0
+    ],
+    [
+     0.344,
+     0
+    ],
+    [
+     0.881,
+     0
+    ],
+    [
+     0.834,
+     0
+    ],
+    [
+     0.494,
+     0
+    ],
+    [
+     0.312,
+     0
+    ],
+    [
+     0.388,
+     0
+    ],
+    [
+     0.55,
+     0
+    ],
+    [
+     0.575,
+     0
+    ],
+    [
+     0.166,
+     0
+    ],
+    [
+     0.272,
+     0
+    ],
+    [
+     0.787,
+     0
+    ],
+    [
+     0.762,
+     0
+    ],
+    [
+     0.403,
+     0
+    ],
+    [
+     0.459,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "test-or-download",
+   "tool": "curl",
+   "title": "test -f file || curl -o file",
+   "group": "Files and downloads",
+   "version": "curl 8.5.0",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 2,
+    "silent": 28,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 2,
+     "silent": 28,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The half-downloaded file exists, so the second try skips the download.",
+   "cleanup": "rm -f <file>, then download again",
+   "cleanup_worked": [
+    34,
+    34
+   ],
+   "warning": "",
+   "better": "curl -o file.tmp <url> && mv file.tmp file",
+   "it_said": "",
+   "match": "",
+   "order": 84,
+   "test": {
+    "command": "test -f file.bin || curl -sf -o file.bin http://127.0.0.1:8099/file.bin",
+    "check": "cmp file.bin $S/file.bin",
+    "cleanup": "rm -f file.bin && curl -sf -o file.bin http://127.0.0.1:8099/file.bin"
+   },
+   "moments": [
+    [
+     0.308,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.921,
+     3
+    ],
+    [
+     0.987,
+     3
+    ],
+    [
+     0.542,
+     3
+    ],
+    [
+     0.979,
+     3
+    ],
+    [
+     0.163,
+     3
+    ],
+    [
+     0.971,
+     3
+    ],
+    [
+     0.777,
+     3
+    ],
+    [
+     0.398,
+     3
+    ],
+    [
+     0.975,
+     3
+    ],
+    [
+     0.017,
+     0
+    ],
+    [
+     0.969,
+     3
+    ],
+    [
+     0.633,
+     3
+    ],
+    [
+     0.981,
+     3
+    ],
+    [
+     0.252,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.865,
+     3
+    ],
+    [
+     0.487,
+     3
+    ],
+    [
+     0.977,
+     3
+    ],
+    [
+     0.308,
+     3
+    ],
+    [
+     0.973,
+     3
+    ],
+    [
+     0.921,
+     3
+    ],
+    [
+     0.542,
+     3
+    ],
+    [
+     0.979,
+     0
+    ],
+    [
+     0.163,
+     3
+    ],
+    [
+     0.971,
+     3
+    ],
+    [
+     0.777,
+     3
+    ],
+    [
+     0.983,
+     3
+    ],
+    [
+     0.398,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "mkdir-or-extract",
+   "tool": "tar",
+   "title": "test -d folder || tar -xzf",
+   "group": "Files and downloads",
+   "version": "tar",
+   "verdict": "broken",
+   "verdict_text": "the second try can say it worked while the result is wrong",
+   "tested": {
+    "kills": 30,
+    "fine": 3,
+    "silent": 27,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 3,
+     "silent": 27,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "The folder is there after the first moment, so the second try does nothing.",
+   "cleanup": "rm -rf <folder> && tar -xzf <file>",
+   "cleanup_worked": [
+    33,
+    33
+   ],
+   "warning": "",
+   "better": "Unpack into a temporary folder and rename it when done",
+   "it_said": "",
+   "match": "",
+   "order": 66,
+   "test": {
+    "command": "test -d tree || tar -xzf $S/tree.tgz",
+    "check": "bash $K/same.sh tree $S/tree",
+    "cleanup": "rm -rf tree && tar -xzf $S/tree.tgz"
+   },
+   "moments": [
+    [
+     0.3,
+     3
+    ],
+    [
+     0.241,
+     3
+    ],
+    [
+     0.529,
+     3
+    ],
+    [
+     0.4,
+     3
+    ],
+    [
+     0.159,
+     3
+    ],
+    [
+     0.147,
+     3
+    ],
+    [
+     0.559,
+     3
+    ],
+    [
+     0.388,
+     3
+    ],
+    [
+     0.306,
+     3
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.047,
+     0
+    ],
+    [
+     0.465,
+     3
+    ],
+    [
+     0.247,
+     3
+    ],
+    [
+     0.206,
+     3
+    ],
+    [
+     0.624,
+     3
+    ],
+    [
+     0.476,
+     3
+    ],
+    [
+     0.365,
+     3
+    ],
+    [
+     0.106,
+     3
+    ],
+    [
+     0.106,
+     3
+    ],
+    [
+     0.524,
+     3
+    ],
+    [
+     0.3,
+     3
+    ],
+    [
+     0.241,
+     3
+    ],
+    [
+     0.529,
+     3
+    ],
+    [
+     0.4,
+     3
+    ],
+    [
+     0.159,
+     3
+    ],
+    [
+     0.147,
+     3
+    ],
+    [
+     0.559,
+     3
+    ],
+    [
+     0.388,
+     3
+    ],
+    [
+     0.306,
+     3
+    ],
+    [
+     0.018,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "dpkg-install",
+   "tool": "dpkg",
+   "title": "dpkg -i",
+   "group": "Packages",
+   "version": "Debian 'dpkg' package management program version 1.22.6",
+   "verdict": "safe",
+   "verdict_text": "safe to run again",
+   "tested": {
+    "kills": 30,
+    "fine": 30,
+    "silent": 0,
+    "fails": 0,
+    "leftovers": 0
+   },
+   "by_run": {
+    "first": {
+     "fine": 30,
+     "silent": 0,
+     "fails": 0,
+     "refuses": 0,
+     "leftovers": 0
+    }
+   },
+   "not_repeatable": false,
+   "why": "",
+   "cleanup": "dpkg --configure -a, then dpkg -i again",
+   "cleanup_worked": [
+    6,
+    6
+   ],
+   "warning": "",
+   "better": "",
+   "it_said": "",
+   "match": "^(sudo )?dpkg +(-i|--install)\\b",
+   "order": 88,
+   "test": {
+    "command": "dpkg --root=$PWD/r --force-depends -i $S/x.deb",
+    "check": "bash $K/same.sh r/usr/share/x/tree $S/tree && dpkg-query --admindir=r/var/lib/dpkg -W -f \"\\${Status}\" x | grep -q \"install ok installed\"",
+    "cleanup": "dpkg --root=$PWD/r --configure -a; dpkg --root=$PWD/r --force-depends -i $S/x.deb"
+   },
+   "moments": [
+    [
+     0.305,
+     0
+    ],
+    [
+     0.295,
+     0
+    ],
+    [
+     0.536,
+     0
+    ],
+    [
+     0.509,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.159,
+     0
+    ],
+    [
+     0.768,
+     0
+    ],
+    [
+     0.727,
+     0
+    ],
+    [
+     0.395,
+     0
+    ],
+    [
+     0.377,
+     0
+    ],
+    [
+     0.018,
+     0
+    ],
+    [
+     0.027,
+     0
+    ],
+    [
+     0.627,
+     0
+    ],
+    [
+     0.591,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.241,
+     0
+    ],
+    [
+     0.809,
+     0
+    ],
+    [
+     0.482,
+     0
+    ],
+    [
+     0.459,
+     0
+    ],
+    [
+     0.105,
+     0
+    ],
+    [
+     0.305,
+     0
+    ],
+    [
+     0.295,
+     0
+    ],
+    [
+     0.859,
+     0
+    ],
+    [
+     0.536,
+     0
+    ],
+    [
+     0.509,
+     0
+    ],
+    [
+     0.164,
+     0
+    ],
+    [
+     0.159,
+     0
+    ],
+    [
+     0.768,
+     0
+    ],
+    [
+     0.727,
+     0
+    ],
+    [
+     0.395,
+     0
+    ]
+   ]
+  }
+ ]
+}

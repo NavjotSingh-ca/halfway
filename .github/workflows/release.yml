@@ -1,0 +1,61 @@
+name: Release
+# Press "Run workflow" to publish the version in package.json: a release with halfway.mcpb, which MCP apps
+# install with a click, and a listing in the official MCP Registry, where many AI tools look for servers.
+on:
+  workflow_dispatch:
+    inputs:
+      registry:
+        description: Also list it in the MCP Registry, so AI tools can find it (a listing can't be deleted later, only marked as old)
+        type: boolean
+        default: true
+permissions:
+  contents: read
+env:
+  MCP_PUBLISHER_VERSION: v1.8.1
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: npm test
+      - name: Build the bundle
+        run: |
+          version=$(jq -r .version package.json)
+          ./mcpb/build.sh
+          jq --arg v "$version" --arg h "$(sha256sum halfway.mcpb | cut -d' ' -f1)" --arg r "$GITHUB_REPOSITORY" \
+            '.version = $v | .packages[0].fileSha256 = $h | .packages[0].identifier = "https://github.com/\($r)/releases/download/v\($v)/halfway.mcpb"' server.json > server.filled
+          mv server.filled server.json
+          echo "version=$version" >> "$GITHUB_ENV"
+      - name: Release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release create "v$version" halfway.mcpb server.json data/commands.json data/commands.csv --target "$GITHUB_SHA" --title "Halfway $version" --notes-file mcpb/notes.md
+
+  registry:
+    needs: release
+    if: inputs.registry
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      id-token: write # proves to the registry that this comes from this repository
+    steps:
+      - uses: actions/checkout@v5
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Get the publisher and check its signature
+        run: |
+          set -euo pipefail
+          file=mcp-publisher_linux_amd64.tar.gz; from=https://github.com/modelcontextprotocol/registry/releases/download/$MCP_PUBLISHER_VERSION
+          curl -fsSLO "$from/$file"; curl -fsSLO "$from/$file.sigstore.json"
+          cosign verify-blob --bundle "$file.sigstore.json" --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/$MCP_PUBLISHER_VERSION" "$file"
+          tar xzf "$file" mcp-publisher
+      - name: Publish
+        run: |
+          version=$(jq -r .version package.json)
+          curl -fsSL -o server.json "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/v$version/server.json"
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

@@ -1,0 +1,38 @@
+name: Kill everything again
+# Installs the programs on one of GitHub's computers, kills every command again, and puts the results on a branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: [kill]
+permissions: { contents: read }
+jobs:
+  kill:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7] } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13" }
+      - uses: ruby/setup-ruby@v1
+        with: { ruby-version: "3.4" }
+      - run: kill/setup.sh
+      - name: Kill
+        run: sudo -E env "PATH=$PATH" HOME=/root GITHUB_ACTIONS=true RUN=second PART=${{ matrix.part }}/8 python3 kill/run.py || true
+      - uses: actions/upload-artifact@v5
+        with: { name: "results-${{ matrix.part }}", path: data/second, if-no-files-found: warn }
+  keep:
+    needs: kill
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with: { path: data/second, merge-multiple: true }
+      - run: |
+          python3 site/build.py | tee -a "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "killed/$GITHUB_RUN_NUMBER" && git add -A && git commit -qm "Killed again on GitHub's computers" && git push -q origin HEAD

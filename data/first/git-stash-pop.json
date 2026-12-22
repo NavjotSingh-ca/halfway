@@ -1,0 +1,364 @@
+{
+ "id": "git-stash-pop",
+ "version": "git version 2.43.0",
+ "seconds": 0.06,
+ "writes": [
+  0.01,
+  0.06
+ ],
+ "again": {
+  "code": 1,
+  "right": true,
+  "says": "No stash entries found."
+ },
+ "kills": [
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "No stash entries found.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.039,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.018,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.05,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.01,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.041,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.043,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.032,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "The stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.02,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "1003.txt\n\tf1004.txt\n\tf1005.txt\n\tf1006.txt\n\tf1007.txt\n\tf1008.txt\n\tf1009.txt\n\tf101.txt\n\tf1010.txt\n\tf1011.txt\n\tf1012.txt\n\tf1013.txt\n\tf1014.txt\n\tf1015.txt\n\tf1016.txt\n\tf1017.txt\n\tf1018.txt\n\tf1019.txt\n\tf102.txt\n\tf1020.txt\n\tf1021.txt\n\tf1022.txt\n\tf1023.txt\n\tf1024.txt\n\tf1025.txt\n\tf1026.txt\nPlease commit your changes or stash them before you merge.\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\tf131.txt\n\tf132.txt\n\tf133.txt\n\tf134.txt\n\tf135.txt\n\tf136.txt\n\tf137.txt\n\tf138.txt\n\tf139.txt\n\tf14.txt\n\tf140.txt\n\tf141.txt\n\tf142.txt\n\tf143.txt\n\tf144.txt\n\tf145.txt\n\tf146.txt\n\tf147.txt\n\tf148.txt\n\tf149.txt\n\tf15.txt\n\tf150.txt\n\tf151.txt\n\tf152.txt\n\tf153.txt\n\tf154.txt\n\tf155.txt\n\tf156.txt\nPlease commit your changes or stash them before you merge.\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\tf130.txt\n\tf131.txt\n\tf132.txt\n\tf133.txt\n\tf134.txt\n\tf135.txt\n\tf136.txt\n\tf137.txt\n\tf138.txt\n\tf139.txt\n\tf14.txt\n\tf140.txt\n\tf141.txt\n\tf142.txt\n\tf143.txt\n\tf144.txt\n\tf145.txt\n\tf146.txt\n\tf147.txt\n\tf148.txt\n\tf149.txt\n\tf15.txt\n\tf150.txt\n\tf151.txt\n\tf152.txt\n\tf153.txt\n\tf154.txt\n\tf155.txt\nPlease commit your changes or stash them before you merge.\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.039,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\tf152.txt\n\tf153.txt\n\tf154.txt\n\tf155.txt\n\tf156.txt\n\tf157.txt\n\tf158.txt\n\tf159.txt\n\tf16.txt\n\tf160.txt\n\tf161.txt\n\tf162.txt\n\tf163.txt\n\tf164.txt\n\tf165.txt\n\tf166.txt\n\tf167.txt\n\tf168.txt\n\tf169.txt\n\tf17.txt\n\tf170.txt\n\tf171.txt\n\tf172.txt\n\tf173.txt\n\tf174.txt\n\tf175.txt\n\tf176.txt\n\tf177.txt\nPlease commit your changes or stash them before you merge.\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.018,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.05,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "1175.txt\n\tf1176.txt\n\tf1177.txt\n\tf1178.txt\n\tf1179.txt\n\tf118.txt\n\tf1180.txt\n\tf1181.txt\n\tf1182.txt\n\tf1183.txt\n\tf1184.txt\n\tf1185.txt\n\tf1186.txt\n\tf1187.txt\n\tf1188.txt\n\tf1189.txt\n\tf119.txt\n\tf1190.txt\n\tf1191.txt\n\tf1192.txt\n\tf1193.txt\n\tf1194.txt\n\tf1195.txt\n\tf1196.txt\n\tf1197.txt\n\tf1198.txt\nPlease commit your changes or stash them before you merge.\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.039,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}
