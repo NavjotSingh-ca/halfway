@@ -2,43 +2,46 @@
 
 **A command got killed. You run it again and it says it worked. Did it?**
 
-Not always. We killed <!--commands-->82<!--/--> commands <!--kills-->2,437<!--/--> times, ran each one again and checked the result. <!--broken-->27<!--/--> of them can say it worked while files are missing, damaged or there twice.
+Not always. We killed <!--commands-->91<!--/--> commands <!--kills-->5,133<!--/--> times, ran each one again and checked the result. <!--broken-->30<!--/--> of them can say it worked while files are missing, damaged or there twice.
 
 [See all commands](https://navjotsingh-ca.github.io/halfway/)
 
 <!--table-->
 | Command | Second try says it worked, but the result is wrong |
 | --- | --- |
-| `sqlite3 < file.sql` | 30 of 30 kills |
-| `a loop that appends with >>` | 18 of 18 kills |
-| `wget` | 29 of 30 kills |
-| `redis-cli --pipe, adding to a list` | 28 of 30 kills |
-| `ffmpeg` | 28 of 30 kills |
-| `wget -nc (skip if it exists)` | 28 of 30 kills |
-| `test -f file || curl -o file` | 28 of 30 kills |
-| `pipx install` | 27 of 30 kills |
-| `cp -r folder new-name` | 27 of 30 kills |
-| `test -d folder || tar -xzf` | 27 of 30 kills |
-| `mv folder to another disk` | 26 of 29 kills |
-| `psql -f file.sql` | 24 of 30 kills |
-| `mysql < file.sql` | 22 of 30 kills |
-| `tar -xzf --skip-old-files` | 21 of 30 kills |
-| `unzip -n (keep files that exist)` | 21 of 30 kills |
-| `make, with a recipe that writes using >` | 14 of 30 kills |
-| `uv pip install` | 13 of 30 kills |
-| `cp -rn folder . (keep files that exist)` | 13 of 30 kills |
-| `uv sync` | 11 of 30 kills |
-| `python -m venv` | 10 of 30 kills |
-| `npm install, with a lock file` | 7 of 30 kills |
-| `git stash` | 5 of 30 kills |
-| `npm install` | 4 of 30 kills |
-| `npm create vite` | 2 of 30 kills |
-| `poetry install` | 2 of 30 kills |
-| `make, for a C program` | 2 of 30 kills |
-| `git submodule update --init` | 2 of 30 kills |
+| `a loop that appends with >>` | 39 of 39 kills |
+| `sqlite3 < file.sql` | 59 of 60 kills |
+| `redis-cli --pipe, adding to a list` | 58 of 60 kills |
+| `wget` | 57 of 60 kills |
+| `wget -nc (skip if it exists)` | 57 of 60 kills |
+| `test -f file || curl -o file` | 56 of 60 kills |
+| `test -d folder || tar -xzf` | 54 of 60 kills |
+| `mv folder to another disk` | 53 of 59 kills |
+| `cp -r folder new-name` | 53 of 60 kills |
+| `psql -f file.sql` | 52 of 60 kills |
+| `ffmpeg` | 52 of 60 kills |
+| `pipx install` | 47 of 60 kills |
+| `mysql < file.sql` | 45 of 60 kills |
+| `unzip -n (keep files that exist)` | 45 of 60 kills |
+| `composer install` | 21 of 29 kills |
+| `tar -xzf --skip-old-files` | 40 of 60 kills |
+| `cp -rn folder . (keep files that exist)` | 30 of 60 kills |
+| `make, with a recipe that writes using >` | 27 of 60 kills |
+| `uv pip install` | 24 of 60 kills |
+| `uv sync` | 24 of 60 kills |
+| `python -m venv` | 22 of 60 kills |
+| `npm install, with a lock file` | 16 of 60 kills |
+| `npm install` | 11 of 60 kills |
+| `git stash` | 11 of 60 kills |
+| `uv add <package>` | 10 of 60 kills |
+| `mvn package` | 3 of 30 kills |
+| `poetry install` | 5 of 60 kills |
+| `git submodule update --init` | 5 of 60 kills |
+| `npm create vite` | 2 of 60 kills |
+| `make, for a C program` | 2 of 60 kills |
 <!--/-->
 
-<!--stuck-->17<!--/--> more commands fail until you clean up, <!--leftovers-->6<!--/--> get it right but leave extra files or end with an error, and <!--safe-->32<!--/--> were right every time.
+<!--stuck-->20<!--/--> more commands fail until you clean up, <!--leftovers-->7<!--/--> get it right but leave extra files or end with an error, and <!--safe-->34<!--/--> were right every time.
 
 ## Use it
 
@@ -67,9 +70,9 @@ It only looks things up. It never runs or deletes anything, and works offline.
 1. Run the command to the end three times, to know how long it takes and when it writes files.
 2. Kill it at about 30 different moments: 20 times hard (SIGKILL), 10 times gently first (SIGTERM).
 3. After each kill, run the same command again and check the result: every file, or every row.
-4. If it is wrong, run the cleanup and check again. The cleanups worked <!--cleanups-->1,437 of 1,437<!--/--> times.
+4. If it is wrong, run the cleanup and check again. The cleanups worked <!--cleanups-->3,036 of 3,037<!--/--> times.
 
-Everything runs twice, once on our computer and once on GitHub's. Of <!--both-->0<!--/--> commands tested on both, <!--same-->0<!--/--> got the same verdict.
+Everything runs twice, once on our computer and once on GitHub's. Of <!--both-->82<!--/--> commands tested on both, <!--same-->77<!--/--> got the same verdict.
 
 ## Know before you rely on it
 

@@ -1,0 +1,370 @@
+{
+ "id": "git-stash-pop",
+ "version": "git version 2.56.1",
+ "seconds": 0.06,
+ "writes": [
+  0.01,
+  0.06
+ ],
+ "again": {
+  "code": 128,
+  "right": true,
+  "says": "No stash entries found."
+ },
+ "kills": [
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.015,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.05,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.048,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.028,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.041,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.041,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.053,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 128,
+   "right": true,
+   "result": "refuses",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.033,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-stash-pop/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\nerror: could not write index\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.02,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\tf134.txt\n\tf135.txt\n\tf136.txt\n\tf137.txt\n\tf138.txt\n\tf139.txt\n\tf14.txt\n\tf140.txt\n\tf141.txt\n\tf142.txt\n\tf143.txt\n\tf144.txt\n\tf145.txt\n\tf146.txt\n\tf147.txt\n\tf148.txt\n\tf149.txt\n\tf15.txt\n\tf150.txt\n\tf151.txt\n\tf152.txt\n\tf153.txt\n\tf154.txt\n\tf155.txt\n\tf156.txt\n\tf157.txt\n\tf158.txt\n\tf159.txt\nPlease commit your changes or stash them before you merge.\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.023,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.036,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.015,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "1076.txt\n\tf1077.txt\n\tf1078.txt\n\tf1079.txt\n\tf108.txt\n\tf1080.txt\n\tf1081.txt\n\tf1082.txt\n\tf1083.txt\n\tf1084.txt\n\tf1085.txt\n\tf1086.txt\n\tf1087.txt\n\tf1088.txt\n\tf1089.txt\n\tf109.txt\n\tf1090.txt\n\tf1091.txt\n\tf1092.txt\n\tf1093.txt\n\tf1094.txt\n\tf1095.txt\n\tf1096.txt\n\tf1097.txt\n\tf1098.txt\n\tf1099.txt\nPlease commit your changes or stash them before you merge.\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.05,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.048,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.028,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf263\nAborting\nThe stash entry is kept in case you need it again.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.015,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

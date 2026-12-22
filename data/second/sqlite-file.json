@@ -1,0 +1,376 @@
+{
+ "id": "sqlite-file",
+ "version": "3.45.1 2024-01-30 16:01:20 e876e51a0ed5c5b3126f52e532044363a014bc594cfefa87ffb5b82257ccalt1 (64-bit)",
+ "seconds": 1.37,
+ "writes": [
+  1.62,
+  1.63
+ ],
+ "again": {
+  "code": 0,
+  "right": false,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.424,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.268,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.746,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.224,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.069,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.547,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.025,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.869,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.347,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.192,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.632,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.67,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.628,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.148,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.992,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.631,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.471,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.633,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.793,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.271,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "rror near line 1494: database is locked (5)\nParse error near line 1495: database is locked (5)\nParse error near line 1496: database is locked (5)\nParse error near line 1497: database is locked (5)\nParse error near line 1498: database is locked (5)\nParse error near line 1499: database is locked (5)\nParse error near line 1500: database is locked (5)\nParse error near line 1501: database is locked (5)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.424,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.627,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.746,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.224,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.069,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.547,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.025,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.869,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.347,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.192,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.424,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.627,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.268,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.746,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.224,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.069,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "id": "git-checkout",
+ "version": "git version 2.56.1",
+ "seconds": 0.21,
+ "writes": [
+  0.02,
+  0.19
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.074,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.181,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.117,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.114,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.048,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.168,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.155,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.086,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.089,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.004,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.136,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.13,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.055,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.064,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.187,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.171,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.105,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-checkout/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xt\n\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.074,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xt\n\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.181,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\to228.txt\n\to229.txt\n\to23.txt\n\to230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\t\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.117,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": ".txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf\nerror: The following untracked working tree files would be overwritten by checkout:\n\to1.txt\n\to10.txt\n\to100.txt\nPlease move or remove them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.114,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xt\n\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "05.txt\n\tf1106.txt\n\tf1107.txt\n\tf1108.txt\n\tf1109.txt\n\tf111.txt\n\tf1110.txt\n\tf1111.txt\n\tf1112.txt\n\tf1113.txt\n\tf1114.txt\n\tf1115.txt\n\tf1116.txt\n\tf1117.txt\n\tf1118.txt\n\tf1119.txt\n\tf112.txt\n\tf1120.txt\n\tf1121.txt\n\tf1122.txt\n\tf1123.txt\n\tf1124.txt\n\tf1125.txt\n\tf1126.txt\n\tf1127.txt\n\tf1128.txt\n\tf1129.txt\n\tf113.txt\n\tf1130.txt\n\tf1131.txt\nPlease commit your changes or stash them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.048,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "176.txt\n\tf177.txt\n\tf178.txt\n\tf179.txt\n\tf18.txt\n\tf180.txt\n\tf181.txt\n\tf182.txt\n\tf183.txt\n\tf184.txt\n\tf185.txt\n\tf186.txt\n\tf187.txt\n\tf188.txt\n\tf189.txt\n\tf19.txt\n\tf190.txt\n\tf191.txt\n\tf192.txt\n\tf193.txt\n\tf194.txt\n\tf195.txt\n\tf196.txt\n\tf197.txt\n\tf198.txt\n\tf199.txt\n\tf2.txt\n\tf20.txt\n\tf200.txt\n\tf201.txt\n\tf202.txt\n\tf203.txt\n\tf204.txt\nPlease commit your changes or stash them before you switch branches.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.168,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\to228.txt\n\to229.txt\n\to23.txt\n\to230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\t\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.155,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\to228.txt\n\to229.txt\n\to23.txt\n\to230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\t\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.086,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xt\n\tf228.txt\n\tf229.txt\n\tf23.txt\n\tf230.txt\n\tf231.txt\n\tf232.txt\n\tf233.txt\n\tf234.txt\n\tf235.txt\n\tf236.txt\n\tf237.txt\n\tf238.txt\n\tf239.txt\n\tf24.txt\n\tf240.txt\n\tf241.txt\n\tf242.txt\n\tf243.txt\n\tf244.txt\n\tf245.txt\n\tf246.txt\n\tf247.txt\n\tf248.txt\n\tf249.txt\n\tf25.txt\n\tf250.txt\n\tf251.txt\n\tf252.txt\n\tf253.txt\n\tf254.txt\n\tf255.txt\n\tf256.txt\n\tf257.txt\n\tf258.txt\n\tf259.txt\n\tf26.txt\n\tf260.txt\n\tf261.txt\n\tf262.txt\n\tf\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.074,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.181,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.117,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.114,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

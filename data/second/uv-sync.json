@@ -1,0 +1,325 @@
+{
+ "id": "uv-sync",
+ "version": "uv 0.14.0 (x86_64-unknown-linux-gnu)",
+ "seconds": 0.06,
+ "writes": [
+  0.0,
+  0.04
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "acific/Tahiti\nmissing tzdata/zoneinfo/Pacific/Tarawa\nmissing tzdata/zoneinfo/Pacific/Tongatapu\nmissing tzdata/zoneinfo/Pacific/Truk\nmissing tzdata/zoneinfo/Pacific/Wake\nmissing tzdata/zoneinfo/Pacific/Wallis\nmissing tzdata/zoneinfo/Pacific/Yap\nmissing tzdata/zoneinfo/Pacific/__init__.py\n375 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.014,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "missing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n255 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "issing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n1866 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.01,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.032,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "missing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n499 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\nimport requests ImportError(\"cannot import name 'where' from 'certifi' (unknown location)\")\n1031 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.017,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ssing tzdata/zoneinfo/US/Eastern\nmissing tzdata/zoneinfo/US/Hawaii\nmissing tzdata/zoneinfo/US/Indiana-Starke\nmissing tzdata/zoneinfo/US/Michigan\nmissing tzdata/zoneinfo/US/Mountain\nmissing tzdata/zoneinfo/US/Pacific\nmissing tzdata/zoneinfo/US/Samoa\nmissing tzdata/zoneinfo/US/__init__.py\n626 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.041,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "issing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n1576 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "\nmissing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n94 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ti\nmissing pytz/zoneinfo/Pacific/Tarawa\nmissing pytz/zoneinfo/Pacific/Tongatapu\nmissing pytz/zoneinfo/Pacific/Truk\nmissing pytz/zoneinfo/Pacific/Wake\nmissing pytz/zoneinfo/Pacific/Wallis\nmissing pytz/zoneinfo/Pacific/Yap\nimport pandas ModuleNotFoundError(\"No module named 'pytz.tzinfo'\")\n675 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.02,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "issing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n2077 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.014,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.037,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.023,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "issing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n1820 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.01,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.009,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.032,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "missing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n740 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "missing pandas/util/_decorators.py\nmissing pandas/util/_doctools.py\nmissing pandas/util/_exceptions.py\nmissing pandas/util/_print_versions.py\nmissing pandas/util/_test_decorators.py\nmissing pandas/util/_tester.py\nmissing pandas/util/_validators.py\nmissing pandas/util/version/__init__.py\n633 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.017,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.014,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.01,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

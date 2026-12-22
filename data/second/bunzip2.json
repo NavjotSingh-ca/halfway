@@ -1,0 +1,346 @@
+{
+ "id": "bunzip2",
+ "version": "bzip2, a block-sorting file compressor.  Version 1.0.8, 13-Jul-2019.",
+ "seconds": 0.41,
+ "writes": [
+  0.38,
+  0.39
+ ],
+ "again": {
+  "code": 1,
+  "right": true,
+  "says": "bunzip2: Can't open input file big.txt.bz2: No such file or directory."
+ },
+ "kills": [
+  {
+   "at": 0.129,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.382,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.385,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.226,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.384,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.381,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.324,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.166,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.379,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.264,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.105,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.362,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.203,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.384,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.045,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.38,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.301,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "bunzip2: Output file big.txt already exists.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.386,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "bunzip2: Can't open input file big.txt.bz2: No such file or directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.129,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.382,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.385,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.226,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.068,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.381,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.324,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.166,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.383,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.008,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.129,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.382,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.226,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.384,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.381,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

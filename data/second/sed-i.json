@@ -1,0 +1,376 @@
+{
+ "id": "sed-i",
+ "version": "sed (GNU sed) 4.9",
+ "seconds": 0.52,
+ "writes": [
+  0.49,
+  0.5
+ ],
+ "again": {
+  "code": 0,
+  "right": false,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.16,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedvCJE9S",
+   "cleanup": true
+  },
+  {
+   "at": 0.478,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.281,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedEOXj3Z",
+   "cleanup": true
+  },
+  {
+   "at": 0.085,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedb7LYeM",
+   "cleanup": true
+  },
+  {
+   "at": 0.403,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedr1vGN8",
+   "cleanup": true
+  },
+  {
+   "at": 0.206,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedqPJ5ag",
+   "cleanup": true
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedh3hN5o",
+   "cleanup": true
+  },
+  {
+   "at": 0.492,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.328,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedaUnB26",
+   "cleanup": true
+  },
+  {
+   "at": 0.498,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.131,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedGaFM70",
+   "cleanup": true
+  },
+  {
+   "at": 0.495,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.449,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedaLwIWG",
+   "cleanup": true
+  },
+  {
+   "at": 0.501,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.253,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedQoyNtL",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedp6lA1v",
+   "cleanup": true
+  },
+  {
+   "at": 0.493,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.374,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedAmATGM",
+   "cleanup": true
+  },
+  {
+   "at": 0.177,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedmwL2aV",
+   "cleanup": true
+  },
+  {
+   "at": 0.495,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.16,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedkpf2kR",
+   "cleanup": true
+  },
+  {
+   "at": 0.495,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.478,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.501,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.281,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedbvzHwD",
+   "cleanup": true
+  },
+  {
+   "at": 0.085,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedLLmCPo",
+   "cleanup": true
+  },
+  {
+   "at": 0.494,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.403,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedIUM8b8",
+   "cleanup": true
+  },
+  {
+   "at": 0.206,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedkEU0NT",
+   "cleanup": true
+  },
+  {
+   "at": 0.009,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "big.txt\nsedFlI9p5",
+   "cleanup": true
+  },
+  {
+   "at": 0.16,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.495,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.478,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.281,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.085,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.403,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

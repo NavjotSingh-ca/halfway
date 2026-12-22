@@ -1,0 +1,346 @@
+{
+ "id": "git-clone",
+ "version": "git version 2.56.1",
+ "seconds": 0.36,
+ "writes": [
+  0,
+  0.34
+ ],
+ "again": {
+  "code": 128,
+  "right": true,
+  "says": "fatal: destination path 'app' already exists and is not an empty directory."
+ },
+ "kills": [
+  {
+   "at": 0.113,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.106,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.338,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.316,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.199,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.186,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.285,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.266,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.146,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.136,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.006,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.232,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.217,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.093,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.087,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.318,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.297,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "error: HEAD: badReferentName: points to invalid refname 'refs/heads/.invalid'",
+   "cleanup": true
+  },
+  {
+   "at": 0.113,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.106,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.316,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.199,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.186,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.06,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.285,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.266,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.146,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.113,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.106,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.338,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.316,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.199,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.186,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

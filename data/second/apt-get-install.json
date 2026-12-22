@@ -1,0 +1,296 @@
+{
+ "id": "apt-get-install",
+ "version": "apt 2.8.4 (amd64)",
+ "seconds": 2.22,
+ "writes": [
+  0,
+  2.22
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.688,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 100,
+   "right": false,
+   "result": "fails",
+   "says": "E: Could not get lock /var/lib/dpkg/lock. It is held by process 44858 (dpkg)\nE: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it?",
+   "wrong": "dpkg-query: no packages found matching cowsay\ncowsay",
+   "cleanup": true
+  },
+  {
+   "at": 0.688,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.059,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.059,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.211,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.211,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.364,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.364,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.735,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.735,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.888,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 100,
+   "right": false,
+   "result": "fails",
+   "says": "E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.",
+   "wrong": "The following packages are only half configured, probably due to problems\nconfiguring them the first time.  The configuration should be retried using\ndpkg --configure <package> or the configure menu option in dselect:\n fontconfig           generic font configuration library - support binaries",
+   "cleanup": true
+  },
+  {
+   "at": 0.888,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 100,
+   "right": false,
+   "result": "fails",
+   "says": "E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.",
+   "wrong": "cowsay",
+   "cleanup": true
+  },
+  {
+   "at": 0.04,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.04,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.411,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.411,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.564,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.564,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.935,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.935,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.688,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.688,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.059,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.059,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.211,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.211,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.364,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.364,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.735,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.735,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.688,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.688,
+   "signal": "KILL",
+   "cleanup_directly": false,
+   "cleanup_says": "ck>.\nE: Could not get lock /var/lib/dpkg/lock. It is held by process 53458 (dpkg)\nE: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it?\nE: Could not get lock /var/lib/dpkg/lock. It is held by process 53458 (dpkg)\nE: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it?\n\ndpkg-query: no packages found matching cowsay\ncowsay"
+  },
+  {
+   "at": 2.059,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.059,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.211,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.211,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

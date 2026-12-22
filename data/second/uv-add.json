@@ -1,0 +1,316 @@
+{
+ "id": "uv-add",
+ "version": "uv 0.14.0 (x86_64-unknown-linux-gnu)",
+ "seconds": 0.11,
+ "writes": [
+  0.05,
+  0.08
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.078,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "port_alternative_backends.py\nmissing scipy/special/tests/test_trig.py\nmissing scipy/special/tests/test_ufunc_signatures.py\nmissing scipy/special/tests/test_wright_bessel.py\nmissing scipy/special/tests/test_wrightomega.py\nmissing scipy/special/tests/test_zeta.py\nmissing scipy/version.py\n1069 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.065,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "pport_alternative_backends.py\nmissing scipy/special/tests/test_trig.py\nmissing scipy/special/tests/test_ufunc_signatures.py\nmissing scipy/special/tests/test_wright_bessel.py\nmissing scipy/special/tests/test_wrightomega.py\nmissing scipy/special/tests/test_zeta.py\nmissing scipy/version.py\n897 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.073,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "sts/test_matmul_toeplitz.py\nmissing scipy/linalg/tests/test_procrustes.py\nmissing scipy/linalg/tests/test_sketches.py\nmissing scipy/linalg/tests/test_solve_toeplitz.py\nmissing scipy/linalg/tests/test_solvers.py\nmissing scipy/linalg/tests/test_special_matrices.py\nmissing scipy/version.py\n387 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.046,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "e.py\nmissing scipy/stats/tests/test_rank.py\nmissing scipy/stats/tests/test_relative_risk.py\nmissing scipy/stats/tests/test_sampling.py\nmissing scipy/stats/tests/test_stats.py\nmissing scipy/stats/tests/test_survival.py\nmissing scipy/stats/tests/test_variation.py\nmissing scipy/version.py\n1327 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.002,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.047,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.073,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ytes-rf64.wav\nmissing scipy/io/tests/data/test-8000Hz-le-3ch-5S-24bit-rf64.wav\nmissing scipy/io/tests/data/test-8000Hz-le-4ch-9S-12bit.wav\nmissing scipy/io/tests/data/test-8000Hz-le-5ch-9S-5bit.wav\nmissing scipy/io/tests/data/various_compressed.sav\nmissing scipy/io/tests/test_fortran.py\n177 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "pport_alternative_backends.py\nmissing scipy/special/tests/test_trig.py\nmissing scipy/special/tests/test_ufunc_signatures.py\nmissing scipy/special/tests/test_wright_bessel.py\nmissing scipy/special/tests/test_wrightomega.py\nmissing scipy/special/tests/test_zeta.py\nmissing scipy/version.py\n754 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.055,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.076,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.063,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "port_alternative_backends.py\nmissing scipy/special/tests/test_trig.py\nmissing scipy/special/tests/test_ufunc_signatures.py\nmissing scipy/special/tests/test_wright_bessel.py\nmissing scipy/special/tests/test_wrightomega.py\nmissing scipy/special/tests/test_zeta.py\nmissing scipy/version.py\n1009 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.056,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.078,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.062,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "pport_alternative_backends.py\nmissing scipy/special/tests/test_trig.py\nmissing scipy/special/tests/test_ufunc_signatures.py\nmissing scipy/special/tests/test_wright_bessel.py\nmissing scipy/special/tests/test_wrightomega.py\nmissing scipy/special/tests/test_zeta.py\nmissing scipy/version.py\n935 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.065,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "pport_alternative_backends.py\nmissing scipy/special/tests/test_trig.py\nmissing scipy/special/tests/test_ufunc_signatures.py\nmissing scipy/special/tests/test_wright_bessel.py\nmissing scipy/special/tests/test_wrightomega.py\nmissing scipy/special/tests/test_zeta.py\nmissing scipy/version.py\n898 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.052,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.073,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "norm.py\nmissing scipy/sparse/linalg/tests/test_onenormest.py\nmissing scipy/sparse/linalg/tests/test_propack.py\nmissing scipy/sparse/linalg/tests/test_pydata_sparse.py\nmissing scipy/sparse/linalg/tests/test_special_sparse_arrays.py\nmissing scipy/sparse/spfuncs.py\nmissing scipy/version.py\n454 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.046,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.06,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.078,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.065,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

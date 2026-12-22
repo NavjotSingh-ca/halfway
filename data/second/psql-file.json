@@ -1,0 +1,370 @@
+{
+ "id": "psql-file",
+ "version": "psql (PostgreSQL) 16.16 (Ubuntu 16.16-1.pgdg24.04+1)",
+ "seconds": 0.31,
+ "writes": [
+  0,
+  0.31
+ ],
+ "again": {
+  "code": 0,
+  "right": false,
+  "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping"
+ },
+ "kills": [
+  {
+   "at": 0.097,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.097,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.172,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.172,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.246,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.246,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.126,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.126,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.006,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.006,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.2,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.2,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.08,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.08,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.274,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.274,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.154,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.154,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.097,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.097,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.172,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.172,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.246,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.246,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.126,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.126,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "psql:rows.sql:1: NOTICE:  relation \"t\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.097,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.097,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.172,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.172,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "id": "git-gc",
+ "version": "git version 2.56.1",
+ "seconds": 0.72,
+ "writes": [
+  0,
+  0.71
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.222,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.219,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.664,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": true,
+   "result": "refuses",
+   "says": "fatal: Unable to create 'git-gc/.git/objects/info/commit-graph.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.655,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.391,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-6f5e07510064fdec9e9bfab7c8ada3defdbb6763.idx\npack-6f5e07510064fdec9e9bfab7c8ada3defdbb6763.pack\npack-6f5e07510064fdec9e9bfab7c8ada3defdbb6763.rev\ntmp_pack_wZ56JX",
+   "cleanup": true
+  },
+  {
+   "at": 0.385,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-f5e86da0df91788465df48feae0c60d88aafdaa2.idx\npack-f5e86da0df91788465df48feae0c60d88aafdaa2.pack\npack-f5e86da0df91788465df48feae0c60d88aafdaa2.rev\ntmp_pack_g6kNDm",
+   "cleanup": true
+  },
+  {
+   "at": 0.117,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.116,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.56,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.552,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "638fd4691beeb55a98807f.idx\n.tmp-35431-pack-937e9fcb0f0c5848d8638fd4691beeb55a98807f.pack\n.tmp-35431-pack-937e9fcb0f0c5848d8638fd4691beeb55a98807f.rev\npack-937e9fcb0f0c5848d8638fd4691beeb55a98807f.idx\npack-937e9fcb0f0c5848d8638fd4691beeb55a98807f.pack\npack-937e9fcb0f0c5848d8638fd4691beeb55a98807f.rev",
+   "cleanup": true
+  },
+  {
+   "at": 0.286,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-ebb0d7d7a4e282f808c4423c6c87ee70a68d7afb.idx\npack-ebb0d7d7a4e282f808c4423c6c87ee70a68d7afb.pack\npack-ebb0d7d7a4e282f808c4423c6c87ee70a68d7afb.rev\ntmp_pack_LDfRVE",
+   "cleanup": true
+  },
+  {
+   "at": 0.282,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-295bd42cb3a6a9dacb8db646cf6b2da0b7f63f58.idx\npack-295bd42cb3a6a9dacb8db646cf6b2da0b7f63f58.pack\npack-295bd42cb3a6a9dacb8db646cf6b2da0b7f63f58.rev\ntmp_pack_jeaxW3",
+   "cleanup": true
+  },
+  {
+   "at": 0.013,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.013,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.455,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-d93722afb291f19a87b00bc7e8f33f7cca15cf2f.idx\npack-d93722afb291f19a87b00bc7e8f33f7cca15cf2f.pack\npack-d93722afb291f19a87b00bc7e8f33f7cca15cf2f.rev\ntmp_pack_x7gHxk",
+   "cleanup": true
+  },
+  {
+   "at": 0.449,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-46693aa976255b18cae3efb82a00fb86068dc79b.idx\npack-46693aa976255b18cae3efb82a00fb86068dc79b.pack\npack-46693aa976255b18cae3efb82a00fb86068dc79b.rev\ntmp_pack_YdeJYK",
+   "cleanup": true
+  },
+  {
+   "at": 0.182,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.179,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.624,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.615,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.222,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.219,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.664,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.655,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.391,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-2fb2370ab36e24469321819bb0c6bc9cafb9d208.idx\npack-2fb2370ab36e24469321819bb0c6bc9cafb9d208.pack\npack-2fb2370ab36e24469321819bb0c6bc9cafb9d208.rev\ntmp_pack_JF1zwz",
+   "cleanup": true
+  },
+  {
+   "at": 0.385,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-06948c0808da99636e65ae539267c4f24e350db9.idx\npack-06948c0808da99636e65ae539267c4f24e350db9.pack\npack-06948c0808da99636e65ae539267c4f24e350db9.rev\ntmp_pack_5uVZxP",
+   "cleanup": true
+  },
+  {
+   "at": 0.117,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.116,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.56,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.552,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-78c90a229f69ca74b61756cdc6478773684f7355.idx\npack-78c90a229f69ca74b61756cdc6478773684f7355.pack\npack-78c90a229f69ca74b61756cdc6478773684f7355.rev\ntmp_pack_K1zgOD",
+   "cleanup": true
+  },
+  {
+   "at": 0.222,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.219,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.664,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.655,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.391,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.385,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}
