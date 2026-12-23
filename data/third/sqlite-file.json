@@ -1,0 +1,376 @@
+{
+ "id": "sqlite-file",
+ "version": "3.45.1 2024-01-30 16:01:20 e876e51a0ed5c5b3126f52e532044363a014bc594cfefa87ffb5b82257ccalt1 (64-bit)",
+ "seconds": 6.06,
+ "writes": [
+  5.65,
+  5.66
+ ],
+ "again": {
+  "code": 0,
+  "right": false,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 1.879,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 3.31,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.653,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.995,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.65,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 4.741,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.656,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.426,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.652,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.11,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.648,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 3.857,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.541,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.973,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.657,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.088,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.204,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.635,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.319,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 4.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.879,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.626,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.657,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 3.31,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.653,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.995,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 4.741,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.426,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.11,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 5.648,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.879,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 5.651,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 5.657,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 3.31,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.995,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 4.741,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

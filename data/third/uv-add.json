@@ -1,0 +1,289 @@
+{
+ "id": "uv-add",
+ "version": "uv 0.14.0 (x86_64-unknown-linux-gnu)",
+ "seconds": 0.27,
+ "writes": [
+  0.15,
+  0.23
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.083,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.177,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.146,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.196,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.165,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.209,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.107,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.184,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.005,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.153,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.17,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.172,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "no RECORD or METADATA in scipy-1.16.2.dist-info\n1 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.131,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.092,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.199,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.053,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.168,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.083,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.177,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.044,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.165,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.209,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.216,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.005,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.153,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.068,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.029,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.083,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.228,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.146,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.107,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.005,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

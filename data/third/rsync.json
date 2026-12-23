@@ -1,0 +1,328 @@
+{
+ "id": "rsync",
+ "version": "rsync  version 3.2.8  protocol version 31",
+ "seconds": 0.12,
+ "writes": [
+  0.01,
+  0.07
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d1: .15.txt.Ih43Cd",
+   "cleanup": true
+  },
+  {
+   "at": 0.107,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d39: .23.txt.egWb0q",
+   "cleanup": true
+  },
+  {
+   "at": 0.069,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d8: .15.txt.6awK4k",
+   "cleanup": true
+  },
+  {
+   "at": 0.063,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d34: .12.txt.4KkB8u",
+   "cleanup": true
+  },
+  {
+   "at": 0.045,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d13: .24.txt.Sr7WP4",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d13: .34.txt.YCPcwP",
+   "cleanup": true
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d11: .2.txt.19KxSp",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d30: .3.txt.KHlu4Y",
+   "cleanup": true
+  },
+  {
+   "at": 0.046,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d24: .2.txt.fxsNYQ",
+   "cleanup": true
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d13: .6.txt.txzgMc",
+   "cleanup": true
+  },
+  {
+   "at": 0.002,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.073,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d3: .1.txt.pKIxpw",
+   "cleanup": true
+  },
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d15: .18.txt.jGWJSA",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d14: .27.txt.s54oVJ",
+   "cleanup": true
+  },
+  {
+   "at": 0.1,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "Only in tree/d3: .4.txt.Lt4uZB",
+   "cleanup": true
+  },
+  {
+   "at": 0.036,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.03,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.069,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.063,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.045,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.021,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.09,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.06,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.046,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.036,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.107,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.069,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.063,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.045,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

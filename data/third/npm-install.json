@@ -1,0 +1,292 @@
+{
+ "id": "npm-install",
+ "version": "12.2.3",
+ "seconds": 3.24,
+ "writes": [
+  1.25,
+  3.98
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 1.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.093,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "changed 1 package in 2s",
+   "wrong": "missing zod/src/v3/ZodError.ts\nmissing zod/src/v3/benchmarks/primitives.ts\nmissing zod/src/v3/benchmarks/realworld.ts\nmissing zod/src/v3/benchmarks/string.ts\nmissing zod/src/v3/benchmarks/union.ts\n125 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 3.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.784,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.767,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.739,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.531,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.694,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.531,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.385,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.295,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.34,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.059,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.295,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.059,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "added 35 packages, removed 23 packages, and changed 19 packages in 4s",
+   "wrong": "damaged accepts/HISTORY.md\nmissing accepts/README.md\ndamaged asynckit/bench.js\nmissing asynckit/index.js\nmissing asynckit/lib/abort.js\n83 problems 0 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.823,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.941,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.823,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.587,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.351,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.003,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.093,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.003,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.767,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.739,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.531,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.694,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.531,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 3.385,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.295,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.003,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.093,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 3.003,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.767,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.739,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.531,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

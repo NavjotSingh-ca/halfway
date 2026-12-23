@@ -1,0 +1,361 @@
+{
+ "id": "ffmpeg",
+ "version": "ffmpeg version 6.1.1-3ubuntu5",
+ "seconds": 2.94,
+ "writes": [
+  2.88,
+  2.89
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.91,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55e1e39677c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 1.603,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55f0e146f7c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 2.888,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d8814c17c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 0.482,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x557d09c537c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 2.884,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55a90762b7c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 2.296,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55a69c4707c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 1.175,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5642176907c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 0.053,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.867,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5581f07917c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 0.746,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55e38c42c7c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 1.439,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5560f7d107c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 0.318,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5584daf147c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 2.884,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 2.132,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5600390897c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 1.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55b5666d47c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 1.704,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55f8b25b37c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 0.583,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55ca666427c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 1.276,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x561de6c8b7c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 0.155,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x563452c1d7c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 2.883,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "[mov,mp4,m4a,3gp,3g2,mj2 @ 0x562f887eb7c0] moov atom not found\nout.mp4: Invalid data found when processing input",
+   "cleanup": true
+  },
+  {
+   "at": 0.91,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.482,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.296,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.175,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.053,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.867,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.889,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.746,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.885,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting\nError opening output file out.mp4.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 2.891,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.91,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.724,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.603,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.482,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.296,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.175,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "id": "git-worktree-add",
+ "version": "git version 2.43.0",
+ "seconds": 0.11,
+ "writes": [
+  0,
+  0.07
+ ],
+ "again": {
+  "code": 128,
+  "right": true,
+  "says": "fatal: '../git-worktree-add/w' already exists"
+ },
+ "kills": [
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.038,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.054,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.046,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.028,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.002,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.073,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.018,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.056,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.034,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: '../git-worktree-add/w' already exists",
+   "wrong": "fatal: bad object HEAD",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.021,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.064,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.062,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.038,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.011,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.054,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.046,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.028,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.064,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.062,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.038,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

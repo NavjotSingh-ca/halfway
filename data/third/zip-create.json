@@ -1,0 +1,343 @@
+{
+ "id": "zip-create",
+ "version": "This is Zip 3.0 (July 5th 2008), by Info-ZIP.",
+ "seconds": 0.37,
+ "writes": [
+  0.38,
+  0.39
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.115,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzi4n66D5",
+   "cleanup": true
+  },
+  {
+   "at": 0.344,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziVmCgZA",
+   "cleanup": true
+  },
+  {
+   "at": 0.202,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziYAstHx",
+   "cleanup": true
+  },
+  {
+   "at": 0.061,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziftF0nl",
+   "cleanup": true
+  },
+  {
+   "at": 0.379,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzi7Yfs7u",
+   "cleanup": true
+  },
+  {
+   "at": 0.29,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzixVCZGB",
+   "cleanup": true
+  },
+  {
+   "at": 0.385,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzihGaMpA",
+   "cleanup": true
+  },
+  {
+   "at": 0.148,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzifiOF6R",
+   "cleanup": true
+  },
+  {
+   "at": 0.381,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzil4xQ5p",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.377,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziVmyqrW",
+   "cleanup": true
+  },
+  {
+   "at": 0.236,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzivEeSjO",
+   "cleanup": true
+  },
+  {
+   "at": 0.383,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzifxkuC7",
+   "cleanup": true
+  },
+  {
+   "at": 0.094,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzieP59nv",
+   "cleanup": true
+  },
+  {
+   "at": 0.379,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziLogqTb",
+   "cleanup": true
+  },
+  {
+   "at": 0.323,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nzieEzl4s",
+   "cleanup": true
+  },
+  {
+   "at": 0.182,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziZf40vi",
+   "cleanup": true
+  },
+  {
+   "at": 0.382,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziKnVxKu",
+   "cleanup": true
+  },
+  {
+   "at": 0.04,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziGplorN",
+   "cleanup": true
+  },
+  {
+   "at": 0.378,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "No errors detected in compressed data of out.zip.\nout.zip\nziaR4HLJ",
+   "cleanup": true
+  },
+  {
+   "at": 0.115,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.38,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.344,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.386,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.202,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.382,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.061,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.379,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.29,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.385,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.115,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.38,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.344,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.386,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.202,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.382,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

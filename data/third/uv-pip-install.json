@@ -1,0 +1,325 @@
+{
+ "id": "uv-pip-install",
+ "version": "uv 0.14.0 (x86_64-unknown-linux-gnu)",
+ "seconds": 0.27,
+ "writes": [
+  0.13,
+  0.21
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.083,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.152,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.147,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "/US/Hawaii\nmissing pytz/zoneinfo/US/Indiana-Starke\nmissing pytz/zoneinfo/US/Michigan\nmissing pytz/zoneinfo/US/Mountain\nmissing pytz/zoneinfo/US/Pacific\nmissing pytz/zoneinfo/US/Samoa\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n37 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.171,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.14,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cannot import name 'version' from partially initialized module 'numpy' (most likely due to a circular import) (uv-pip-inst\nimport pandas ImportError(\"Unable to import required dependencies:\\nnumpy: cannot import name 'version' from partially initialized module 'numpy' (most likely due t\n739 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.107,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.159,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 2,
+   "right": false,
+   "result": "fails",
+   "says": "error: Failed to read `itsdangerous==2.2.0`\n  cause: Failed to read metadata from installed package `itsdangerous==2.2.0`\n  cause: failed to open file `uv-pip-install/v/lib/python3.13/site-packages/itsdangerous-2.2.0.dist-info/METADATA`: No such file or directory (os error 2)\n\nhint: `itsdangerous` (v2.2.0) was included because `flask` (v3.1.2) depends on `itsdangerous>=2.2.0`",
+   "wrong": "TADATA in itsdangerous-2.2.0.dist-info\nimport flask ModuleNotFoundError(\"No module named 'werkzeug'\")\nimport numpy ModuleNotFoundError(\"No module named 'numpy'\")\nimport requests ModuleNotFoundError(\"No module named 'requests'\")\nimport pandas ModuleNotFoundError(\"No module named 'pandas'\")\n5 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.005,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.128,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ssing pandas/tests/tools/__init__.py\nmissing pandas/tests/tools/test_to_datetime.py\nmissing pandas/tests/tools/test_to_numeric.py\nmissing pandas/tests/tools/test_to_time.py\nmissing pandas/tests/tools/test_to_timedelta.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n709 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.178,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.068,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.147,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "missing pandas/tests/tslibs/test_timedeltas.py\nmissing pandas/tests/tslibs/test_timezones.py\nmissing pandas/tests/tslibs/test_to_offset.py\nmissing pandas/tests/tslibs/test_tzconversion.py\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz'\")\n1497 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.234,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "/f2py/tests/test_return_integer.py\nmissing numpy/f2py/tests/test_return_real.py\nmissing numpy/f2py/tests/test_semicolon_split.py\nmissing numpy/f2py/tests/test_size.py\nmissing numpy/f2py/tests/test_string.py\nmissing numpy/f2py/tests/test_value_attrspec.py\nmissing numpy/f2py/tests/util.py\n117 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.197,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "as/tests/tslibs/test_strptime.py\nmissing pandas/tests/tslibs/test_timedeltas.py\nmissing pandas/tests/tslibs/test_timezones.py\nmissing pandas/tests/tslibs/test_to_offset.py\nmissing pandas/tests/tslibs/test_tzconversion.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n890 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.132,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "nterchange/__init__.py\nmissing pandas/tests/interchange/test_impl.py\nmissing pandas/tests/interchange/test_spec_conformance.py\nmissing pandas/tests/interchange/test_utils.py\nmissing pandas/tests/test_register_accessor.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n425 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.166,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.029,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.135,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ing_skew_kurt.py\nmissing pandas/tests/window/test_timeseries_window.py\nmissing pandas/tests/window/test_win_type.py\nmissing pandas/tseries/__init__.py\nmissing pandas/tseries/api.py\nmissing pandas/tseries/frequencies.py\nmissing pandas/tseries/holiday.py\nmissing pandas/tseries/offsets.py\n1462 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.092,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.083,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.152,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.201,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "core/shared_docs.py\nmissing pandas/core/tools/__init__.py\nmissing pandas/core/tools/datetimes.py\nmissing pandas/core/tools/numeric.py\nmissing pandas/core/tools/timedeltas.py\nmissing pandas/core/tools/times.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core.config_init'\")\n115 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.147,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.171,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "pandas/tests/io/xml/conftest.py\nmissing pandas/tests/io/xml/test_to_xml.py\nmissing pandas/tests/io/xml/test_xml.py\nmissing pandas/tests/io/xml/test_xml_dtypes.py\nmissing pandas/tests/test_register_accessor.py\nimport pandas AttributeError(\"module 'numpy' has no attribute '__version__'\")\n1337 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.044,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.14,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "_functions.py\nmissing pandas/tests/window/test_rolling_quantile.py\nmissing pandas/tests/window/test_rolling_skew_kurt.py\nmissing pandas/tests/window/test_timeseries_window.py\nmissing pandas/tests/window/test_win_type.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n1327 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.21,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "_functions.py\nmissing pandas/tests/window/test_rolling_quantile.py\nmissing pandas/tests/window/test_rolling_skew_kurt.py\nmissing pandas/tests/window/test_timeseries_window.py\nmissing pandas/tests/window/test_win_type.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n1258 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.19,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.107,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.083,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.152,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.201,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.147,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.14,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

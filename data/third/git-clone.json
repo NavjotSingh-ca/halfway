@@ -1,0 +1,346 @@
+{
+ "id": "git-clone",
+ "version": "git version 2.43.0",
+ "seconds": 0.37,
+ "writes": [
+  0.0,
+  0.33
+ ],
+ "again": {
+  "code": 128,
+  "right": true,
+  "says": "fatal: destination path 'app' already exists and is not an empty directory."
+ },
+ "kills": [
+  {
+   "at": 0.116,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.105,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.346,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.308,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.203,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.182,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.061,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.057,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.291,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.26,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.149,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.134,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "fatal: not a git repository (or any of the parent directories): .git",
+   "cleanup": true
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.237,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.212,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.095,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.086,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.325,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.289,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: destination path 'app' already exists and is not an empty directory.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.116,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.105,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.346,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.308,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.203,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.182,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.061,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.057,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.291,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.26,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.116,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.105,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.346,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.203,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.182,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.061,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

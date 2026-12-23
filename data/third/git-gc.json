@@ -1,0 +1,319 @@
+{
+ "id": "git-gc",
+ "version": "git version 2.43.0",
+ "seconds": 0.37,
+ "writes": [
+  0.0,
+  0.3
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.114,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.095,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.341,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.281,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.2,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "e6d307ad8dabf382cf1068.idx\n.tmp-19030-pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\n.tmp-19030-pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev",
+   "cleanup": true
+  },
+  {
+   "at": 0.166,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\ntmp_pack_79o84M",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.287,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.237,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "e6d307ad8dabf382cf1068.idx\n.tmp-20990-pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\n.tmp-20990-pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev",
+   "cleanup": true
+  },
+  {
+   "at": 0.147,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\ntmp_pack_RiQ9Nh",
+   "cleanup": true
+  },
+  {
+   "at": 0.122,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.234,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\ntmp_pack_ZyMQZi",
+   "cleanup": true
+  },
+  {
+   "at": 0.193,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\ntmp_pack_M6zNLK",
+   "cleanup": true
+  },
+  {
+   "at": 0.093,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.079,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.264,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\ntmp_pack_vlGhjk",
+   "cleanup": true
+  },
+  {
+   "at": 0.18,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\ntmp_pack_n1BQ1r",
+   "cleanup": true
+  },
+  {
+   "at": 0.114,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.095,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.281,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.2,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\ntmp_pack_UKd5Ih",
+   "cleanup": true
+  },
+  {
+   "at": 0.166,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.idx\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.pack\npack-8eddf59973e57ed61ce6d307ad8dabf382cf1068.rev\ntmp_pack_EAl0wQ",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.051,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.287,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.237,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-334a99662743256c94d40b63f56e068efe79d542.idx\npack-334a99662743256c94d40b63f56e068efe79d542.pack\npack-334a99662743256c94d40b63f56e068efe79d542.rev\ntmp_pack_mRhM5L",
+   "cleanup": true
+  },
+  {
+   "at": 0.147,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.114,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.095,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.281,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.2,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.166,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

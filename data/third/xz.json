@@ -1,0 +1,346 @@
+{
+ "id": "xz",
+ "version": "xz (XZ Utils) 5.4.5",
+ "seconds": 0.49,
+ "writes": [
+  0.43,
+  0.44
+ ],
+ "again": {
+  "code": 1,
+  "right": true,
+  "says": "xz: big.txt.xz: No such file or directory"
+ },
+ "kills": [
+  {
+   "at": 0.152,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.429,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.267,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.08,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.196,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.312,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.432,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.124,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.428,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.24,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.053,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.356,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.169,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.284,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.431,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 1,
+   "right": true,
+   "result": "refuses",
+   "says": "xz: big.txt.xz: No such file or directory",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.097,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.428,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.4,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.213,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "xz: big.txt: File exists",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.152,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.267,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.08,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.383,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.196,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.009,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.312,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.124,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.24,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.053,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.152,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.267,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.08,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.427,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.383,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.433,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

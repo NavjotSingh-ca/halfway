@@ -1,0 +1,343 @@
+{
+ "id": "make-redirect",
+ "version": "GNU Make 4.3",
+ "seconds": 0.37,
+ "writes": [
+  0.31,
+  0.32
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.114,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 71679, line 15000",
+   "cleanup": true
+  },
+  {
+   "at": 0.309,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.34,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.315,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 143358, line 30000",
+   "cleanup": true
+  },
+  {
+   "at": 0.2,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 95572, line 20000",
+   "cleanup": true
+  },
+  {
+   "at": 0.312,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.06,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 23893, line 5000",
+   "cleanup": true
+  },
+  {
+   "at": 0.308,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.287,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.314,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.147,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 71679, line 15000",
+   "cleanup": true
+  },
+  {
+   "at": 0.31,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt which is empty",
+   "cleanup": true
+  },
+  {
+   "at": 0.306,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 143358, line 30000",
+   "cleanup": true
+  },
+  {
+   "at": 0.233,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 119465, line 25000",
+   "cleanup": true
+  },
+  {
+   "at": 0.313,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.093,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 47786, line 10000",
+   "cleanup": true
+  },
+  {
+   "at": 0.309,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.32,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cmp: EOF on out.txt after byte 167251, line 35000",
+   "cleanup": true
+  },
+  {
+   "at": 0.315,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.114,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.309,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.34,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.315,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.2,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.312,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.06,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.308,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.287,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.314,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.114,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.309,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.34,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.315,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.2,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.312,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

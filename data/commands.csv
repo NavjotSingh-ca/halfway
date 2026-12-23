@@ -1,93 +1,104 @@
 id,command,version,verdict,kills,fine,silent,fails,leftovers,cleanup,warning
-npm-install,npm install,12.2.3,broken,60,49,11,0,0,rm -rf node_modules && npm install,
-npm-install-lockfile,"npm install, with a lock file",12.2.3,broken,60,44,16,0,0,rm -rf node_modules && npm install,
-npm-ci,npm ci,12.2.3,safe,60,60,0,0,0,,
-pnpm-install,pnpm install,12.30.1,leftovers,60,37,0,0,23,rm -rf node_modules && pnpm install,
-yarn-install,yarn install (Yarn 1),1.22.22,safe,60,60,0,0,0,,
-bun-install,bun install,1.5.0,safe,60,60,0,0,0,,
-npm-install-package,npm install <package> in a finished project,12.2.3,safe,60,60,0,0,0,,
-npm-install-global,npm install -g,12.2.3,safe,60,60,0,0,0,,
-npm-create-vite,npm create vite,12.2.3,broken,60,58,2,0,0,rm -rf <app> && npm create vite@latest <app>,Only if you have not changed anything in that folder yet.
-pip-install,pip install,26.2.1 and 26.3,safe,60,60,0,0,0,,
-pip-upgrade,pip install --upgrade,26.2.1 and 26.3,leftovers,60,34,0,0,26,"remove the package folder, its .dist-info folder and folders that start with ~ from site-packages, then run it again",
-uv-pip-install,uv pip install,0.14.0,broken,60,33,24,3,0,uv pip install --reinstall <same packages>,
-uv-sync,uv sync,0.14.0,broken,60,36,24,0,0,rm -rf .venv && uv sync,
-uv-add,uv add <package>,0.14.0,broken,60,50,10,0,0,rm -rf .venv && uv add <package>,
-poetry-install,poetry install,2.4.3 and 2.5.3,broken,60,55,5,0,0,"remove the virtual environment (rm -rf .venv, or poetry env remove --all), then poetry install",
-python-venv,python -m venv,3.13.18,broken,60,38,22,0,0,rm -rf <folder> && python3 -m venv <folder>,
-pipx-install,pipx install,1.4.3 and 1.16.7,broken,60,13,47,0,0,pipx install --force <package>,
+npm-install,npm install,12.2.3,broken,90,77,13,0,0,rm -rf node_modules && npm install,
+npm-install-lockfile,"npm install, with a lock file",12.2.3,broken,90,67,23,0,0,rm -rf node_modules && npm install,
+npm-ci,npm ci,12.2.3,safe,90,90,0,0,0,,
+pnpm-install,pnpm install,12.30.1,leftovers,90,59,0,0,31,rm -rf node_modules && pnpm install,
+yarn-install,yarn install (Yarn 1),1.22.22,safe,90,90,0,0,0,,
+bun-install,bun install,1.5.0,safe,90,90,0,0,0,,
+npm-install-package,npm install <package> in a finished project,12.2.3,safe,90,90,0,0,0,,
+npm-install-package-new,npm install <package> in a new project,12.2.3,broken,30,29,1,0,0,rm -rf node_modules && npm install <package>,
+npm-install-global,npm install -g,12.2.3,safe,90,90,0,0,0,,
+npm-create-vite,npm create vite,12.2.3,broken,90,87,3,0,0,rm -rf <app> && npm create vite@latest <app>,Only if you have not changed anything in that folder yet.
+pip-install,pip install,26.2.1 and 26.3,safe,90,90,0,0,0,,
+pip-upgrade,pip install --upgrade,26.2.1 and 26.3,leftovers,90,61,0,0,29,"remove the package folder, its .dist-info folder and folders that start with ~ from site-packages, then run it again",
+uv-pip-install,uv pip install,0.14.0,broken,90,50,36,4,0,uv pip install --reinstall <same packages>,
+uv-sync,uv sync,0.14.0,broken,90,58,32,0,0,rm -rf .venv && uv sync,
+uv-add,uv add <package>,0.14.0,broken,90,79,11,0,0,rm -rf .venv && uv add <package>,
+poetry-install,poetry install,2.4.3 and 2.5.3,broken,90,84,6,0,0,"remove the virtual environment (rm -rf .venv, or poetry env remove --all), then poetry install",
+python-venv,python -m venv,3.13.18,broken,90,63,27,0,0,rm -rf <folder> && python3 -m venv <folder>,
+pipx-install,pipx install,1.4.3 and 1.16.7,broken,90,16,74,0,0,pipx install --force <package>. If that fails too: pipx uninstall <package> && pipx install <package>,
 gem-install,gem install,3.6.9,safe,30,30,0,0,0,,
 bundle-install,bundle install,2.6.9,safe,30,30,0,0,0,,
 composer-install,composer install,2.7.1,stuck,30,25,0,2,3,rm -rf vendor && composer install,
 go-mod-download,go mod download,1.26.11,safe,30,30,0,0,0,,
-go-build,go build,1.24.7 and 1.26.11,safe,60,60,0,0,0,,
-cargo-build,cargo build,1.97.0 and 1.100.1,safe,60,60,0,0,0,,
-make-redirect,"make, with a recipe that writes using >",4.3,broken,60,33,27,0,0,"delete the file it was writing (or make clean), then make",
-make-c,"make, for a C program",4.3,broken,60,57,2,1,0,make clean && make,
-cmake-build,cmake --build,3.28.3 and 3.31.6,stuck,60,59,0,1,0,cmake --build <folder> --clean-first,
-ninja-build,ninja,1.11.1 and 1.13.2,safe,60,60,0,0,0,,
-tsc-incremental,tsc --incremental,7.1.2,safe,60,60,0,0,0,,
-vite-build,vite build,8.4.5,safe,60,60,0,0,0,,
+go-build,go build,1.24.7 and 1.26.11,safe,90,90,0,0,0,,
+cargo-build,cargo build,1.97.0 and 1.100.1,safe,90,90,0,0,0,,
+make-redirect,"make, with a recipe that writes using >",4.3,broken,90,44,46,0,0,"delete the file it was writing (or make clean), then make",
+make-c,"make, for a C program",4.3,broken,90,85,2,3,0,make clean && make,
+cmake-build,cmake --build,3.28.3 and 3.31.6,stuck,90,89,0,1,0,cmake --build <folder> --clean-first,
+ninja-build,ninja,1.11.1 and 1.13.2,safe,90,90,0,0,0,,
+tsc-incremental,tsc --incremental,7.1.2,safe,90,90,0,0,0,,
+vite-build,vite build,8.4.5,safe,90,90,0,0,0,,
 mvn-package,mvn package,3.10.2,broken,30,27,3,0,0,mvn clean package,
-git-clone,git clone,2.43.0 and 2.56.1,stuck,60,20,0,40,0,rm -rf <folder> && git clone <url>,
-git-checkout,git checkout <branch>,2.43.0 and 2.56.1,stuck,60,2,0,58,0,"find .git -name ""*.lock"" -delete && git reset --hard && git clean -fd && git checkout <branch>",This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.
-git-commit,git add and git commit,2.43.0 and 2.56.1,stuck,60,36,0,24,0,"find .git -name ""*.lock"" -delete , then add and commit again",Only when no other git command is still running in this folder.
-git-merge,git merge,2.43.0 and 2.56.1,stuck,59,15,0,44,0,"find .git -name ""*.lock"" -delete && git reset --hard && git clean -fd && git merge <branch>",This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.
-git-rebase,git rebase,2.43.0 and 2.56.1,stuck,60,0,0,60,0,"find .git -name ""*.lock"" -delete; git rebase --abort || rm -rf .git/rebase-merge; git checkout -f <branch> && git reset --hard <your last commit> && git clean -fd, then rebase again",This throws away changes you have not committed. Find your last commit with git reflog first. Only when no other git command is still running in this folder.
-git-stash,git stash,2.43.0 and 2.56.1,broken,60,17,11,32,0,"find .git -name ""*.lock"" -delete && git stash, then compare git stash list",Do not drop a stash before you have looked inside. Only when no other git command is still running in this folder.
-git-stash-pop,git stash pop,2.43.0 and 2.56.1,stuck,58,6,0,52,0,"find .git -name ""*.lock"" -delete && git reset --hard && git stash pop",Check with git stash list that the stash is still there before the reset. Only when no other git command is still running in this folder.
-git-reset-hard,git reset --hard,2.43.0 and 2.56.1,stuck,60,24,0,36,0,"find .git -name ""*.lock"" -delete && git reset --hard <commit>",This throws away changes you have not committed. Only when no other git command is still running in this folder.
-git-fetch,git fetch,2.43.0 and 2.56.1,stuck,60,59,0,1,0,"find .git -name ""*.lock"" -delete && git fetch",Only when no other git command is still running in this folder.
-git-pull,git pull,2.43.0 and 2.56.1,stuck,60,43,0,17,0,"find .git -name ""*.lock"" -delete && git reset --hard && git clean -fd && git pull",This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.
-git-gc,git gc,2.43.0 and 2.56.1,leftovers,60,45,0,0,15,"find .git -name ""*.lock"" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* && git gc",Only when no other git command is still running in this folder.
-git-worktree-add,git worktree add,2.43.0 and 2.56.1,stuck,59,23,0,36,0,git worktree remove -f -f <folder>; rm -rf <folder>; git worktree prune && git worktree add <folder> <branch>,
-git-submodule,git submodule update --init,2.43.0 and 2.56.1,broken,60,9,5,46,0,git submodule deinit -f --all; rm -rf .git/modules/<name> && git submodule update --init,This removes changes inside the submodule.
-psql-file,psql -f file.sql,16.15 and 16.16,broken,60,8,52,0,0,"drop and create the database, then load the file again",Dropping a database deletes everything in it.
-psql-file-transaction,psql -1 -f file.sql (one transaction),16.15 and 16.16,safe,59,59,0,0,0,,
-pg-dump,pg_dump > file,16.15 and 16.16,safe,60,60,0,0,0,,
-pg-restore,pg_restore,16.15 and 16.16,leftovers,60,11,0,0,49,"drop and create the database, then pg_restore again",Dropping a database deletes everything in it.
-create-index-concurrently,CREATE INDEX CONCURRENTLY IF NOT EXISTS,16.15 and 16.16,safe,60,60,0,0,0,,
-mysql-file,mysql < file.sql,8.0.46,broken,60,15,45,0,0,"drop and create the database, then load the file again",Dropping a database deletes everything in it.
-mysqldump,mysqldump > file,8.0.46,safe,60,60,0,0,0,,
-mysqldump-import,mysql < a file made by mysqldump,8.0.46,safe,60,60,0,0,0,,
-sqlite-file,sqlite3 < file.sql,3.45.1,broken,60,0,59,1,0,start again from an empty database (or your backup),Deleting the database file deletes everything in it.
-sqlite-file-transaction,sqlite3 < file.sql with BEGIN and COMMIT,3.45.1,safe,56,56,0,0,0,,
-sqlite-vacuum,sqlite3 VACUUM,3.45.1,safe,60,60,0,0,0,,
-redis-pipe,"redis-cli --pipe, adding to a list",7.0.15,broken,60,2,58,0,0,"delete the keys it was filling, then load them again",
-django-migrate-sqlite,"Django migrate, on SQLite",5.2.20,stuck,60,56,0,4,0,"if it says a table already exists: restore your backup, or remove that table by hand, then migrate",Make a copy of the database first.
-django-migrate-mysql,"Django migrate, on MySQL",5.2.20,stuck,60,42,0,18,0,"drop and create the database, or remove the tables of the half-done migration by hand, then migrate",Dropping a database deletes everything in it. Make a backup first.
-cp-r,cp -r folder new-name,9.4,broken,60,7,53,0,0,rm -rf <copy> && cp -r <folder> <copy>,
-cp-rt,cp -rT folder new-name,9.4,safe,60,60,0,0,0,,
-cp-n,cp -rn folder . (keep files that exist),9.4,broken,60,30,30,0,0,rm -rf <copy> && cp -r <folder> <copy>,
-cp-file,cp big-file new-name,9.4,safe,60,60,0,0,0,,
-mv-other-disk,mv folder to another disk,9.4,broken,59,3,53,0,3,"cp -aT <old> <new> && rm -rf <old>, and look for a second folder inside the new one",On the same disk mv is one step and can't stop halfway.
-rsync,rsync -a,3.2.8,leftovers,60,40,0,0,20,rsync -a --delete <from>/ <to>/,--delete also removes other files in the target folder that are not in the source.
-rsync-append,rsync --size-only --inplace,3.2.8,safe,60,60,0,0,0,,
-tar-extract,tar -xzf,1.35,safe,60,60,0,0,0,,
-tar-extract-k,tar -xzf --skip-old-files,1.35,broken,60,20,40,0,0,rm -rf <folder> && tar -xzf <file>,
-tar-create,tar -czf,1.35,safe,60,60,0,0,0,,
-zip-create,zip -r,3.0,leftovers,60,22,0,0,38,rm -f zi?????? and zip again,
-unzip,unzip,6.00,stuck,59,4,0,41,14,unzip -o <file>,
-unzip-o,unzip -o,6.00,safe,60,60,0,0,0,,
-unzip-n,unzip -n (keep files that exist),6.00,broken,60,15,45,0,0,unzip -o <file>,
-gzip,gzip file,1.12,stuck,57,19,0,38,0,gzip -f <file>,
-gunzip,gunzip file.gz,1.12,stuck,59,19,0,40,0,gunzip -f <file>.gz,
-zstd,zstd -d file.zst,1.5.5 and 1.6.0,stuck,59,2,0,57,0,zstd -d -f <file>,
-xz,xz -d file.xz,5.4.5,stuck,58,20,0,38,0,xz -d -f <file>,
-bunzip2,bunzip2 file.bz2,1.0.8,stuck,59,20,0,39,0,bunzip2 -f <file>,
-sed-i,sed -i,4.9,leftovers,44,0,0,0,44,rm -f sed?????? (the temporary file). First look whether the change is already in the file,
-append-loop,a loop that appends with >>,5.2.21,broken,39,0,39,0,0,"delete the file, then run the loop again",
-split,split -l,9.4,safe,60,60,0,0,0,,
-ffmpeg,ffmpeg,6.1.1,broken,60,8,52,0,0,ffmpeg -y <same options>,
-curl-o,curl -o,8.5.0,safe,60,60,0,0,0,,
-curl-continue,curl -C - -o (continue),8.5.0,safe,60,60,0,0,0,,
-wget,wget,1.21.4,broken,60,3,57,0,0,rm -f <file> <file>.1 && wget <url>,
-wget-continue,wget -c (continue),1.21.4,safe,60,60,0,0,0,,
-wget-nc,wget -nc (skip if it exists),1.21.4,broken,60,3,57,0,0,rm -f <file> && wget <url>,
-curl-tar,curl | tar -xz,8.5.0,safe,60,60,0,0,0,,
-test-or-download,test -f file || curl -o file,8.5.0,broken,60,4,56,0,0,"rm -f <file>, then download again",
-mkdir-or-extract,test -d folder || tar -xzf,1.35,broken,60,6,54,0,0,rm -rf <folder> && tar -xzf <file>,
-dpkg-install,dpkg -i,1.22.6,safe,60,60,0,0,0,,
+gradle-build,gradle build,8.14.3,safe,30,30,0,0,0,,
+git-clone,git clone,2.43.0 and 2.56.1,stuck,90,30,0,60,0,rm -rf <folder> && git clone <url>,
+git-checkout,git checkout <branch>,2.43.0 and 2.56.1,stuck,90,5,0,85,0,"find .git -name ""*.lock"" -delete && git reset --hard && git clean -fd && git checkout <branch>",This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.
+git-commit,git add and git commit,2.43.0 and 2.56.1,stuck,90,60,0,30,0,"find .git -name ""*.lock"" -delete , then add and commit again",Only when no other git command is still running in this folder.
+git-merge,git merge,2.43.0 and 2.56.1,stuck,89,19,0,70,0,"find .git -name ""*.lock"" -delete && git reset --hard && git clean -fd && git merge <branch>",This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.
+git-rebase,git rebase,2.43.0 and 2.56.1,stuck,90,0,0,90,0,"find .git -name ""*.lock"" -delete; git rebase --abort || rm -rf .git/rebase-merge; git checkout -f <branch> && git reset --hard <your last commit> && git clean -fd, then rebase again",This throws away changes you have not committed. Find your last commit with git reflog first. Only when no other git command is still running in this folder.
+git-stash,git stash,2.43.0 and 2.56.1,broken,90,19,19,52,0,"find .git -name ""*.lock"" -delete && git stash, then compare git stash list",Do not drop a stash before you have looked inside. Only when no other git command is still running in this folder.
+git-stash-pop,git stash pop,2.43.0 and 2.56.1,stuck,88,9,0,79,0,"find .git -name ""*.lock"" -delete && git reset --hard && git stash pop",Check with git stash list that the stash is still there before the reset. Only when no other git command is still running in this folder.
+git-reset-hard,git reset --hard,2.43.0 and 2.56.1,stuck,90,36,0,54,0,"find .git -name ""*.lock"" -delete && git reset --hard <commit>",This throws away changes you have not committed. Only when no other git command is still running in this folder.
+git-fetch,git fetch,2.43.0 and 2.56.1,stuck,90,89,0,1,0,"find .git -name ""*.lock"" -delete && git fetch",Only when no other git command is still running in this folder.
+git-pull,git pull,2.43.0 and 2.56.1,stuck,90,68,0,22,0,"find .git -name ""*.lock"" -delete && git reset --hard && git clean -fd && git pull",This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.
+git-cherry-pick,git cherry-pick,2.43.0,stuck,30,3,0,27,0,"find .git -name ""*.lock"" -delete; git cherry-pick --quit; git reset --hard <your last commit> && git clean -fd && git cherry-pick <commit>",This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.
+git-push,git push,2.43.0,safe,30,30,0,0,0,,
+git-gc,git gc,2.43.0 and 2.56.1,leftovers,90,64,0,0,26,"find .git -name ""*.lock"" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* && git gc",Only when no other git command is still running in this folder.
+git-worktree-add,git worktree add,2.43.0 and 2.56.1,stuck,89,35,0,54,0,git worktree remove -f -f <folder>; rm -rf <folder>; git worktree prune && git worktree add <folder> <branch>,
+git-submodule,git submodule update --init,2.43.0 and 2.56.1,broken,90,12,6,72,0,git submodule deinit -f --all; rm -rf .git/modules/<name> && git submodule update --init,This removes changes inside the submodule.
+psql-file,psql -f file.sql,16.15 and 16.16,broken,90,15,75,0,0,"drop and create the database, then load the file again","Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added."
+psql-file-transaction,psql -1 -f file.sql (one transaction),16.15 and 16.16,safe,89,89,0,0,0,,
+pg-dump,pg_dump > file,16.15 and 16.16,safe,90,90,0,0,0,,
+pg-restore,pg_restore,16.15,stuck,29,2,0,23,4,"drop and create the database, then pg_restore again","Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added."
+pg-restore-transaction,pg_restore -1 (one transaction),16.15,safe,30,30,0,0,0,,
+create-index-concurrently,"CREATE INDEX CONCURRENTLY IF NOT EXISTS, psql killed",16.15 and 16.16,safe,90,90,0,0,0,,
+create-index-cancel,"CREATE INDEX CONCURRENTLY IF NOT EXISTS, stopped with Ctrl-C",16.15,broken,30,2,28,0,0,"DROP INDEX IF EXISTS <name>, then create it again",
+mysql-file,mysql < file.sql,8.0.46,broken,90,20,70,0,0,"drop and create the database, then load the file again","Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added."
+mysqldump,mysqldump > file,8.0.46,safe,90,90,0,0,0,,
+mysqldump-import,mysql < a file made by mysqldump,8.0.46,safe,90,90,0,0,0,,
+sqlite-file,sqlite3 < file.sql,3.45.1,broken,90,0,89,1,0,start again from an empty database (or your backup),Deleting the database file deletes everything in it.
+sqlite-file-transaction,sqlite3 < file.sql with BEGIN and COMMIT,3.45.1,safe,83,83,0,0,0,,
+sqlite-vacuum,sqlite3 VACUUM,3.45.1,safe,90,90,0,0,0,,
+redis-pipe,"redis-cli --pipe, adding to a list",7.0.15,broken,90,3,87,0,0,"delete the keys it was filling, then load them again",
+django-migrate-sqlite,"Django migrate, on SQLite",5.2.20,stuck,90,85,0,5,0,"if it says a table already exists: restore your backup, or remove that table by hand, then migrate",Make a copy of the database first.
+django-migrate-mysql,"Django migrate, on MySQL",5.2.20,stuck,90,64,0,26,0,"drop and create the database, or remove the tables of the half-done migration by hand, then migrate",Dropping a database deletes everything in it. Make a backup first.
+django-migrate-postgres,"Django migrate, on PostgreSQL",5.2.20,stuck,60,59,0,1,0,"if it says a table already exists: drop and create the database, or look whether that migration is complete and mark it with migrate --fake <app> <migration>",Dropping a database deletes everything in it. Make a backup first.
+alembic-postgres,"alembic upgrade head, on PostgreSQL",1.20.1,safe,30,30,0,0,0,,
+alembic-mysql,"alembic upgrade head, on MySQL",1.20.1,stuck,30,15,0,15,0,"drop and create the database, or remove the tables of the half-done migration by hand, then upgrade",Dropping a database deletes everything in it. Make a backup first.
+cp-r,cp -r folder new-name,9.4,broken,90,9,81,0,0,rm -rf <copy> && cp -r <folder> <copy>,
+cp-rt,cp -rT folder new-name,9.4,safe,90,90,0,0,0,,
+cp-n,cp -rn folder . (keep files that exist),9.4,broken,90,45,45,0,0,rm -rf <copy> && cp -r <folder> <copy>,
+cp-file,cp big-file new-name,9.4,safe,85,85,0,0,0,,
+rm-rf,rm -rf folder,9.4,safe,30,30,0,0,0,,
+mv-other-disk,mv folder to another disk,9.4,broken,89,4,79,0,6,"cp -aT <old> <new> && rm -rf <old>, and look for a second folder inside the new one",On the same disk mv is one step and can't stop halfway.
+rsync,rsync -a,3.2.8,leftovers,90,56,0,0,34,rsync -a --delete <from>/ <to>/,--delete also removes other files in the target folder that are not in the source.
+rsync-append,rsync --size-only --inplace,3.2.8,safe,90,90,0,0,0,,
+tar-extract,tar -xzf,1.35,safe,90,90,0,0,0,,
+tar-extract-k,tar -xzf --skip-old-files,1.35,broken,90,27,63,0,0,rm -rf <folder> && tar -xzf <file>,
+tar-create,tar -czf,1.35,safe,90,90,0,0,0,,
+zip-create,zip -r,3.0,leftovers,90,33,0,0,57,rm -f zi?????? and zip again,
+unzip,unzip,6.00,stuck,89,5,0,64,20,unzip -o <file>,
+unzip-o,unzip -o,6.00,safe,90,90,0,0,0,,
+unzip-n,unzip -n (keep files that exist),6.00,broken,90,23,67,0,0,unzip -o <file>,
+gzip,gzip file,1.12,stuck,87,29,0,58,0,gzip -f <file>,
+gunzip,gunzip file.gz,1.12,stuck,88,28,0,60,0,gunzip -f <file>.gz,
+zstd,zstd -d file.zst,1.5.5 and 1.6.0,stuck,89,4,0,85,0,zstd -d -f <file>,
+xz,xz -d file.xz,5.4.5,stuck,87,30,0,57,0,xz -d -f <file>,
+bunzip2,bunzip2 file.bz2,1.0.8,stuck,89,30,0,59,0,bunzip2 -f <file>,
+sed-i,sed -i,4.9,leftovers,66,0,0,0,66,rm -f sed?????? (the temporary file). First look whether the change is already in the file,
+append-loop,a loop that appends with >>,5.2.21,broken,62,0,62,0,0,"delete the file, then run the loop again",
+split,split -l,9.4,safe,90,90,0,0,0,,
+ffmpeg,ffmpeg,6.1.1,broken,90,13,77,0,0,ffmpeg -y <same options>,
+curl-o,curl -o,8.5.0,safe,90,90,0,0,0,,
+curl-continue,curl -C - -o (continue),8.5.0,safe,90,90,0,0,0,,
+wget,wget,1.21.4,broken,90,4,86,0,0,rm -f <file> <file>.1 && wget <url>,
+wget-continue,wget -c (continue),1.21.4,safe,90,90,0,0,0,,
+wget-nc,wget -nc (skip if it exists),1.21.4,broken,90,4,86,0,0,rm -f <file> && wget <url>,
+wget-output,wget -O,1.21.4,safe,30,30,0,0,0,,
+curl-tar,curl | tar -xz,8.5.0,safe,90,90,0,0,0,,
+test-or-download,test -f file || curl -o file,8.5.0,broken,90,8,82,0,0,"rm -f <file>, then download again",
+mkdir-or-extract,test -d folder || tar -xzf,1.35,broken,90,8,82,0,0,rm -rf <folder> && tar -xzf <file>,
+dpkg-install,dpkg -i,1.22.6,safe,90,90,0,0,0,,
 apt-get-install,apt-get install -y,2.8.4,stuck,30,27,0,3,0,"dpkg --configure -a && apt-get install -f, then install again",
 docker-pull,docker pull,28.0.4,safe,30,30,0,0,0,,
 docker-build,docker build,28.0.4,safe,30,30,0,0,0,,

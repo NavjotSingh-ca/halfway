@@ -1,0 +1,370 @@
+{
+ "id": "git-stash",
+ "version": "git version 2.43.0",
+ "seconds": 1.07,
+ "writes": [
+  0.02,
+  1.03
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.331,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.332,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.99,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.571,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.175,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.185,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.809,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.423,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.038,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.662,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.271,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.276,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.931,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.9,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.523,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.514,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.116,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.129,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.775,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.331,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.332,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.99,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.583,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.571,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "",
+   "wrong": "index.lock",
+   "cleanup": true
+  },
+  {
+   "at": 0.175,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.185,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.835,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.809,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.427,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "2 stashes",
+   "cleanup": true
+  },
+  {
+   "at": 0.331,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.332,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.99,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.956,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.583,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.571,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

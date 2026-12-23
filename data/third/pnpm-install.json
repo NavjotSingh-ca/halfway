@@ -1,0 +1,310 @@
+{
+ "id": "pnpm-install",
+ "version": "12.30.1",
+ "seconds": 0.47,
+ "writes": [
+  0.15,
+  0.44
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.147,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.236,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "e is at: /root/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 80, reused 80, downloaded 0, added 80, done\nPackages: +80 (100% reused)\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n\n· 5 dependencies have newer versions: axios, date-fns, express and 2 more (see \"pnpm outdated\")\n\nDone in 380ms using pnpm v12.30.1",
+   "wrong": "0 problems 1 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.439,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.415,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.258,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "e is at: /root/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 80, reused 80, downloaded 0, added 80, done\nPackages: +80 (100% reused)\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n\n· 5 dependencies have newer versions: axios, date-fns, express and 2 more (see \"pnpm outdated\")\n\nDone in 547ms using pnpm v12.30.1",
+   "wrong": "0 problems 1 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.305,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.078,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.194,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.37,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "e is at: /root/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 80, reused 80, downloaded 0, added 80, done\nPackages: +80 (100% reused)\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n\n· 5 dependencies have newer versions: axios, date-fns, express and 2 more (see \"pnpm outdated\")\n\nDone in 366ms using pnpm v12.30.1",
+   "wrong": "0 problems 2 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.373,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.189,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.262,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "e is at: /root/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 80, reused 80, downloaded 0, added 80, done\nPackages: +80 (100% reused)\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n\n· 5 dependencies have newer versions: axios, date-fns, express and 2 more (see \"pnpm outdated\")\n\nDone in 600ms using pnpm v12.30.1",
+   "wrong": "0 problems 1 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.152,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "e is at: /root/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 80, reused 80, downloaded 0, added 80, done\nPackages: +80 (100% reused)\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n\n· 5 dependencies have newer versions: axios, date-fns, express and 2 more (see \"pnpm outdated\")\n\nDone in 377ms using pnpm v12.30.1",
+   "wrong": "0 problems 2 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.301,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.331,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.12,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.22,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "e is at: /root/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 80, reused 88, downloaded 0, added 80, done\nPackages: +80 (100% reused)\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n\n· 5 dependencies have newer versions: axios, date-fns, express and 2 more (see \"pnpm outdated\")\n\nDone in 471ms using pnpm v12.30.1",
+   "wrong": "0 problems 1 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.413,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "e is at: /root/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 80, reused 80, downloaded 0, added 80, done\nPackages: +80 (100% reused)\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n\n· 5 dependencies have newer versions: axios, date-fns, express and 2 more (see \"pnpm outdated\")\n\nDone in 574ms using pnpm v12.30.1",
+   "wrong": "0 problems 1 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.399,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.147,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.236,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.439,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.415,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "e is at: /root/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 80, reused 80, downloaded 0, added 80, done\nPackages: +80 (100% reused)\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n\n· 5 dependencies have newer versions: axios, date-fns, express and 2 more (see \"pnpm outdated\")\n\nDone in 308ms using pnpm v12.30.1",
+   "wrong": "0 problems 1 half-written copies left behind",
+   "cleanup": true
+  },
+  {
+   "at": 0.258,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.305,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.078,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.194,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.37,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.373,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.147,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.236,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.439,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.415,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.258,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.305,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

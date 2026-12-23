@@ -1,0 +1,310 @@
+{
+ "id": "uv-sync",
+ "version": "uv 0.14.0 (x86_64-unknown-linux-gnu)",
+ "seconds": 0.17,
+ "writes": [
+  0.01,
+  0.09
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.091,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "cannot import name 'version' from partially initialized module 'numpy' (most likely due to a circular import) (uv-sync/.ve\nimport pandas ImportError(\"Unable to import required dependencies:\\nnumpy: cannot import name 'version' from partially initialized module 'numpy' (most likely due t\n258 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.024,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.07,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "ssing pandas/tests/tools/__init__.py\nmissing pandas/tests/tools/test_to_datetime.py\nmissing pandas/tests/tools/test_to_numeric.py\nmissing pandas/tests/tools/test_to_time.py\nmissing pandas/tests/tools/test_to_timedelta.py\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n615 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.042,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.013,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.106,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "annot import name 'version' from partially initialized module 'numpy' (most likely due to a circular import) (uv-sync/.ve\nimport pandas ImportError(\"Unable to import required dependencies:\\nnumpy: cannot import name 'version' from partially initialized module 'numpy' (most likely due t\n1108 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.059,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.042,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "no RECORD or METADATA in python_dateutil-4.0.0.dist-info\nno RECORD or METADATA in flask-3.1.2.dist-info\n2 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.077,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "g pandas/tests/tslibs/test_timedeltas.py\nmissing pandas/tests/tslibs/test_timezones.py\nmissing pandas/tests/tslibs/test_to_offset.py\nmissing pandas/tests/tslibs/test_tzconversion.py\nmissing tzdata-2026.6.dist-info/WHEEL\nimport pandas ModuleNotFoundError(\"No module named 'pandas.core'\")\n1055 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.081,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "S/Hawaii\nmissing pytz/zoneinfo/US/Indiana-Starke\nmissing pytz/zoneinfo/US/Michigan\nmissing pytz/zoneinfo/US/Mountain\nmissing pytz/zoneinfo/US/Pacific\nmissing pytz/zoneinfo/US/Samoa\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n1274 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.048,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.018,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.052,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "S/Hawaii\nmissing pytz/zoneinfo/US/Indiana-Starke\nmissing pytz/zoneinfo/US/Michigan\nmissing pytz/zoneinfo/US/Mountain\nmissing pytz/zoneinfo/US/Pacific\nmissing pytz/zoneinfo/US/Samoa\nimport pandas ImportError(\"Unable to import required dependencies:\\npytz: No module named 'pytz.tzinfo'\")\n1186 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.154,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.081,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.091,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.052,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.027,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.024,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.07,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "jinja2/tests.py\nmissing jinja2/utils.py\nmissing jinja2/visitor.py\nimport flask ModuleNotFoundError(\"No module named 'jinja2'\")\nimport numpy ModuleNotFoundError(\"No module named 'numpy'\")\nimport pandas ImportError(\"Unable to import required dependencies:\\nnumpy: No module named 'numpy'\")\n924 problems",
+   "cleanup": true
+  },
+  {
+   "at": 0.066,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.081,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.091,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

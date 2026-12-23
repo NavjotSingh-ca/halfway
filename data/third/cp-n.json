@@ -1,0 +1,331 @@
+{
+ "id": "cp-n",
+ "version": "cp (GNU coreutils) 9.4",
+ "seconds": 0.07,
+ "writes": [
+  0.0,
+  0.06
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.057,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d30/38.txt and tree/d30/38.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.034,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d11/29.txt and tree/d11/29.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d12/6.txt and tree/d12/6.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.043,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d3/33.txt and tree/d3/33.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.04,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.017,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.017,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.054,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d30/31.txt and tree/d30/31.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.033,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d39/5.txt and tree/d39/5.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d1/11.txt and tree/d1/11.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d16/1.txt and tree/d16/1.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.009,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.045,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d29/14.txt and tree/d29/14.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.021,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d25/36.txt and tree/d25/36.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.037,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d15/3.txt and tree/d15/3.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.034,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d36/1.txt and tree/d36/1.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d12/17.txt and tree/d12/17.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.027,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d40/10.txt and tree/d40/10.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.001,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.003,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.04,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead",
+   "wrong": "Files tree/d4/33.txt and tree/d4/33.txt differ",
+   "cleanup": true
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.037,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.034,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

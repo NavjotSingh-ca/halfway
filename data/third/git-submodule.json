@@ -1,0 +1,367 @@
+{
+ "id": "git-submodule",
+ "version": "git version 2.43.0",
+ "seconds": 0.67,
+ "writes": [
+  0.08,
+  0.56
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.208,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.228,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.526,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.366,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.342,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.11,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.158,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.525,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.455,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.268,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.271,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.087,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.427,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.385,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.171,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.201,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.499,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.329,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.315,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.208,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.228,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.623,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.526,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: could not get a repository handle for submodule 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.366,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: could not get a repository handle for submodule 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.342,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.11,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.158,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to find current revision in submodule path 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.455,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: could not get a repository handle for submodule 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.268,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: could not get a repository handle for submodule 'sub'",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.208,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.228,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.526,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.366,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.342,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.11,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

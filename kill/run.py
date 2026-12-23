@@ -101,8 +101,9 @@ def test(t):
                     c,o,_=sh(t['fix'],d); g,go,_=sh(check,d); r['cleanup']=c==0 and g==0
                     if not r['cleanup']: r['cleanup_says']=tail(o+'\n'+go)
             out.append(r)
-    batch(signal.SIGKILL,KILLS); batch(signal.SIGTERM,TERMS)
-    if t['fix']: batch(signal.SIGKILL,DIRECT,True)
+    if t['sig']: batch(signal.Signals[t['sig']],KILLS+TERMS)                # this entry is about one kind of stop, such as Ctrl-C
+    else: batch(signal.SIGKILL,KILLS); batch(signal.SIGTERM,TERMS)
+    if t['fix']: batch(signal.Signals[t['sig'] or 'SIGKILL'],DIRECT,True)
     v=sh(t['version'],S)[1].strip().splitlines()
     res=dict(id=t['id'],version=v[0].strip() if v else '',seconds=round(took,2),writes=[round(x,2) for x in win],again=again,kills=out)
     os.makedirs(f'{ROOT}/data/{RUN}',exist_ok=True); json.dump(res,open(f'{ROOT}/data/{RUN}/{t["id"]}.json','w'),indent=1,ensure_ascii=False)

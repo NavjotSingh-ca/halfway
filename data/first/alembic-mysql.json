@@ -1,0 +1,331 @@
+{
+ "id": "alembic-mysql",
+ "version": "alembic 1.20.1",
+ "seconds": 1.77,
+ "writes": [
+  0.36,
+  0.43
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.549,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.377,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.645,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.421,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a2x0' already exists\")\n[SQL: \nCREATE TABLE a2x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.968,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a5x0' already exists\")\n[SQL: \nCREATE TABLE a5x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.394,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a1x0' already exists\")\n[SQL: \nCREATE TABLE a1x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.291,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.367,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 1.386,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.41,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.709,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a4x0' already exists\")\n[SQL: \nCREATE TABLE a4x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.384,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.032,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.357,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a1x0' already exists\")\n[SQL: \nCREATE TABLE a1x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.128,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a7x0' already exists\")\n[SQL: \nCREATE TABLE a7x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.4,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a2x0' already exists\")\n[SQL: \nCREATE TABLE a2x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.451,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.374,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a3x0' already exists\")\n[SQL: \nCREATE TABLE a3x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 1.546,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.417,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.549,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a1x0' already exists\")\n[SQL: \nCREATE TABLE a1x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.377,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.421,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a3x0' already exists\")\n[SQL: \nCREATE TABLE a3x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.394,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a2x0' already exists\")\n[SQL: \nCREATE TABLE a2x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.291,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.367,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a1x0' already exists\")\n[SQL: \nCREATE TABLE a1x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.41,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a4x0' already exists\")\n[SQL: \nCREATE TABLE a4x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.709,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a8x0' already exists\")\n[SQL: \nCREATE TABLE a8x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.384,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "/python3.13/site-packages/pymysql/err.py\", line 154, in raise_mysql_exception\n    raise errorclass(errno, errval, sqlstate=sqlstate)\nsqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1050, \"Table 'a2x0' already exists\")\n[SQL: \nCREATE TABLE a2x0 (\n\tid INTEGER NOT NULL AUTO_INCREMENT, \n\tn VARCHAR(20), \n\tPRIMARY KEY (id)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.032,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.549,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.377,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.421,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.394,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.291,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.367,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

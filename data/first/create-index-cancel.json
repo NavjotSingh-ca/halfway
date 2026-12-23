@@ -1,0 +1,370 @@
+{
+ "id": "create-index-cancel",
+ "version": "psql (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+ "seconds": 0.62,
+ "writes": [
+  0,
+  0.62
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "kills": [
+  {
+   "at": 0.193,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.193,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.578,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.578,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.34,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.34,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.102,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.102,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.249,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.249,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "INT",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.011,
+   "signal": "INT",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.397,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.397,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.158,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.158,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.544,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.306,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.306,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.068,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.453,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.453,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.215,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.215,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.362,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.362,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.124,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.124,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.509,
+   "signal": "INT",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "NOTICE:  relation \"ix\" already exists, skipping",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.193,
+   "signal": "INT",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.193,
+   "signal": "INT",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.34,
+   "signal": "INT",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.34,
+   "signal": "INT",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.102,
+   "signal": "INT",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.102,
+   "signal": "INT",
+   "cleanup_directly": true
+  }
+ ]
+}

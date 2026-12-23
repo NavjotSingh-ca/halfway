@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Turns the results in data/first and data/second into data/commands.json, data/commands.csv, the website in docs/, llms.txt and the numbers in README.md."""
+"""Turns the results in data/first, data/second and data/third into data/commands.json, data/commands.csv, the website in docs/, llms.txt and the numbers in README.md."""
 import csv,glob,html,json,os,re,shutil,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R); os.environ['ALL']='1'; sys.path.insert(0,'kill')
 from commands import T; from words import W
 REPO='https://github.com/NavjotSingh-ca/halfway'; SITE='https://navjotsingh-ca.github.io/halfway/'
-RUNS=[r for r in ('first','second') if os.path.isdir('data/'+r)]; WHERE={'first':'our computer','second':"GitHub's computers"}
+RUNS=[r for r in ('first','second','third') if os.path.isdir('data/'+r)]   # our computer, GitHub's computers, and a review that did many of them again
 def load(r,i):
     if not os.path.exists(f'data/{r}/{i}.json'): return None
     d=json.load(open(f'data/{r}/{i}.json'))
@@ -27,16 +27,16 @@ for t in T:
     out.append(dict(id=t['id'],tool=t['tool'],title=t['title'],group=t['group'],version=' and '.join(dict.fromkeys((re.search(r'\d+(\.\d+)+',d['version']) or [d['version']])[0] for _,d in runs)),verdict=v,verdict_text=V[v],tested=tested,
         by_run={r:{**{q:sum(x.get('result')==q for x in d['kills']) for q in ('fine','silent','fails','refuses','leftovers')}} for r,d in runs},
         not_repeatable=any(d['again']['code']==0 and not d['again']['right'] for _,d in runs),
-        why=w['why'],cleanup=w['cleanup'],cleanup_worked=[sum(tried),len(tried)] if tried else None,warning=w['warning'],better=w['better'],it_said=says[-300:],match=w['match'],order=list(W).index(t['id']),
+        why=w['why'],cleanup=w['cleanup'],cleanup_worked=[sum(tried),len(tried)] if tried else None,warning=w['warning'],better=w['better'],it_said=says[-300:],match=w['match'],like=w['like'],starts_clean=w['starts_clean'],order=list(W).index(t['id']),
         test=dict(command=t['cmd'],check=t['check'],cleanup=t['fix']),
         moments=[[round(x['at']/max(d['seconds'],.001),3),{'fine':0,'leftovers':1,'fails':2,'refuses':1,'silent':3}[x['result']]] for _,d in runs for x in d['kills'] if x.get('result','late')!='late']))
 order={'broken':0,'stuck':1,'leftovers':2,'safe':3}
 count={v:sum(c['verdict']==v for c in out) for v in V}
-both=[c for c in out if len(c['by_run'])==2]
-def ver(c,r): b=c['by_run'][r]; return 'broken' if b['silent'] else 'stuck' if b['fails'] else 'leftovers' if b['leftovers'] or b['refuses'] else 'safe'
-same=sum(ver(c,'first')==ver(c,'second') for c in both)
+both=[c for c in out if {'first','second'}<=set(c['by_run'])]; third=[c for c in both if 'third' in c['by_run']]
+def ver(c,*r): b={k:sum(c['by_run'][q][k] for q in r) for k in ('silent','fails','leftovers','refuses')}; return 'broken' if b['silent'] else 'stuck' if b['fails'] else 'leftovers' if b['leftovers'] or b['refuses'] else 'safe'
+same=sum(ver(c,'first')==ver(c,'second') for c in both); before=lambda c:ver(c,*[r for r in c['by_run'] if r!='third']); again=sum(ver(c,'third')==before(c) for c in third)
 kills=sum(c['tested']['kills'] for c in out); cl=[c['cleanup_worked'] for c in out if c['cleanup_worked']]
-meta=dict(name='Halfway',about='What commands leave behind when they are killed halfway, and whether running them again repairs it.',website=SITE,repository=REPO,license='CC0-1.0 (data), MIT (code)',measured_on='2026-12-22',commands=len(out),kills=kills,**count,tested_twice=len(both),same_verdict_twice=same,cleanup_worked=[sum(a for a,_ in cl),sum(b for _,b in cl)])
+meta=dict(name='Halfway',about='What commands leave behind when they are killed halfway, and whether running them again repairs it.',website=SITE,repository=REPO,license='CC0-1.0 (data), MIT (code)',measured_on='2026-12-22',commands=len(out),kills=kills,**count,tested_twice=len(both),same_verdict_twice=same,tested_in_review=len(third),once=sum(len(c['by_run'])==1 for c in out),same_verdict_in_review=again,cleanup_worked=[sum(a for a,_ in cl),sum(b for _,b in cl)])
 json.dump(dict(meta=meta,commands=out),open('data/commands.json','w'),indent=1,ensure_ascii=False); open('data/commands.json','a').write('\n')
 with open('data/commands.csv','w',newline='') as f:
     c=csv.writer(f,lineterminator='\n'); c.writerow('id command version verdict kills fine silent fails leftovers cleanup warning'.split())
@@ -81,9 +81,9 @@ if os.path.exists('README.md'):
     s=open('README.md').read()
     worst=sorted([c for c in out if c['verdict']=='broken'],key=lambda c:-c['tested']['silent']/c['tested']['kills'])
     tab='\n| Command | Second try says it worked, but the result is wrong |\n| --- | --- |\n'+'\n'.join(f'| `{c["title"].replace("|",chr(92)+"|")}` | {c["tested"]["silent"]} of {c["tested"]["kills"]} kills |' for c in worst)+'\n'
-    for k,v in dict(commands=len(out),kills=say(kills),broken=count['broken'],stuck=count['stuck'],leftovers=count['leftovers'],safe=count['safe'],both=len(both),same=same,cleanups=f"{say(meta['cleanup_worked'][0])} of {say(meta['cleanup_worked'][1])}",table=tab).items(): s=re.sub(rf'(<!--{k}-->).*?(<!--/-->)',lambda m:m[1]+str(v)+m[2],s,flags=re.S)
+    for k,v in dict(commands=len(out),kills=say(kills),broken=count['broken'],stuck=count['stuck'],leftovers=count['leftovers'],safe=count['safe'],both=len(both),same=same,review=len(third),once=sum(len(c['by_run'])==1 for c in out),again=again,cleanups=f"{say(meta['cleanup_worked'][0])} of {say(meta['cleanup_worked'][1])}",table=tab).items(): s=re.sub(rf'(<!--{k}-->).*?(<!--/-->)',lambda m:m[1]+str(v)+m[2],s,flags=re.S)
     open('README.md','w').write(s)
 print(meta)
 for c in out:
     if c['cleanup_worked'] and c['cleanup_worked'][0]<c['cleanup_worked'][1]: print('cleanup not always right:',c['id'],c['cleanup_worked'])
-    if len(c['by_run'])==2 and ver(c,'first')!=ver(c,'second'): print('other verdict:',c['id'],c['by_run'])
+    if c in both and ver(c,'first')!=ver(c,'second') or c in third and ver(c,'third')!=before(c): print('other verdict:',c['id'],c['by_run'])
