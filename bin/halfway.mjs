@@ -18,9 +18,9 @@ export function hook(input) {
   const r = input.tool_response, error = typeof input.error === "string" ? input.error : "";
   const killed = input.is_interrupt === true || (r && typeof r === "object" && r.interrupted === true) || /Command timed out after/i.test(error) || /^Exit code (137|143|124)\b/.test(error);
   if (!killed) return null;
-  const found = recognise(input.tool_input.command).filter((f) => f.command.verdict !== "safe");
+  const found = recognise(input.tool_input.command).filter((f) => f.verdict === "broken" || f.verdict === "stuck");
   if (!found.length) return null;
-  const context = `This command was stopped before it finished. Halfway has tested what that leaves behind.\n\n${found.map((f) => advice(f.command)).join("\n\n")}\n\nDo the cleanup before you run it again, and ask first if it could delete someone's work.`;
+  const context = `This command was stopped before it finished. Halfway has tested what that leaves behind.\n\n${found.map(advice).join("\n\n")}\n\n${/[;&|\n]/.test(input.tool_input.command) ? "If an earlier part of the line had already finished, it needs no cleanup. " : ""}Ask first if a cleanup could delete someone's work.`;
   return { hookSpecificOutput: { hookEventName: input.hook_event_name, additionalContext: context } };
 }
 
@@ -69,7 +69,7 @@ function serve() {
     for (const q of Array.isArray(m) ? m : [m]) {
       if (q === null || typeof q !== "object" || typeof q.method !== "string") { send({ id: q?.id ?? null, error: { code: -32600, message: "Invalid request" } }); continue; }
       if (q.id === undefined) continue;
-      try { send({ id: q.id, result: answer(q.method, q.params) }); } catch (e) { send({ id: q.id, error: { code: e.code ?? -32603, message: e.message, ...(e.data ? { data: e.data } : {}) } }); }
+      try { send({ id: q.id, result: answer(q.method, q.params ?? {}) }); } catch (e) { send({ id: q.id, error: { code: e.code ?? -32603, message: e.message, ...(e.data ? { data: e.data } : {}) } }); }
     }
   });
 }
@@ -84,7 +84,7 @@ const USAGE = `Halfway ${VERSION}: what ${meta.commands} commands leave behind w
 
   --json    print JSON
 
-Exit code: 0 safe to run again, 1 clean up first, 3 not tested.
+Exit code: 0 safe to run again, 1 read this before you run it again, 3 not tested.
 ${meta.website}`;
 async function main(argv) {
   const json = argv.includes("--json"), args = argv.filter((a) => a !== "--json"), [first] = args;
@@ -94,8 +94,8 @@ async function main(argv) {
   if (!first || ["help", "--help", "-h"].includes(first)) return show({ text: USAGE, data: meta });
   if (first === "--version" || first === "-v") return show({ text: VERSION, data: { version: VERSION } });
   if (first === "list" && args.length < 3) { if (args[1] && !["broken", "stuck", "leftovers", "safe"].includes(args[1])) throw new Error("Choose from: broken, stuck, leftovers, safe"); return show(list(args[1])); }
-  const own = args.length === 1 && commands.find((c) => c.id === first), r = own ? { text: advice(own), data: [{ text: first, command: own }] } : look(args.join(" "));
-  show(r, !r.data.length ? 3 : r.data.some((f) => f.command.verdict !== "safe") ? 1 : 0);
+  const own = args.length === 1 && commands.find((c) => c.id === first), r = own ? { text: advice(own), data: [{ text: first, command: own, as: "tested", verdict: own.verdict }] } : look(args.join(" "));
+  show(r, !r.data.length ? 3 : r.data.some((f) => f.verdict === "broken" || f.verdict === "stuck") ? 1 : 0);
 }
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   process.stdout.on("error", (e) => { if (e.code === "EPIPE") process.exit(0); });

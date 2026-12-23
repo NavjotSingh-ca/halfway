@@ -1,6 +1,6 @@
 # Halfway
 
-> What commands leave behind when they are killed halfway, and whether running them again repairs it. 93 commands, killed 5,254 times.
+> What commands leave behind when they are killed halfway, and whether running them again repairs it. 104 commands, killed 8,048 times.
 
 Data: https://navjotsingh-ca.github.io/halfway/commands.json
 MCP server: npx -y github:NavjotSingh-ca/halfway mcp
@@ -9,20 +9,22 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 
 - npm install: rm -rf node_modules && npm install
 - npm install, with a lock file: rm -rf node_modules && npm install
+- npm install <package> in a new project: rm -rf node_modules && npm install <package>
 - npm create vite: rm -rf <app> && npm create vite@latest <app> (careful: Only if you have not changed anything in that folder yet.)
 - uv pip install: uv pip install --reinstall <same packages>
 - uv sync: rm -rf .venv && uv sync
 - uv add <package>: rm -rf .venv && uv add <package>
 - poetry install: remove the virtual environment (rm -rf .venv, or poetry env remove --all), then poetry install
 - python -m venv: rm -rf <folder> && python3 -m venv <folder>
-- pipx install: pipx install --force <package>
+- pipx install: pipx install --force <package>. If that fails too: pipx uninstall <package> && pipx install <package>
 - make, with a recipe that writes using >: delete the file it was writing (or make clean), then make
 - make, for a C program: make clean && make
 - mvn package: mvn clean package
 - git stash: find .git -name "*.lock" -delete && git stash, then compare git stash list (careful: Do not drop a stash before you have looked inside. Only when no other git command is still running in this folder.)
 - git submodule update --init: git submodule deinit -f --all; rm -rf .git/modules/<name> && git submodule update --init (careful: This removes changes inside the submodule.)
-- psql -f file.sql: drop and create the database, then load the file again (careful: Dropping a database deletes everything in it.)
-- mysql < file.sql: drop and create the database, then load the file again (careful: Dropping a database deletes everything in it.)
+- psql -f file.sql: drop and create the database, then load the file again (careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.)
+- CREATE INDEX CONCURRENTLY IF NOT EXISTS, stopped with Ctrl-C: DROP INDEX IF EXISTS <name>, then create it again
+- mysql < file.sql: drop and create the database, then load the file again (careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.)
 - sqlite3 < file.sql: start again from an empty database (or your backup) (careful: Deleting the database file deletes everything in it.)
 - redis-cli --pipe, adding to a list: delete the keys it was filling, then load them again
 - cp -r folder new-name: rm -rf <copy> && cp -r <folder> <copy>
@@ -50,9 +52,13 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - git reset --hard: find .git -name "*.lock" -delete && git reset --hard <commit> (careful: This throws away changes you have not committed. Only when no other git command is still running in this folder.)
 - git fetch: find .git -name "*.lock" -delete && git fetch (careful: Only when no other git command is still running in this folder.)
 - git pull: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git pull (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
+- git cherry-pick: find .git -name "*.lock" -delete; git cherry-pick --quit; git reset --hard <your last commit> && git clean -fd && git cherry-pick <commit> (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
 - git worktree add: git worktree remove -f -f <folder>; rm -rf <folder>; git worktree prune && git worktree add <folder> <branch>
+- pg_restore: drop and create the database, then pg_restore again (careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.)
 - Django migrate, on SQLite: if it says a table already exists: restore your backup, or remove that table by hand, then migrate (careful: Make a copy of the database first.)
 - Django migrate, on MySQL: drop and create the database, or remove the tables of the half-done migration by hand, then migrate (careful: Dropping a database deletes everything in it. Make a backup first.)
+- Django migrate, on PostgreSQL: if it says a table already exists: drop and create the database, or look whether that migration is complete and mark it with migrate --fake <app> <migration> (careful: Dropping a database deletes everything in it. Make a backup first.)
+- alembic upgrade head, on MySQL: drop and create the database, or remove the tables of the half-done migration by hand, then upgrade (careful: Dropping a database deletes everything in it. Make a backup first.)
 - unzip: unzip -o <file>
 - gzip file: gzip -f <file>
 - gunzip file.gz: gunzip -f <file>.gz
@@ -66,7 +72,6 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - pnpm install: rm -rf node_modules && pnpm install
 - pip install --upgrade: remove the package folder, its .dist-info folder and folders that start with ~ from site-packages, then run it again
 - git gc: find .git -name "*.lock" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* && git gc (careful: Only when no other git command is still running in this folder.)
-- pg_restore: drop and create the database, then pg_restore again (careful: Dropping a database deletes everything in it.)
 - rsync -a: rsync -a --delete <from>/ <to>/ (careful: --delete also removes other files in the target folder that are not in the source.)
 - zip -r: rm -f zi?????? and zip again
 - sed -i: rm -f sed?????? (the temporary file). First look whether the change is already in the file
@@ -87,15 +92,20 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - ninja
 - tsc --incremental
 - vite build
+- gradle build
+- git push
 - psql -1 -f file.sql (one transaction)
 - pg_dump > file
-- CREATE INDEX CONCURRENTLY IF NOT EXISTS
+- pg_restore -1 (one transaction)
+- CREATE INDEX CONCURRENTLY IF NOT EXISTS, psql killed
 - mysqldump > file
 - mysql < a file made by mysqldump
 - sqlite3 < file.sql with BEGIN and COMMIT
 - sqlite3 VACUUM
+- alembic upgrade head, on PostgreSQL
 - cp -rT folder new-name
 - cp big-file new-name
+- rm -rf folder
 - rsync --size-only --inplace
 - tar -xzf
 - tar -czf
@@ -104,6 +114,7 @@ MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 - curl -o
 - curl -C - -o (continue)
 - wget -c (continue)
+- wget -O
 - curl | tar -xz
 - dpkg -i
 - docker pull
