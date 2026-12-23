@@ -72,7 +72,7 @@ star=next((c for c in out if c['id']=='npm-install'),out[0])
 for a,b in dict(SECTIONS=secs,REPO=REPO,SITE=SITE,STAR=strip(star),COMMANDS=str(len(out)),KILLS=say(kills),BROKEN=str(count['broken']),STUCK=str(count['stuck']),SAMELINE=f'{same} of {len(both)} commands got the same verdict on two different computers.' if both else '').items(): page=page.replace('{{'+a+'}}',b)
 shutil.rmtree('docs',ignore_errors=True); os.makedirs('docs')
 open('docs/index.html','w').write(page); open('docs/.nojekyll','w').close()
-for f in ('style.css','look.js','text.woff2','code.woff2','icon.svg'): shutil.copy('site/'+f,'docs/')
+for f in ('style.css','look.js','text.woff2','code.woff2','icon.svg','share.png'): shutil.copy('site/'+f,'docs/')
 shutil.copy('bin/know.js','docs/'); shutil.copy('data/commands.json','docs/')
 txt=f"# Halfway\n\n> {meta['about']} {len(out)} commands, killed {say(kills)} times.\n\nData: {SITE}commands.json\nMCP server: npx -y github:NavjotSingh-ca/halfway mcp\n\n"
 for v,(h,_) in H.items(): txt+=f'## {h}\n\n'+'\n'.join(f'- {c["title"]}'+('' if v=='safe' else f': {c["cleanup"]}'+(f' (careful: {c["warning"]})' if c['warning'] else '')) for c in out if c['verdict']==v)+'\n\n'
