@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "halfway",
   "display_name": "Halfway",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "What commands leave behind when they are killed halfway, and whether running them again repairs it.",
   "long_description": "Ask this when a command was killed, timed out or lost its connection, before running it again. Some commands then report success while files are missing or rows are there twice. Every answer comes from killing the command many times and checking the result. Works offline and runs nothing itself.",
   "author": {

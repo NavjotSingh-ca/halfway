@@ -1,6 +1,6 @@
 {
   "name": "halfway",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "What commands leave behind when they are killed halfway, and whether running them again repairs it. Command line tool, MCP server, Claude Code hook and data.",
   "keywords": [
     "mcp",

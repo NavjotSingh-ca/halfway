@@ -90,6 +90,23 @@ Most commands were tested twice, once on our computer and once on GitHub's. Of <
 
 `python3 kill/run.py npm-install` runs one test. Use a computer you can throw away. The results of every single kill are in [`data/`](data): `first` from our computer, `second` from GitHub's, `third` from the review.
 
+## Works well with
+
+Three tools for AI agents, for three different moments. Each works alone.
+
+| Tool | When | What it does |
+| --- | --- | --- |
+| [homebound](https://github.com/NavjotSingh-ca/homebound) | before a command runs | It says no if the command would change files outside your project. |
+| [Real Limits](https://github.com/NavjotSingh-ca/real-limits) | while you design or debug | It knows the sizes and times at which 112 programs really stop. |
+
+In Claude Code you get them from the same list:
+
+```
+claude plugin install homebound@halfway
+claude plugin install real-limits@halfway
+```
+
+
 ## Related
 
 [CLI Agent Spec](https://github.com/cli-agent-spec/cli-agent-spec.github.io) is for people who build command line tools. [doover](https://github.com/CaydenChik/doover) can undo commands that an agent ran.

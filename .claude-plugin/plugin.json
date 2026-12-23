@@ -1,7 +1,7 @@
 {
   "name": "halfway",
   "description": "When a command is killed or times out, tells Claude what it leaves behind and which cleanup was tested.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Navjot Singh",
     "url": "https://github.com/NavjotSingh-ca"
