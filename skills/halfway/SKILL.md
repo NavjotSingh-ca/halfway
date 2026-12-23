@@ -14,8 +14,9 @@ A command that was killed can leave half-written files. The second try often say
    npx -y github:NavjotSingh-ca/halfway "npm install"
    ```
 
-   Exit code 0: safe to run again. 1: clean up first. 3: not tested.
+   Exit code 0: safe to run again. 1: read what it says first. 3: not tested.
+   The first line says what to do: just run it again, run it again and clean up only if it fails, or clean up first.
 2. Read the "Careful" line. Some cleanups delete work that is not committed, or a whole database. Ask before you do that.
-3. Clean up, run it again, and check the result itself, not only the exit code.
+3. Clean up if it says so, run it again, and check the result itself, not only the exit code.
 
 If the command was not tested: look for half-written files, lock files and rows that are there twice, or start again in an empty folder.
