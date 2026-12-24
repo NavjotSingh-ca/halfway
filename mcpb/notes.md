@@ -1,9 +1,9 @@
-**Fixed: some answers said "safe" when it was not.** `npm install --no-audit`, `mysql db < file.sql`, `cp -R` and others written in a slightly different way now get the right answer.
+**Safer cleanups.** The cleanups for `git checkout`, `merge`, `pull`, `rebase`, `cherry-pick` and `stash pop` no longer throw away work that is not committed: it goes into a stash. The ones for `cp`, `tar --skip-old-files` and `git submodule` delete less. Every cleanup that deletes or overwrites something now says so above the command.
 
-**Corrected: `pg_restore`.** It said that a second try repairs the result. It does not: with several tables, most second tries failed and some rows were there twice.
+**Nothing to paste by accident.** Words between the commands now stand behind a `#`. Before, a few cleanups had plain words in the same line as `rm`.
 
-**11 new commands**, such as `git push`, `git cherry-pick`, `rm -rf`, `gradle build`, `alembic upgrade`, and `CREATE INDEX CONCURRENTLY` stopped with Ctrl-C.
+**Fixed: "safe" for commands that were not tested in that form.** For example `wget -nc`, `cp -u`, `unzip -u`, `curl -X POST -o`, `pip install --target` and `npm ci && ./deploy.sh`. The answer is now "not tested", or the right warning.
 
-**The first line says what to do:** run it again, run it again and clean up only if it fails, or clean up first.
+**Fixed: wrong matches,** such as `make-release.sh` for `make`, `git checkout file.txt` for a branch, and `rm -rf app/node_modules && npm install` for a clean start.
 
-83 commands were killed and checked again: 80 got the same verdict, and for the other 3 the bad moment is rare.
+17 commands were killed and checked again with the new cleanups. All 104 got the same verdict as before.

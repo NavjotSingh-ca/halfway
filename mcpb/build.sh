@@ -4,4 +4,4 @@ set -eu
 cd "$(dirname "$0")/.."
 d=$(mktemp -d) && mkdir "$d/data"
 cp -r bin package.json LICENSE "$d/" && cp data/commands.json "$d/data/" && cp mcpb/manifest.json mcpb/icon.png "$d/"
-npx -y @anthropic-ai/mcpb@latest pack "$d" "$PWD/halfway.mcpb"
+npx -y @anthropic-ai/mcpb@2.1.2 pack "$d" "$PWD/halfway.mcpb"
