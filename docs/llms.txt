@@ -1,80 +1,367 @@
 # Halfway
 
-> What commands leave behind when they are killed halfway, and whether running them again repairs it. 104 commands, killed 8,048 times.
+> What commands leave behind when they are killed halfway, and whether running them again repairs it. 104 commands, killed 8,558 times.
 
 Data: https://navjotsingh-ca.github.io/halfway/commands.json
 MCP server: npx -y github:NavjotSingh-ca/halfway mcp
 
 ## Says it worked, but it is wrong
 
-- npm install: rm -rf node_modules && npm install
-- npm install, with a lock file: rm -rf node_modules && npm install
-- npm install <package> in a new project: rm -rf node_modules && npm install <package>
-- npm create vite: rm -rf <app> && npm create vite@latest <app> (careful: Only if you have not changed anything in that folder yet.)
-- uv pip install: uv pip install --reinstall <same packages>
-- uv sync: rm -rf .venv && uv sync
-- uv add <package>: rm -rf .venv && uv add <package>
-- poetry install: remove the virtual environment (rm -rf .venv, or poetry env remove --all), then poetry install
-- python -m venv: rm -rf <folder> && python3 -m venv <folder>
-- pipx install: pipx install --force <package>. If that fails too: pipx uninstall <package> && pipx install <package>
-- make, with a recipe that writes using >: delete the file it was writing (or make clean), then make
-- make, for a C program: make clean && make
-- mvn package: mvn clean package
-- git stash: find .git -name "*.lock" -delete && git stash, then compare git stash list (careful: Do not drop a stash before you have looked inside. Only when no other git command is still running in this folder.)
-- git submodule update --init: git submodule deinit -f --all; rm -rf .git/modules/<name> && git submodule update --init (careful: This removes changes inside the submodule.)
-- psql -f file.sql: drop and create the database, then load the file again (careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.)
-- CREATE INDEX CONCURRENTLY IF NOT EXISTS, stopped with Ctrl-C: DROP INDEX IF EXISTS <name>, then create it again
-- mysql < file.sql: drop and create the database, then load the file again (careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.)
-- sqlite3 < file.sql: start again from an empty database (or your backup) (careful: Deleting the database file deletes everything in it.)
-- redis-cli --pipe, adding to a list: delete the keys it was filling, then load them again
-- cp -r folder new-name: rm -rf <copy> && cp -r <folder> <copy>
-- cp -rn folder . (keep files that exist): rm -rf <copy> && cp -r <folder> <copy>
-- mv folder to another disk: cp -aT <old> <new> && rm -rf <old>, and look for a second folder inside the new one (careful: On the same disk mv is one step and can't stop halfway.)
-- tar -xzf --skip-old-files: rm -rf <folder> && tar -xzf <file>
-- unzip -n (keep files that exist): unzip -o <file>
-- a loop that appends with >>: delete the file, then run the loop again
-- ffmpeg: ffmpeg -y <same options>
-- wget: rm -f <file> <file>.1 && wget <url>
-- wget -nc (skip if it exists): rm -f <file> && wget <url>
-- test -f file || curl -o file: rm -f <file>, then download again
-- test -d folder || tar -xzf: rm -rf <folder> && tar -xzf <file>
+- npm install
+  Careful: The cleanup deletes node_modules. All packages are installed again, but changes you made in there by hand are gone.
+
+      rm -rf node_modules && npm install
+
+- npm install, with a lock file
+  Careful: The cleanup deletes node_modules. All packages are installed again, but changes you made in there by hand are gone.
+
+      rm -rf node_modules && npm install
+
+- npm install <package> in a new project
+  Careful: The cleanup deletes node_modules. All packages are installed again, but changes you made in there by hand are gone.
+
+      rm -rf node_modules && npm install <package>
+
+- npm create vite
+  Careful: The cleanup deletes the whole folder. Only do it if this command made that folder and nobody has worked in it since.
+
+      rm -rf <app> && npm create vite@latest <app>
+
+- uv pip install
+
+      uv pip install --reinstall <same packages>
+
+- uv sync
+  Careful: The cleanup deletes the virtual environment. Packages that you added to it by hand are gone too.
+
+      rm -rf .venv && uv sync
+
+- uv add <package>
+  Careful: The cleanup deletes the virtual environment. Packages that you added to it by hand are gone too.
+
+      rm -rf .venv && uv add <package>
+
+- poetry install
+  Careful: The cleanup deletes the virtual environment. Packages that you added to it by hand are gone too.
+
+      # If the virtual environment is in the project:
+      rm -rf .venv && poetry install
+      # If it is somewhere else:
+      poetry env remove --all && poetry install
+
+- python -m venv
+  Careful: The cleanup deletes the virtual environment. Packages that you added to it by hand are gone too.
+
+      rm -rf <folder> && python3 -m venv <folder>
+
+- pipx install
+
+      pipx install --force <package>
+      # If that fails too:
+      pipx uninstall <package>; pipx install <package>
+
+- make, with a recipe that writes using >
+  Careful: Only delete a file that make can make again.
+
+      # Delete the file that make was writing, or run make clean if the Makefile has it. Then run make again.
+
+- make, for a C program
+  Careful: make clean deletes what make has built. Look in the Makefile if you are not sure what it does.
+
+      make clean && make
+
+- mvn package
+  Careful: The cleanup deletes the target folder. Maven makes it again.
+
+      mvn clean package
+
+- git stash
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree. If there are two new stashes, the older one has everything. Do not drop a stash before you have looked inside.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git stash
+      git stash list
+
+- git submodule update --init
+  Careful: The cleanup deletes the submodule with everything in it, also your changes and commits that you have not pushed.
+
+      git submodule deinit -f <path>; rm -rf .git/modules/<name> && git submodule update --init <path>
+
+- psql -f file.sql
+  Careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.
+
+      # Drop and create the database, then load the file again.
+      # If the database had other data: remove only the rows and tables that the first try added.
+
+- CREATE INDEX CONCURRENTLY IF NOT EXISTS, stopped with Ctrl-C
+  Careful: Only drop the index when indisvalid is f. When it is t, the index is fine.
+
+      -- Look first if the index is broken. f means it is.
+      SELECT indisvalid FROM pg_index WHERE indexrelid = '<name>'::regclass;
+      DROP INDEX IF EXISTS <name>;
+      -- Then create it again.
+
+- mysql < file.sql
+  Careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.
+
+      # Drop and create the database, then load the file again.
+      # If the database had other data: remove only the rows and tables that the first try added.
+
+- sqlite3 < file.sql
+  Careful: Deleting the database file deletes everything in it.
+
+      # Start again from an empty database, or from your backup.
+
+- redis-cli --pipe, adding to a list
+  Careful: If these keys had other data before, that is gone too.
+
+      # Delete the keys it was filling, then load them again.
+
+- cp -r folder new-name
+  Careful: The cleanup writes over files with the same name. If you changed one of them, keep a copy.
+
+      cp -r <folder>/. <copy>
+      # If you already ran it twice, there is a second copy inside the copy. Look at it, then delete that one.
+
+- cp -rn folder . (keep files that exist)
+  Careful: The cleanup also writes over files that were there before, the ones that -n wanted to keep. Look for differences first with diff -rq.
+
+      # The same command without -n:
+      cp -r <folder> .
+
+- mv folder to another disk
+  Careful: Only for a folder that goes to another disk. On the same disk mv is one step and can't stop halfway. The cleanup deletes the old folder after everything was copied: look first that both names are right.
+
+      cp -aT <old> <new> && rm -rf <old>
+      # If you already ran it twice, the rest of the old folder is now inside the new one, with its old name. Then that is the old one here.
+
+- tar -xzf --skip-old-files
+  Careful: The cleanup writes over files with the same name. If you changed one of them, keep a copy. That is what --skip-old-files was for.
+
+      # The same command without --skip-old-files:
+      tar -xzf <file>
+
+- unzip -n (keep files that exist)
+  Careful: The cleanup writes over files with the same name. If you changed one of them, keep a copy. That is what -n was for.
+
+      unzip -o <file>
+
+- a loop that appends with >>
+  Careful: Deleting the file also deletes the lines that were in it before the loop.
+
+      # If the loop made the file: delete the file, then run the loop again.
+      # If the file had lines before: remove only the new lines at the end, then run the loop again.
+
+- ffmpeg
+  Careful: -y writes over the output file without asking.
+
+      ffmpeg -y <same options>
+
+- wget
+  Careful: Only delete files that this download made. If you had an older file with that name, it is gone too.
+
+      rm -f <file> <file>.1 && wget <url>
+
+- wget -nc (skip if it exists)
+  Careful: Only delete the file that this download made.
+
+      rm -f <file> && wget <url>
+
+- test -f file || curl -o file
+  Careful: Only delete the file that this download made.
+
+      rm -f <file>
+      # Then run the whole line again.
+
+- test -d folder || tar -xzf
+  Careful: The cleanup deletes the whole folder. Only do it if this line made that folder and nobody has worked in it since.
+
+      rm -rf <folder>
+      # Then run the whole line again.
+
 
 ## Fails until you clean up
 
-- composer install: rm -rf vendor && composer install
-- cmake --build: cmake --build <folder> --clean-first
-- git clone: rm -rf <folder> && git clone <url>
-- git checkout <branch>: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git checkout <branch> (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
-- git add and git commit: find .git -name "*.lock" -delete , then add and commit again (careful: Only when no other git command is still running in this folder.)
-- git merge: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git merge <branch> (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
-- git rebase: find .git -name "*.lock" -delete; git rebase --abort || rm -rf .git/rebase-merge; git checkout -f <branch> && git reset --hard <your last commit> && git clean -fd, then rebase again (careful: This throws away changes you have not committed. Find your last commit with git reflog first. Only when no other git command is still running in this folder.)
-- git stash pop: find .git -name "*.lock" -delete && git reset --hard && git stash pop (careful: Check with git stash list that the stash is still there before the reset. Only when no other git command is still running in this folder.)
-- git reset --hard: find .git -name "*.lock" -delete && git reset --hard <commit> (careful: This throws away changes you have not committed. Only when no other git command is still running in this folder.)
-- git fetch: find .git -name "*.lock" -delete && git fetch (careful: Only when no other git command is still running in this folder.)
-- git pull: find .git -name "*.lock" -delete && git reset --hard && git clean -fd && git pull (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
-- git cherry-pick: find .git -name "*.lock" -delete; git cherry-pick --quit; git reset --hard <your last commit> && git clean -fd && git cherry-pick <commit> (careful: This throws away changes you have not committed. It also deletes files git does not know. Only when no other git command is still running in this folder.)
-- git worktree add: git worktree remove -f -f <folder>; rm -rf <folder>; git worktree prune && git worktree add <folder> <branch>
-- pg_restore: drop and create the database, then pg_restore again (careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.)
-- Django migrate, on SQLite: if it says a table already exists: restore your backup, or remove that table by hand, then migrate (careful: Make a copy of the database first.)
-- Django migrate, on MySQL: drop and create the database, or remove the tables of the half-done migration by hand, then migrate (careful: Dropping a database deletes everything in it. Make a backup first.)
-- Django migrate, on PostgreSQL: if it says a table already exists: drop and create the database, or look whether that migration is complete and mark it with migrate --fake <app> <migration> (careful: Dropping a database deletes everything in it. Make a backup first.)
-- alembic upgrade head, on MySQL: drop and create the database, or remove the tables of the half-done migration by hand, then upgrade (careful: Dropping a database deletes everything in it. Make a backup first.)
-- unzip: unzip -o <file>
-- gzip file: gzip -f <file>
-- gunzip file.gz: gunzip -f <file>.gz
-- zstd -d file.zst: zstd -d -f <file>
-- xz -d file.xz: xz -d -f <file>
-- bunzip2 file.bz2: bunzip2 -f <file>
-- apt-get install -y: dpkg --configure -a && apt-get install -f, then install again
+- composer install
+  Careful: The cleanup deletes vendor. All packages are installed again, but changes you made in there by hand are gone.
+
+      rm -rf vendor && composer install
+
+- cmake --build
+
+      cmake --build <folder> --clean-first
+
+- git clone
+  Careful: The cleanup deletes the whole folder. Only do it if this git clone made that folder and nobody has worked in it since.
+
+      rm -rf <folder> && git clone <url>
+
+- git checkout <branch>
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree. Your uncommitted changes and new files are not thrown away: they go into a stash, mixed with files of the half-done command. Look in it before you drop it.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git stash -u && git checkout <branch>
+
+- git add and git commit
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete
+      # Then add and commit again.
+
+- git merge
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree. Your uncommitted changes and new files are not thrown away: they go into a stash, mixed with files of the half-done command. Look in it before you drop it.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git stash -u && git merge <branch>
+
+- git rebase
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree. Your uncommitted changes and new files are not thrown away: they go into a stash, mixed with files of the half-done command. Look in it before you drop it.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git stash -u && { git rebase --abort || git rebase --quit || rm -rf .git/rebase-merge; }
+      git checkout <your branch> && git rebase <other branch>
+
+- git stash pop
+  Careful: Look at git stash list first. If the stash you wanted is not at the top, stop: then it was already put back. Clean up only when no other git command is running in this repository, also not in another worktree. Nothing is thrown away: what was in the folder goes into another stash.
+
+      s=$(git rev-parse "stash@{0}") && find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git stash -u && git stash apply $s
+      # Your old stash is still in git stash list. Drop it when everything is back.
+
+- git reset --hard
+  Careful: The cleanup throws away changes you have not committed, as the command itself does. Clean up only when no other git command is running in this repository, also not in another worktree.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git reset --hard <commit>
+
+- git fetch
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git fetch
+
+- git pull
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree. Your uncommitted changes and new files are not thrown away: they go into a stash, mixed with files of the half-done command. Look in it before you drop it.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git stash -u && git pull
+
+- git cherry-pick
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree. Your uncommitted changes and new files are not thrown away: they go into a stash, mixed with files of the half-done command. Look in it before you drop it.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete && git stash -u; git cherry-pick --quit
+      # Look with git log if the commit is already there. If it is not:
+      git cherry-pick <commit>
+
+- git worktree add
+  Careful: The cleanup deletes the whole folder. Only do it if this command made that folder and nobody has worked in it since.
+
+      git worktree remove -f -f <folder>; rm -rf <folder>; git worktree prune && git worktree add <folder> <branch>
+
+- pg_restore
+  Careful: Dropping a database deletes everything in it. If it holds other data too, remove only what the first try added.
+
+      # Drop and create the database, then run pg_restore again.
+      # If the database had other data: remove only the rows and tables that the first try added.
+
+- Django migrate, on SQLite
+  Careful: Make a copy of the database first. Removing a table deletes everything in it.
+
+      # If it says that a table already exists: put your backup back, or remove that table by hand.
+      # Then migrate again.
+
+- Django migrate, on MySQL
+  Careful: Dropping a database deletes everything in it. Make a backup first.
+
+      # Remove the tables of the half-done migration by hand.
+      # Or, if nothing else is in the database: drop and create the database.
+      # Then migrate again.
+
+- Django migrate, on PostgreSQL
+  Careful: Dropping a database deletes everything in it. Make a backup first. Never use --fake for a migration that is not complete.
+
+      # If it says that a table already exists, look if that migration is complete.
+      # If it is, mark it as done:
+      python manage.py migrate --fake <app> <migration>
+      # If it is not, and nothing else is in the database: drop and create the database, then migrate.
+
+- alembic upgrade head, on MySQL
+  Careful: Dropping a database deletes everything in it. Make a backup first.
+
+      # Remove the tables of the half-done migration by hand.
+      # Or, if nothing else is in the database: drop and create the database.
+      # Then upgrade again.
+
+- unzip
+  Careful: The cleanup writes over files with the same name. If you changed one of them, keep a copy.
+
+      unzip -o <file>
+
+- gzip file
+  Careful: The cleanup writes over the .gz file. If there was one before the first try, keep a copy.
+
+      gzip -f <file>
+
+- gunzip file.gz
+  Careful: The cleanup writes over the unpacked file. If it was there before the first try, keep a copy. The .gz file is not touched until the end.
+
+      gunzip -f <file>.gz
+
+- zstd -d file.zst
+  Careful: The cleanup writes over the unpacked file. If it was there before the first try, keep a copy. The .zst file is not touched until the end.
+
+      zstd -d -f <file>
+
+- xz -d file.xz
+  Careful: The cleanup writes over the unpacked file. If it was there before the first try, keep a copy. The .xz file is not touched until the end.
+
+      xz -d -f <file>
+
+- bunzip2 file.bz2
+  Careful: The cleanup writes over the unpacked file. If it was there before the first try, keep a copy. The .bz2 file is not touched until the end.
+
+      bunzip2 -f <file>
+
+- apt-get install -y
+  Careful: Wait for the other program first. Without waiting, this cleanup failed 1 of 9 times. And apt-get install -f can remove packages: read what it says before you say yes.
+
+      # Wait until this shows nothing. The dpkg that apt had started can still be busy:
+      pgrep -x "dpkg|apt|apt-get"
+      dpkg --configure -a && apt-get install -f
+      # Then install again.
+
 
 ## Right, but not clean
 
-- pnpm install: rm -rf node_modules && pnpm install
-- pip install --upgrade: remove the package folder, its .dist-info folder and folders that start with ~ from site-packages, then run it again
-- git gc: find .git -name "*.lock" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* && git gc (careful: Only when no other git command is still running in this folder.)
-- rsync -a: rsync -a --delete <from>/ <to>/ (careful: --delete also removes other files in the target folder that are not in the source.)
-- zip -r: rm -f zi?????? and zip again
-- sed -i: rm -f sed?????? (the temporary file). First look whether the change is already in the file
+- pnpm install
+  Careful: The cleanup deletes node_modules. All packages are installed again, but changes you made in there by hand are gone.
+
+      rm -rf node_modules && pnpm install
+
+- pip install --upgrade
+  Careful: Write the names of those folders in full and in quotes. A loose ~ means your whole home folder.
+
+      # You can leave it: pip repaired the new version, the old folders only take space.
+      # To clean up, delete the package folder, its .dist-info folder and the folders that start with ~ from site-packages. Then run it again.
+
+- git gc
+  Careful: Clean up only when no other git command is running in this repository, also not in another worktree. It would delete files that the other one is still writing.
+
+      find "$(git rev-parse --git-dir)" -name "*.lock" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* && git gc
+
+- rsync -a
+  Careful: --delete removes everything in the target folder that is not in the source, also files of your own.
+
+      # You can leave it: the files are right after the second try. To see what the cleanup would delete:
+      rsync -a -n -v --delete <from>/ <to>/
+      # Only if that list is right:
+      rsync -a --delete <from>/ <to>/
+
+- zip -r
+  Careful: Do not delete everything that starts with zi: a file of your own, such as zipcodes, can look the same.
+
+      # The temporary file is called zi and 6 random letters. Look for it, delete it by its name, and zip again.
+      ls -l zi??????
+
+- sed -i
+  Careful: Do not delete everything that starts with sed: a file of your own, such as sed-notes, can look the same.
+
+      # Look first if the change is already in the file.
+      # The temporary file is called sed and 6 random letters. Look for it and delete it by its name.
+      ls -l sed??????
+
 
 ## Safe to run again
 

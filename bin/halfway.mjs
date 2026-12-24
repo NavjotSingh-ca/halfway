@@ -10,7 +10,7 @@ import { know } from "./know.js";
 const DATA = JSON.parse(readFileSync(new URL("../data/commands.json", import.meta.url), "utf8"));
 const { version: VERSION } = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
 const { meta, commands } = DATA;
-const { recognise, advice, look, list } = know(DATA);
+const { study, advice, look, list } = know(DATA);
 
 // ---- Claude Code hook: speaks up only when a command was killed -------------------------------------
 export function hook(input) {
@@ -18,7 +18,7 @@ export function hook(input) {
   const r = input.tool_response, error = typeof input.error === "string" ? input.error : "";
   const killed = input.is_interrupt === true || (r && typeof r === "object" && r.interrupted === true) || /Command timed out after/i.test(error) || /^Exit code (137|143|124)\b/.test(error);
   if (!killed) return null;
-  const found = recognise(input.tool_input.command).filter((f) => f.verdict === "broken" || f.verdict === "stuck");
+  const found = study(input.tool_input.command).found.filter((f) => f.verdict === "broken" || f.verdict === "stuck");
   if (!found.length) return null;
   const context = `This command was stopped before it finished. Halfway has tested what that leaves behind.\n\n${found.map(advice).join("\n\n")}\n\n${/[;&|\n]/.test(input.tool_input.command) ? "If an earlier part of the line had already finished, it needs no cleanup. " : ""}Ask first if a cleanup could delete someone's work.`;
   return { hookSpecificOutput: { hookEventName: input.hook_event_name, additionalContext: context } };
@@ -84,18 +84,20 @@ const USAGE = `Halfway ${VERSION}: what ${meta.commands} commands leave behind w
 
   --json    print JSON
 
-Exit code: 0 safe to run again, 1 read this before you run it again, 3 not tested.
+Exit code: 0 safe to run again, 1 read this before you run it again, 3 not tested (or a part of the line).
 ${meta.website}`;
 async function main(argv) {
-  const json = argv.includes("--json"), args = argv.filter((a) => a !== "--json"), [first] = args;
+  const json = argv.includes("--json"), args = argv.filter((a) => a !== "--json");
+  if (args[0] === "--") args.shift();
   const show = ({ text, data }, code = 0) => { process.stdout.write((json ? JSON.stringify(data, null, 1) : text) + "\n"); process.exitCode = code; };
+  const [first] = args;
   if (first === "mcp") return serve();
   if (first === "hook") { let raw = ""; for await (const c of process.stdin) raw += c; let out = null; try { out = hook(JSON.parse(raw)); } catch { /* a hook must never get in the way */ } if (out) process.stdout.write(JSON.stringify(out) + "\n"); return; }
-  if (!first || ["help", "--help", "-h"].includes(first)) return show({ text: USAGE, data: meta });
+  if (first === undefined || ["help", "--help", "-h"].includes(first)) return show({ text: USAGE, data: meta });
   if (first === "--version" || first === "-v") return show({ text: VERSION, data: { version: VERSION } });
   if (first === "list" && args.length < 3) { if (args[1] && !["broken", "stuck", "leftovers", "safe"].includes(args[1])) throw new Error("Choose from: broken, stuck, leftovers, safe"); return show(list(args[1])); }
-  const own = args.length === 1 && commands.find((c) => c.id === first), r = own ? { text: advice(own), data: [{ text: first, command: own, as: "tested", verdict: own.verdict }] } : look(args.join(" "));
-  show(r, !r.data.length ? 3 : r.data.some((f) => f.verdict === "broken" || f.verdict === "stuck") ? 1 : 0);
+  const own = args.length === 1 && commands.find((c) => c.id === first), r = own ? { text: advice(own), data: [{ text: first, command: own, as: "tested", verdict: own.verdict }], safe: ["safe", "leftovers"].includes(own.verdict) && !own.not_repeatable, care: true } : look(args.join(" "));
+  show(r, r.safe ? 0 : r.care ? 1 : 3);
 }
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   process.stdout.on("error", (e) => { if (e.code === "EPIPE") process.exit(0); });
