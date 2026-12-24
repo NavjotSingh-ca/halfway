@@ -18,9 +18,9 @@ export function hook(input) {
   const r = input.tool_response, error = typeof input.error === "string" ? input.error : "";
   const killed = input.is_interrupt === true || (r && typeof r === "object" && r.interrupted === true) || /Command timed out after/i.test(error) || /^Exit code (137|143|124)\b/.test(error);
   if (!killed) return null;
-  const found = study(input.tool_input.command).found.filter((f) => f.verdict === "broken" || f.verdict === "stuck");
-  if (!found.length) return null;
-  const context = `This command was stopped before it finished. Halfway has tested what that leaves behind.\n\n${found.map(advice).join("\n\n")}\n\n${/[;&|\n]/.test(input.tool_input.command) ? "If an earlier part of the line had already finished, it needs no cleanup. " : ""}Ask first if a cleanup could delete someone's work.`;
+  const all = study(input.tool_input.command), found = all.found.filter((f) => f.verdict === "broken" || f.verdict === "stuck");
+  if (!found.length && !all.trap) return null;
+  const context = `This command was stopped before it finished. Halfway has tested what that leaves behind.\n\n${(all.trap ? [all.trap] : []).concat(found.map(advice)).join("\n\n")}\n\n${/[;&|\n]/.test(input.tool_input.command) ? "If an earlier part of the line had already finished, it needs no cleanup. " : ""}Ask first if a cleanup could delete someone's work.`;
   return { hookSpecificOutput: { hookEventName: input.hook_event_name, additionalContext: context } };
 }
 

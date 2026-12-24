@@ -139,11 +139,23 @@ function guards(all) {
 const HARMLESS = /^(cd|pushd|popd|echo|printf|true|false|:|pwd|ls|cat|head|tail|e?grep|fgrep|rg|wc|sort|uniq|cut|tr|less|more|jq|yes|diff|cmp|stat|file|du|df|ps|env|export|set|unset|shopt|source|\.|test|\[|\[\[|exit|return|break|continue|wait|sleep|date|which|type|command|whoami|hostname|uname|id|trap|read|shift|local|declare|for|select|case|tee|touch|chmod|seq|basename|dirname|realpath|zcat|awk|sed|kill|jobs|disown|clear|mkdir -p|find|git (status|log|diff|show|branch|rev-parse|remote|config|stash (list|show))|\S+ (-v|-V|--version|--help))(\s|$|=|"|')/;
 const quiet = (p) => p.to !== ">>" && (HARMLESS.test(p.text + " ") || /^(\w+=\S*|\$|<\s*\S+|rm -\w*f\w* .*|make( -\S+)* \w*clean)$/.test(p.text) && !/^rm -\w*[rR]/.test(p.text)) && !/^find\s.*\s-(delete|exec\w*|ok)\b|^tee\s+(-a|--append)|^(sed|awk)\b.*\s(-[a-zA-Z]*i|--in-place)/.test(p.text);
 
+/** "tar czf a.tgz x && rm -rf x": when the first try got to the rm, a second try packs what is left of x over the good copy. Gives the part that deletes. */
+function deletesItsInput(all) {
+  const names = (p) => p.quoted.split(" ").slice(1).filter((w) => !/^[-<]/.test(w)).map((w) => name(w).replace(/\/\*$/, "")).filter((w) => w && w !== "*");
+  const used = new Set(), end = (w) => w.slice(w.lastIndexOf("/") + 1);
+  for (const p of all) {
+    if (/^(rm|mv|dropdb)\s/.test(p.text)) { const n = p.text.startsWith("mv") ? names(p).slice(0, -1) : names(p); if (n.some((w) => used.has(w) || used.has(end(w)))) return p.raw; }
+    else if (!quiet(p) || /^(cd|pushd)\s/.test(p.text)) for (const w of names(p)) { used.add(w); used.add(end(w)); for (let i = w.indexOf("/", 1); i > 0; i = w.indexOf("/", i + 1)) used.add(w.slice(0, i)); }
+  }
+  return "";
+}
+const TRAP = (part) => `Careful with this line: "${part}" takes away something that an earlier part of the line needs. If the first try got that far, do not run the whole line again: it would start without it, and can write over a good copy. Run only the parts that are left.`;
+
 const RANK = { broken: 0, stuck: 1, leftovers: 2, untested: 3, safe: 4 };
 /** The tested commands in a command line, in order. "as" says how sure the match is: tested, near (only something like it was tested) or cleanup (it starts from nothing, as our cleanup does).
  *  The verdict of something that is only like a safe command is "untested". "rest" has the commands we know nothing about. */
 function study(line) {
-  line = String(line); if (line.length > 1e5) return { found: [], rest: [line.slice(0, 80) + "..."] }; // nobody types that
+  line = String(line); if (line.length > 1e5) return { found: [], trap: "", rest: [line.slice(0, 80) + "..."] }; // nobody types that
   const all = parts(line), guard = guards(all), found = [], rest = [];
   const add = (r, text, as, at) => { if (r && !found.some((f) => f.command.id === r.c.id && (f.as === as || f.at === at))) found.push({ text, command: r.c, as, verdict: as === "cleanup" ? "safe" : as === "near" && r.c.verdict === "safe" ? "untested" : r.c.verdict, at }); return !!r; };
   const loose = hide(withoutHeredocs(line)), from = loose.search(/(^|[\s;(])(for|while|until)\s/), body = from < 0 ? -1 : loose.slice(from).search(/[\s;]do\s/), loop = body >= 0 && />>(?! *(\/dev\/null|&))/.test(loose.slice(from + body));
@@ -178,7 +190,8 @@ function study(line) {
   }
   all.forEach((p, i) => { if (!one(p, i) && !rest.includes(p.raw)) rest.push(p.raw); });
   found.sort((a, b) => a.at - b.at || RANK[a.verdict] - RANK[b.verdict]); // of several answers for one command, the worst first
-  return { found: found.map(({ at, ...f }) => f), rest: rest.map((r) => (r.length > 80 ? r.slice(0, 80) + "..." : r)) };
+  const trap = deletesItsInput(all);
+  return { found: found.map(({ at, ...f }) => f), trap: trap && TRAP(trap.slice(0, 80)), rest: rest.map((r) => (r.length > 80 ? r.slice(0, 80) + "..." : r)) };
 }
 const recognise = (line) => study(line).found;
 
@@ -208,12 +221,12 @@ function advice(f) {
 
 /** The answer for a whole line. "safe" is true only when every command in it was tested in this form and can be run again. */
 function look(line) {
-  const { found, rest } = study(line), shown = rest.slice(0, 5).map((r) => `"${r}"`).join(", ") + (rest.length > 5 ? ` and ${rest.length - 5} more` : "");
-  const safe = found.length > 0 && !rest.length && found.every((f) => f.verdict === "safe" || f.verdict === "leftovers") && found.every((f) => say(f) !== "look" && f.as !== "near");
-  const care = found.some((f) => f.verdict === "broken" || f.verdict === "stuck" || say(f) === "look");
-  if (found.length) return { text: found.map(advice).concat(rest.length ? `Also in this line, and not tested: ${shown}. Check yourself what a second try does.` : []).join("\n\n"), data: found, rest, safe, care };
-  if (!String(line).trim()) return { text: "Give the command that was stopped, for example \"cd app && npm install\".", data: [], rest, safe, care };
-  return { text: `${JSON.stringify(String(line).trim().slice(0, 200))} was not tested. In general: do not trust the second try because it says it is done. Look for half-written files, lock files and rows that are there twice, or start again from an empty folder.`, data: [], rest, safe, care };
+  const { found, rest, trap } = study(line), shown = rest.slice(0, 5).map((r) => `"${r}"`).join(", ") + (rest.length > 5 ? ` and ${rest.length - 5} more` : "");
+  const safe = found.length > 0 && !rest.length && !trap && found.every((f) => f.verdict === "safe" || f.verdict === "leftovers") && found.every((f) => say(f) !== "look" && f.as !== "near");
+  const care = !!trap || found.some((f) => f.verdict === "broken" || f.verdict === "stuck" || say(f) === "look");
+  if (found.length) return { text: (trap ? [trap] : []).concat(found.filter((f) => !trap || f.verdict !== "safe").map(advice), rest.length ? `Also in this line, and not tested: ${shown}. Check yourself what a second try does.` : []).join("\n\n"), data: found, rest, trap, safe, care };
+  if (!String(line).trim()) return { text: "Give the command that was stopped, for example \"cd app && npm install\".", data: [], rest, trap, safe, care };
+  return { text: `${trap ? trap + "\n\n" : ""}${JSON.stringify(String(line).trim().slice(0, 200))} was not tested. In general: do not trust the second try because it says it is done. Look for half-written files, lock files and rows that are there twice, or start again from an empty folder.`, data: [], rest, trap, safe, care };
 }
 function list(verdict) {
   const l = commands.filter((c) => !verdict || c.verdict === verdict);

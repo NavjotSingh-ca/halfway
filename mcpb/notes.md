@@ -4,6 +4,8 @@
 
 **Fixed: "safe" for commands that were not tested in that form.** For example `wget -nc`, `cp -u`, `unzip -u`, `curl -X POST -o`, `pip install --target` and `npm ci && ./deploy.sh`. The answer is now "not tested", or the right warning.
 
+**New: a warning for lines that delete what they need,** such as `tar -czf a.tgz x && rm -rf x`. If the first try got to the `rm`, a second try packs what is left of `x` over the good copy.
+
 **Fixed: wrong matches,** such as `make-release.sh` for `make`, `git checkout file.txt` for a branch, and `rm -rf app/node_modules && npm install` for a clean start.
 
 17 commands were killed and checked again with the new cleanups. All 104 got the same verdict as before.

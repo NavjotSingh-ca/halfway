@@ -7,9 +7,10 @@ let K = null, failed = false;
 function show() {
   const text = q.value.trim(); out.replaceChildren(); if (text.length < 2) return;
   if (!K) return out.append(el("p", failed ? "The list did not load. Reload the page to try again." : "One moment."));
-  const { found, rest } = K.study(text);
-  if (!found.length) return out.append(el("p", "Not tested yet. Check the result yourself, even if the second try says it worked."));
-  for (const f of found) {
+  const { found, rest, trap } = K.study(text);
+  if (trap) out.append(el("p", trap));
+  if (!found.length && !trap) return out.append(el("p", "Not tested yet. Check the result yourself, even if the second try says it worked."));
+  for (const f of found.filter((f) => !trap || f.verdict !== "safe")) {
     const { command: c, as, verdict, text: line } = f, d = el("div", "", { className: "v-" + verdict });
     if (found.length > 1 || rest.length || as !== "tested") d.append(el("p", as === "tested" ? c.title : line, { className: "which" }));
     d.append(el("p", word[K.say(f)], { className: "say" }));
