@@ -1,0 +1,335 @@
+{
+ "id": "git-reset-hard",
+ "version": "git version 2.43.0",
+ "seconds": 0.06,
+ "writes": [
+  0,
+  0.05
+ ],
+ "again": {
+  "code": 0,
+  "right": false,
+  "says": ""
+ },
+ "cleanup": "find \"$(git rev-parse --git-dir)\" -name \"*.lock\" -delete && git reset -q --hard origin/main~2",
+ "kills": [
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.015,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.045,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.05,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.038,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.042,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.024,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "fatal: Unable to create 'git-reset-hard/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.02,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.015,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.06,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.035,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.011,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.008,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.038,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.026,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.019,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.02,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.015,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.045,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.026,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": "git-gc",
+ "version": "git version 2.43.0",
+ "seconds": 0.37,
+ "writes": [
+  0.0,
+  0.39
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "cleanup": "find \"$(git rev-parse --git-dir)\" -name \"*.lock\" -delete; rm -f .git/gc.pid .git/objects/pack/tmp_* .git/objects/pack/.tmp-* && git gc -q",
+ "kills": [
+  {
+   "at": 0.115,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.123,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.344,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.361,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.202,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-dba33f5741526b69678786037306aeca97b76b8c.idx\npack-dba33f5741526b69678786037306aeca97b76b8c.pack\npack-dba33f5741526b69678786037306aeca97b76b8c.rev\ntmp_pack_ZJm78g",
+   "cleanup": true
+  },
+  {
+   "at": 0.214,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-dba33f5741526b69678786037306aeca97b76b8c.idx\npack-dba33f5741526b69678786037306aeca97b76b8c.pack\npack-dba33f5741526b69678786037306aeca97b76b8c.rev\ntmp_pack_4fNxh6",
+   "cleanup": true
+  },
+  {
+   "at": 0.061,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.067,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.29,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-dba33f5741526b69678786037306aeca97b76b8c.idx\npack-dba33f5741526b69678786037306aeca97b76b8c.pack\npack-dba33f5741526b69678786037306aeca97b76b8c.rev\ntmp_pack_7UtWxO",
+   "cleanup": true
+  },
+  {
+   "at": 0.305,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.148,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.158,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.011,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.236,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.249,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.094,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.102,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.323,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.34,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-dba33f5741526b69678786037306aeca97b76b8c.idx\npack-dba33f5741526b69678786037306aeca97b76b8c.pack\npack-dba33f5741526b69678786037306aeca97b76b8c.rev\ntmp_pack_90U4kR",
+   "cleanup": true
+  },
+  {
+   "at": 0.115,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.123,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.344,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "leftovers",
+   "says": "",
+   "wrong": "pack-dba33f5741526b69678786037306aeca97b76b8c.idx\npack-dba33f5741526b69678786037306aeca97b76b8c.pack\npack-dba33f5741526b69678786037306aeca97b76b8c.rev\ntmp_pack_aQ45Zl",
+   "cleanup": true
+  },
+  {
+   "at": 0.361,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.202,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.214,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.061,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.067,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.29,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.305,
+   "signal": "TERM",
+   "finished_anyway": true,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.115,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.123,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.344,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.361,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.202,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.214,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

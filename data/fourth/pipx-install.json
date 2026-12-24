@@ -1,0 +1,374 @@
+{
+ "id": "pipx-install",
+ "version": "1.4.3",
+ "seconds": 3.7,
+ "writes": [
+  0.13,
+  2.91
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "cleanup": "PIPX_HOME=$PWD/h PIPX_BIN_DIR=$PWD/b pipx install -q --force httpie==3.2.4 || { export PIPX_HOME=$PWD/h PIPX_BIN_DIR=$PWD/b; pipx uninstall httpie; pipx install -q httpie==3.2.4; }",
+ "kills": [
+  {
+   "at": 1.147,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.993,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.713,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.02,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.65,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.607,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.586,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.893,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.307,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.48,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.244,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.067,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.18,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.354,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.901,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.941,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.837,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.558,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.814,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.495,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.147,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.993,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 3.433,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.713,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.02,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.65,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.607,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 0.586,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.893,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 2.307,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "'httpie' already seems to be installed. Not modifying existing installation in\n'pipx-install/h/venvs/httpie'. Pass '--force' to force\ninstallation.",
+   "wrong": "bash: line 1: b/http: No such file or directory",
+   "cleanup": true
+  },
+  {
+   "at": 1.147,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.993,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 3.433,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.713,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 2.02,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 1.65,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

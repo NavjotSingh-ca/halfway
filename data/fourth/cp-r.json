@@ -1,0 +1,374 @@
+{
+ "id": "cp-r",
+ "version": "cp (GNU coreutils) 9.4",
+ "seconds": 0.07,
+ "writes": [
+  0.01,
+  0.07
+ ],
+ "again": {
+  "code": 0,
+  "right": false,
+  "says": ""
+ },
+ "cleanup": "cp -r $S/tree/. tree && rm -rf tree/tree",
+ "kills": [
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree: d10\nOnly in tree: d11\nOnly in tree: d12\nOnly in tree: d13\nOnly in tree: d14",
+   "cleanup": true
+  },
+  {
+   "at": 0.038,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree/d24: 17.txt\nOnly in tree/d24: 18.txt\nOnly in tree/d24: 19.txt\nOnly in tree/d24: 20.txt\nOnly in tree/d24: 21.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree: d10\nOnly in tree: d11\nOnly in tree: d12\nOnly in tree: d13\nOnly in tree: d14",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree: d10\nOnly in tree: d11\nOnly in tree: d12\nOnly in tree: d13\nOnly in tree: d14",
+   "cleanup": true
+  },
+  {
+   "at": 0.059,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d30/13.txt and tree/d30/13.txt differ\nOnly in tree/d30: 14.txt\nOnly in tree/d30: 15.txt\nOnly in tree/d30: 16.txt\nOnly in tree/d30: 17.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree/d30: 10.txt\nOnly in tree/d30: 11.txt\nOnly in tree/d30: 12.txt\nOnly in tree/d30: 13.txt\nOnly in tree/d30: 14.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree/d18: 18.txt\nOnly in tree/d18: 19.txt\nOnly in tree/d18: 20.txt\nOnly in tree/d18: 21.txt\nOnly in tree/d18: 22.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree: d10\nOnly in tree: d11\nOnly in tree: d12\nOnly in tree: d13\nOnly in tree: d14",
+   "cleanup": true
+  },
+  {
+   "at": 0.001,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.007,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d1/11.txt and tree/d1/11.txt differ\nOnly in tree/d1: 12.txt\nOnly in tree/d1: 13.txt\nOnly in tree/d1: 14.txt\nOnly in tree/d1: 15.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.044,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d36/10.txt and tree/d36/10.txt differ\nOnly in tree/d36: 11.txt\nOnly in tree/d36: 12.txt\nOnly in tree/d36: 13.txt\nOnly in tree/d36: 14.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.019,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree/d15: 37.txt\nOnly in tree/d15: 38.txt\nOnly in tree/d15: 39.txt\nOnly in tree/d15: 40.txt\nOnly in tree: d16",
+   "cleanup": true
+  },
+  {
+   "at": 0.021,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree/d32: 1.txt\nOnly in tree/d32: 10.txt\nOnly in tree/d32: 11.txt\nOnly in tree/d32: 12.txt\nOnly in tree/d32: 13.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.065,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree/d26: 10.txt\nOnly in tree/d26: 11.txt\nOnly in tree/d26: 12.txt\nOnly in tree/d26: 13.txt\nOnly in tree/d26: 14.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.058,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d28/11.txt and tree/d28/11.txt differ\nOnly in tree/d28: 12.txt\nOnly in tree/d28: 13.txt\nOnly in tree/d28: 14.txt\nOnly in tree/d28: 15.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.037,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d12/25.txt and tree/d12/25.txt differ\nOnly in tree/d12: 26.txt\nOnly in tree/d12: 27.txt\nOnly in tree/d12: 28.txt\nOnly in tree/d12: 29.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.035,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d15/1.txt and tree/d15/1.txt differ\nOnly in tree/d15: 10.txt\nOnly in tree/d15: 11.txt\nOnly in tree/d15: 12.txt\nOnly in tree/d15: 13.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.008,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree: d10\nOnly in tree: d11\nOnly in tree: d12\nOnly in tree: d13\nOnly in tree: d14",
+   "cleanup": true
+  },
+  {
+   "at": 0.013,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree: d10\nOnly in tree: d11\nOnly in tree: d12\nOnly in tree: d13\nOnly in tree: d14",
+   "cleanup": true
+  },
+  {
+   "at": 0.049,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d38/1.txt and tree/d38/1.txt differ\nOnly in tree/d38: 10.txt\nOnly in tree/d38: 11.txt\nOnly in tree/d38: 12.txt\nOnly in tree/d38: 13.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.023,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d17/17.txt and tree/d17/17.txt differ\nOnly in tree/d17: 18.txt\nOnly in tree/d17: 19.txt\nOnly in tree/d17: 20.txt\nOnly in tree/d17: 21.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.024,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d36/36.txt and tree/d36/36.txt differ\nOnly in tree/d36: 37.txt\nOnly in tree/d36: 38.txt\nOnly in tree/d36: 39.txt\nOnly in tree/d36: 40.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.07,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d36/20.txt and tree/d36/20.txt differ\nOnly in tree/d36: 21.txt\nOnly in tree/d36: 22.txt\nOnly in tree/d36: 23.txt\nOnly in tree/d36: 24.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.041,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d24/10.txt and tree/d24/10.txt differ\nOnly in tree/d24: 11.txt\nOnly in tree/d24: 12.txt\nOnly in tree/d24: 13.txt\nOnly in tree/d24: 14.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.038,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d32/33.txt and tree/d32/33.txt differ\nOnly in tree/d32: 34.txt\nOnly in tree/d32: 35.txt\nOnly in tree/d32: 36.txt\nOnly in tree/d32: 37.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.012,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d10/20.txt and tree/d10/20.txt differ\nOnly in tree/d10: 21.txt\nOnly in tree/d10: 22.txt\nOnly in tree/d10: 23.txt\nOnly in tree/d10: 24.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.016,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree/d10: 10.txt\nOnly in tree/d10: 11.txt\nOnly in tree/d10: 12.txt\nOnly in tree/d10: 13.txt\nOnly in tree/d10: 14.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d38/13.txt and tree/d38/13.txt differ\nOnly in tree/d38: 14.txt\nOnly in tree/d38: 15.txt\nOnly in tree/d38: 16.txt\nOnly in tree/d38: 17.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.03,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Only in tree/d29: 10.txt\nOnly in tree/d29: 11.txt\nOnly in tree/d29: 12.txt\nOnly in tree/d29: 13.txt\nOnly in tree/d29: 14.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.03,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": false,
+   "result": "silent",
+   "says": "",
+   "wrong": "Files tree/d32/31.txt and tree/d32/31.txt differ\nOnly in tree/d32: 32.txt\nOnly in tree/d32: 33.txt\nOnly in tree/d32: 34.txt\nOnly in tree/d32: 35.txt",
+   "cleanup": true
+  },
+  {
+   "at": 0.023,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.024,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.041,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.012,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.016,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.03,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

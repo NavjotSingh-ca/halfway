@@ -1,0 +1,374 @@
+{
+ "id": "git-cherry-pick",
+ "version": "git version 2.43.0",
+ "seconds": 0.32,
+ "writes": [
+  0.03,
+  0.25
+ ],
+ "again": {
+  "code": 1,
+  "right": false,
+  "says": "ixed: run \"git cherry-pick --continue\")\n  (use \"git cherry-pick --skip\" to skip this patch)\n  (use \"git cherry-pick --abort\" to cancel the cherry-pick operation)\n\nnothing to commit, working tree clean"
+ },
+ "cleanup": "find \"$(git rev-parse --git-dir)\" -name \"*.lock\" -delete && git stash -q -u; git cherry-pick --quit; test \"$(git log -1 --format=%s)\" = other || git cherry-pick other",
+ "kills": [
+  {
+   "at": 0.098,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.096,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-cherry-pick/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.173,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.149,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-cherry-pick/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.064,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-cherry-pick/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.202,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.127,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.117,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.006,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-cherry-pick/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.031,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-cherry-pick/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.202,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.169,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.081,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-cherry-pick/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.084,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-cherry-pick/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.276,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "rry-pick --skip'\nOn branch main\nYour branch is ahead of 'origin/main' by 1 commit.\n  (use \"git push\" to publish your local commits)\n\nYou are currently cherry-picking commit bb8ab41.\n  (all conflicts fixed: run \"git cherry-pick --continue\")\n  (use \"git cherry-pick --skip\" to skip this patch)\n  (use \"git cherry-pick --abort\" to cancel the cherry-pick operation)\n\nnothing to commit, working tree clean",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.222,
+   "signal": "KILL",
+   "finished_anyway": true,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "rry-pick --skip'\nOn branch main\nYour branch is ahead of 'origin/main' by 1 commit.\n  (use \"git push\" to publish your local commits)\n\nYou are currently cherry-picking commit bb8ab41.\n  (all conflicts fixed: run \"git cherry-pick --continue\")\n  (use \"git cherry-pick --skip\" to skip this patch)\n  (use \"git cherry-pick --abort\" to cancel the cherry-pick operation)\n\nnothing to commit, working tree clean",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.155,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.137,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.034,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: Unable to create 'git-cherry-pick/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, e.g.\nan editor opened by 'git commit'. Please make sure all processes\nare terminated then try again. If it still fails, a git process\nmay have crashed in this repository earlier:\nremove the file manually to continue.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.098,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.096,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.173,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.149,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.052,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.064,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.127,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.117,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "error: your local changes would be overwritten by cherry-pick.\nhint: commit your changes or stash them to proceed.\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.006,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.031,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 128,
+   "right": false,
+   "result": "fails",
+   "says": "txt\n\to230.txt\n\to231.txt\n\to232.txt\n\to233.txt\n\to234.txt\n\to235.txt\n\to236.txt\n\to237.txt\n\to238.txt\n\to239.txt\n\to24.txt\n\to240.txt\n\to241.txt\n\to242.txt\n\to243.txt\n\to244.txt\n\to245.txt\n\to246.txt\n\to247.txt\n\to248.txt\n\to249.txt\n\to25.txt\n\to250.txt\n\to251.txt\n\to252.txt\n\to253.txt\n\to254.txt\n\to255.txt\n\to256.txt\n\to257.txt\n\to258.txt\n\to259.txt\n\to26.txt\n\to260.txt\n\to261.txt\n\to262.txt\n\to26\nAborting\nfatal: cherry-pick failed",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.098,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.096,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.173,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.149,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.052,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.064,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}

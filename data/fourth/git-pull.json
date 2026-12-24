@@ -1,0 +1,293 @@
+{
+ "id": "git-pull",
+ "version": "git version 2.43.0",
+ "seconds": 0.17,
+ "writes": [
+  0.1,
+  0.14
+ ],
+ "again": {
+  "code": 0,
+  "right": true,
+  "says": ""
+ },
+ "cleanup": "find \"$(git rev-parse --git-dir)\" -name \"*.lock\" -delete && git stash -q -u && git pull -q --ff-only",
+ "kills": [
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.115,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.153,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.141,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.125,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.027,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.109,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.129,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.135,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.066,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.119,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.003,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.103,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.105,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.129,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.042,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.113,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.144,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.139,
+   "signal": "KILL",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.051,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.115,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.153,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "181.txt\n\tf182.txt\n\tf183.txt\n\tf184.txt\n\tf185.txt\n\tf186.txt\n\tf187.txt\n\tf188.txt\n\tf189.txt\n\tf19.txt\n\tf190.txt\n\tf191.txt\n\tf192.txt\n\tf193.txt\n\tf194.txt\n\tf195.txt\n\tf196.txt\n\tf197.txt\n\tf198.txt\n\tf199.txt\n\tf2.txt\n\tf20.txt\n\tf200.txt\n\tf201.txt\n\tf202.txt\n\tf203.txt\n\tf204.txt\n\tf205.txt\n\tf206.txt\n\tf207.txt\n\tf208.txt\n\tf209.txt\n\tf21.txt\n\tf210.txt\nPlease commit your changes or stash them before you merge.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.141,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 1,
+   "right": false,
+   "result": "fails",
+   "says": "6.txt\n\tf167.txt\n\tf168.txt\n\tf169.txt\n\tf17.txt\n\tf170.txt\n\tf171.txt\n\tf172.txt\n\tf173.txt\n\tf174.txt\n\tf175.txt\n\tf176.txt\n\tf177.txt\n\tf178.txt\n\tf179.txt\n\tf18.txt\n\tf180.txt\n\tf181.txt\n\tf182.txt\n\tf183.txt\n\tf184.txt\n\tf185.txt\n\tf186.txt\n\tf187.txt\n\tf188.txt\n\tf189.txt\n\tf19.txt\n\tf190.txt\n\tf191.txt\n\tf192.txt\n\tf193.txt\n\tf194.txt\n\tf195.txt\n\tf196.txt\nPlease commit your changes or stash them before you merge.\nAborting",
+   "wrong": "",
+   "cleanup": true
+  },
+  {
+   "at": 0.09,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.125,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.027,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.109,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.129,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.135,
+   "signal": "TERM",
+   "finished_anyway": false,
+   "code": 0,
+   "right": true,
+   "result": "fine"
+  },
+  {
+   "at": 0.051,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.115,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.153,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.141,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.09,
+   "signal": "KILL",
+   "cleanup_directly": true
+  },
+  {
+   "at": 0.125,
+   "signal": "KILL",
+   "cleanup_directly": true
+  }
+ ]
+}
