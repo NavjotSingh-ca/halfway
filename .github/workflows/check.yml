@@ -16,6 +16,7 @@ jobs:
         run: python3 site/build.py && git diff --exit-code
       - run: npm test
       - name: The entry for the MCP Registry is valid
+        continue-on-error: true # it asks the registry's own server, which may be away or have changed; the release checks it again
         run: |
           curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz | tar xz -C "$RUNNER_TEMP" mcp-publisher
           mkdir "$RUNNER_TEMP/entry" && jq --arg h "$(printf '0%.0s' {1..64})" '.packages[0].fileSha256 = $h' server.json > "$RUNNER_TEMP/entry/server.json"

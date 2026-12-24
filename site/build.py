@@ -40,8 +40,8 @@ once=sum(len({r=='second' for r in c['by_run']})==1 for c in out); kills=sum(c['
 meta=dict(name='Halfway',about='What commands leave behind when they are killed halfway, and whether running them again repairs it.',website=SITE,repository=REPO,license='CC0-1.0 (data), MIT (code)',measured_on='2026-12-23',commands=len(out),kills=kills,**count,tested_twice=len(both),same_verdict_twice=same,tested_in_review=len(third),once=once,same_verdict_in_review=again,cleanup_worked=[sum(a for a,_ in cl),sum(b for _,b in cl)])
 json.dump(dict(meta=meta,commands=out),open('data/commands.json','w'),indent=1,ensure_ascii=False); open('data/commands.json','a').write('\n')
 with open('data/commands.csv','w',newline='') as f:
-    c=csv.writer(f,lineterminator='\n'); c.writerow('id command version verdict kills fine silent fails leftovers cleanup warning'.split())
-    for x in out: t=x['tested']; c.writerow([x['id'],x['title'],x['version'],x['verdict'],t['kills'],t['fine'],t['silent'],t['fails'],t['leftovers'],'' if x['verdict']=='safe' else x['cleanup'],'' if x['verdict']=='safe' else x['warning']])
+    c=csv.writer(f,lineterminator='\n'); c.writerow('id command version verdict kills fine silent fails leftovers warning cleanup'.split())
+    for x in out: t=x['tested']; c.writerow([x['id'],x['title'],x['version'],x['verdict'],t['kills'],t['fine'],t['silent'],t['fails'],t['leftovers'],'' if x['verdict']=='safe' else x['warning'],'' if x['verdict']=='safe' else x['cleanup']])
 
 e=html.escape; say=lambda n:f'{n:,}'
 def strip(c,big=False):
